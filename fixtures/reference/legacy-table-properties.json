@@ -1,0 +1,976 @@
+{
+  "fixture": "legacy-table-properties.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Legacy formatted table follows.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Legacy formatted table follows.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item Qty Unit Total",
+          "xPt": 95.25,
+          "baselinePt": 108.8,
+          "spans": [
+            {
+              "text": "Item",
+              "xPt": 95.25,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Qty",
+              "xPt": 232.7,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Unit",
+              "xPt": 319.75,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Total",
+              "xPt": 411.0,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Item 1 2 2.50 4.50",
+          "xPt": 95.25,
+          "baselinePt": 137.85,
+          "spans": [
+            {
+              "text": "Item 1",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2.50",
+              "xPt": 319.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "4.50",
+              "xPt": 414.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 2 3 3.50 9.50",
+          "xPt": 95.25,
+          "baselinePt": 166.9,
+          "spans": [
+            {
+              "text": "Item 2",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "3",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "3.50",
+              "xPt": 319.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "9.50",
+              "xPt": 414.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 3 4 4.50 16.50",
+          "xPt": 95.25,
+          "baselinePt": 195.95,
+          "spans": [
+            {
+              "text": "Item 3",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "4",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "4.50",
+              "xPt": 319.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "16.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 4 5 5.50 25.50",
+          "xPt": 95.25,
+          "baselinePt": 225.0,
+          "spans": [
+            {
+              "text": "Item 4",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "5",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "5.50",
+              "xPt": 319.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "25.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "6 6.50 36.50",
+          "xPt": 243.7,
+          "baselinePt": 254.05,
+          "spans": [
+            {
+              "text": "6",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "6.50",
+              "xPt": 319.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "36.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Stock note: deliveries",
+          "xPt": 95.25,
+          "baselinePt": 261.4,
+          "spans": [
+            {
+              "text": "Stock note: deliveries",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "arrive on Tuesday.",
+          "xPt": 95.25,
+          "baselinePt": 275.75,
+          "spans": [
+            {
+              "text": "arrive on Tuesday.",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "7 7.50 49.50",
+          "xPt": 243.7,
+          "baselinePt": 283.1,
+          "spans": [
+            {
+              "text": "7",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "7.50",
+              "xPt": 319.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "49.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 7 8 8.50 64.50",
+          "xPt": 95.25,
+          "baselinePt": 312.15,
+          "spans": [
+            {
+              "text": "Item 7",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "8",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "8.50",
+              "xPt": 319.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "64.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 8 9 9.50 81.50",
+          "xPt": 95.25,
+          "baselinePt": 341.2,
+          "spans": [
+            {
+              "text": "Item 8",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "9",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "9.50",
+              "xPt": 319.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "81.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 9 1 10.50 10.50",
+          "xPt": 95.25,
+          "baselinePt": 370.25,
+          "spans": [
+            {
+              "text": "Item 9",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "1",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "10.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "10.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 10 2 11.50 22.50",
+          "xPt": 95.25,
+          "baselinePt": 399.3,
+          "spans": [
+            {
+              "text": "Item 10",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "11.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "22.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 11 3 12.50 36.50",
+          "xPt": 95.25,
+          "baselinePt": 428.35,
+          "spans": [
+            {
+              "text": "Item 11",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "3",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "12.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "36.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 12 4 13.50 52.50",
+          "xPt": 95.25,
+          "baselinePt": 457.4,
+          "spans": [
+            {
+              "text": "Item 12",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "4",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "13.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "52.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 13 5 14.50 70.50",
+          "xPt": 95.25,
+          "baselinePt": 486.45,
+          "spans": [
+            {
+              "text": "Item 13",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "5",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "14.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "70.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 14 6 15.50 90.50",
+          "xPt": 95.25,
+          "baselinePt": 515.5,
+          "spans": [
+            {
+              "text": "Item 14",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "6",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "15.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "90.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 15 7 16.50 112.50",
+          "xPt": 95.25,
+          "baselinePt": 544.55,
+          "spans": [
+            {
+              "text": "Item 15",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "7",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "16.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "112.50",
+              "xPt": 403.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 16 8 17.50 136.50",
+          "xPt": 95.25,
+          "baselinePt": 573.6,
+          "spans": [
+            {
+              "text": "Item 16",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "8",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "17.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "136.50",
+              "xPt": 403.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 17 9 18.50 162.50",
+          "xPt": 95.25,
+          "baselinePt": 602.65,
+          "spans": [
+            {
+              "text": "Item 17",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "9",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "18.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "162.50",
+              "xPt": 403.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 18 1 19.50 19.50",
+          "xPt": 95.25,
+          "baselinePt": 631.7,
+          "spans": [
+            {
+              "text": "Item 18",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "1",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "19.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "19.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 19 2 20.50 40.50",
+          "xPt": 95.25,
+          "baselinePt": 660.75,
+          "spans": [
+            {
+              "text": "Item 19",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "20.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "40.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 20 3 21.50 63.50",
+          "xPt": 95.25,
+          "baselinePt": 689.8,
+          "spans": [
+            {
+              "text": "Item 20",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "3",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "21.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "63.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Item Qty Unit Total",
+          "xPt": 95.25,
+          "baselinePt": 86.45,
+          "spans": [
+            {
+              "text": "Item",
+              "xPt": 95.25,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Qty",
+              "xPt": 232.7,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Unit",
+              "xPt": 319.75,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Total",
+              "xPt": 411.0,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Item 21 4 22.50 88.50",
+          "xPt": 95.25,
+          "baselinePt": 115.5,
+          "spans": [
+            {
+              "text": "Item 21",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "4",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "22.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "88.50",
+              "xPt": 409.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item 22 5 23.50 115.50",
+          "xPt": 95.25,
+          "baselinePt": 144.55,
+          "spans": [
+            {
+              "text": "Item 22",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "5",
+              "xPt": 243.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "23.50",
+              "xPt": 314.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "115.50",
+              "xPt": 403.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Top aligned Default top",
+          "xPt": 95.25,
+          "baselinePt": 173.6,
+          "spans": [
+            {
+              "text": "Top aligned",
+              "xPt": 95.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Default top",
+              "xPt": 350.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Centred",
+          "xPt": 205.25,
+          "baselinePt": 180.45,
+          "spans": [
+            {
+              "text": "Centred",
+              "xPt": 205.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Bottom aligned",
+          "xPt": 260.2,
+          "baselinePt": 187.3,
+          "spans": [
+            {
+              "text": "Bottom aligned",
+              "xPt": 260.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Subtotal for the spring order 389.05",
+          "xPt": 208.95,
+          "baselinePt": 216.35,
+          "spans": [
+            {
+              "text": "Subtotal for the spring order",
+              "xPt": 208.95,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "389.05",
+              "xPt": 403.5,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "After the formatted table.",
+          "xPt": 90.1,
+          "baselinePt": 242.4,
+          "spans": [
+            {
+              "text": "After the formatted table.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

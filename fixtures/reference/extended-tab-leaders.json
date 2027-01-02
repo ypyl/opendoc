@@ -1,0 +1,185 @@
+{
+  "fixture": "extended-tab-leaders.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header heavy________________value",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header heavy________________value",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Header middle··········································value",
+          "xPt": 72.1,
+          "baselinePt": 68.6,
+          "spans": [
+            {
+              "text": "Header middle··········································value",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body heavy_________________value",
+          "xPt": 72.1,
+          "baselinePt": 91.05,
+          "spans": [
+            {
+              "text": "Body heavy_________________value",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body middle·············································value",
+          "xPt": 72.1,
+          "baselinePt": 113.55,
+          "spans": [
+            {
+              "text": "Body middle·············································value",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body dots....................................value",
+          "xPt": 72.1,
+          "baselinePt": 136.05,
+          "spans": [
+            {
+              "text": "Body dots....................................value",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body hyphens---------------------------------------------value",
+          "xPt": 72.1,
+          "baselinePt": 158.55,
+          "spans": [
+            {
+              "text": "Body hyphens---------------------------------------------value",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body underscores___________________value",
+          "xPt": 72.1,
+          "baselinePt": 181.05,
+          "spans": [
+            {
+              "text": "Body underscores___________________value",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell heavy___________________value",
+          "xPt": 77.5,
+          "baselinePt": 203.55,
+          "spans": [
+            {
+              "text": "Cell heavy___________________value",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell middle················································value",
+          "xPt": 77.5,
+          "baselinePt": 226.05,
+          "spans": [
+            {
+              "text": "Cell middle················································value",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After extended leaders.",
+          "xPt": 72.1,
+          "baselinePt": 248.5,
+          "spans": [
+            {
+              "text": "After extended leaders.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer heavy________________value",
+          "xPt": 72.1,
+          "baselinePt": 722.35,
+          "spans": [
+            {
+              "text": "Footer heavy________________value",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer middle···········································value",
+          "xPt": 72.1,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer middle···········································value",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

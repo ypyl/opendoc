@@ -1,0 +1,241 @@
+{
+  "fixture": "legacy-contextual-spacing.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header contextual one.",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header contextual one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Header contextual two.",
+          "xPt": 72.1,
+          "baselinePt": 60.45,
+          "spans": [
+            {
+              "text": "Header contextual two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body normal one.",
+          "xPt": 72.1,
+          "baselinePt": 84.75,
+          "spans": [
+            {
+              "text": "Body normal one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body normal two.",
+          "xPt": 72.1,
+          "baselinePt": 115.1,
+          "spans": [
+            {
+              "text": "Body normal two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Context after only.",
+          "xPt": 72.1,
+          "baselinePt": 145.45,
+          "spans": [
+            {
+              "text": "Context after only.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Context before and after.",
+          "xPt": 72.1,
+          "baselinePt": 159.8,
+          "spans": [
+            {
+              "text": "Context before and after.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Context ends before normal.",
+          "xPt": 72.1,
+          "baselinePt": 190.15,
+          "spans": [
+            {
+              "text": "Context ends before normal.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Tight style one.",
+          "xPt": 72.1,
+          "baselinePt": 204.5,
+          "spans": [
+            {
+              "text": "Tight style one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Tight style two.",
+          "xPt": 72.1,
+          "baselinePt": 218.85,
+          "spans": [
+            {
+              "text": "Tight style two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Tight style cleared.",
+          "xPt": 72.1,
+          "baselinePt": 245.2,
+          "spans": [
+            {
+              "text": "Tight style cleared.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Normal after tight.",
+          "xPt": 72.1,
+          "baselinePt": 275.55,
+          "spans": [
+            {
+              "text": "Normal after tight.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell contextual one.",
+          "xPt": 77.5,
+          "baselinePt": 289.9,
+          "spans": [
+            {
+              "text": "Cell contextual one.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell contextual two.",
+          "xPt": 77.5,
+          "baselinePt": 304.25,
+          "spans": [
+            {
+              "text": "Cell contextual two.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After table.",
+          "xPt": 72.1,
+          "baselinePt": 328.55,
+          "spans": [
+            {
+              "text": "After table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer contextual one.",
+          "xPt": 72.1,
+          "baselinePt": 728.65,
+          "spans": [
+            {
+              "text": "Footer contextual one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer contextual two.",
+          "xPt": 72.1,
+          "baselinePt": 743.0,
+          "spans": [
+            {
+              "text": "Footer contextual two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

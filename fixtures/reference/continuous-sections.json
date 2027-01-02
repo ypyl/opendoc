@@ -1,0 +1,192 @@
+{
+  "fixture": "continuous-sections.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "First section header",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "First section header",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section one first.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Section one first.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section one second.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Section one second.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section one last.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "Section one last.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section two first.",
+          "xPt": 72.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "Section two first.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section two second.",
+          "xPt": 72.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "Section two second.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section two last.",
+          "xPt": 72.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "Section two last.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section footer page 1 of 2",
+          "xPt": 72.1,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Section footer page 1 of 2",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 792.0,
+      "heightPt": 612.0,
+      "lines": [
+        {
+          "text": "Third section header",
+          "xPt": 90.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Third section header",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section three first.",
+          "xPt": 90.1,
+          "baselinePt": 68.55,
+          "spans": [
+            {
+              "text": "Section three first.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section three second.",
+          "xPt": 90.1,
+          "baselinePt": 91.05,
+          "spans": [
+            {
+              "text": "Section three second.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section footer page 2 of 2",
+          "xPt": 90.1,
+          "baselinePt": 564.85,
+          "spans": [
+            {
+              "text": "Section footer page 2 of 2",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,822 @@
+{
+  "fixture": "letter-margins.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Letter layout sample",
+          "xPt": 246.5,
+          "baselinePt": 67.6,
+          "spans": [
+            {
+              "text": "Letter layout sample",
+              "xPt": 246.5,
+              "font": "Calibri-Bold",
+              "sizePt": 14.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Letter size with custom margins. The quick brown fox jumps over the lazy dog while the layout engine measures",
+          "xPt": 54.1,
+          "baselinePt": 95.15,
+          "spans": [
+            {
+              "text": "Letter size with custom margins. The quick brown fox jumps over the lazy dog while the layout engine measures",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "every word against the available line width. Page breaks belong to the engine, not the browser, so every",
+          "xPt": 54.1,
+          "baselinePt": 109.65,
+          "spans": [
+            {
+              "text": "every word against the available line width. Page breaks belong to the engine, not the browser, so every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "paragraph carries its spacing, indentation and alignment as explicit numbers. The quick brown fox jumps over",
+          "xPt": 54.1,
+          "baselinePt": 124.15,
+          "spans": [
+            {
+              "text": "paragraph carries its spacing, indentation and alignment as explicit numbers. The quick brown fox jumps over",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the lazy dog while the layout engine measures every word against the available line width. Page breaks belong",
+          "xPt": 54.1,
+          "baselinePt": 138.65,
+          "spans": [
+            {
+              "text": "the lazy dog while the layout engine measures every word against the available line width. Page breaks belong",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "to the engine, not the browser, so every paragraph carries its spacing, indentation and alignment as explicit",
+          "xPt": 54.1,
+          "baselinePt": 153.15,
+          "spans": [
+            {
+              "text": "to the engine, not the browser, so every paragraph carries its spacing, indentation and alignment as explicit",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "numbers. The quick brown fox jumps over the lazy dog while the layout engine measures every word against the",
+          "xPt": 54.1,
+          "baselinePt": 167.65,
+          "spans": [
+            {
+              "text": "numbers. The quick brown fox jumps over the lazy dog while the layout engine measures every word against the",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "available line width. Page breaks belong to the engine, not the browser, so every paragraph carries its spacing,",
+          "xPt": 54.1,
+          "baselinePt": 182.15,
+          "spans": [
+            {
+              "text": "available line width. Page breaks belong to the engine, not the browser, so every paragraph carries its spacing,",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 196.65,
+          "spans": [
+            {
+              "text": "indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Centred paragraph in the middle of the page.",
+          "xPt": 205.15,
+          "baselinePt": 219.15,
+          "spans": [
+            {
+              "text": "Centred paragraph in the middle of the page.",
+              "xPt": 205.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Right aligned paragraph in the middle of the page.",
+          "xPt": 333.95,
+          "baselinePt": 241.65,
+          "spans": [
+            {
+              "text": "Right aligned paragraph in the middle of the page.",
+              "xPt": 333.95,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Justified paragraph. The quick brown fox jumps over the lazy dog while the layout engine measures every word",
+          "xPt": 54.1,
+          "baselinePt": 274.15,
+          "spans": [
+            {
+              "text": "Justified paragraph. The quick brown fox jumps over the lazy dog while the layout engine measures every word",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "against the available line width. Page breaks belong to the engine, not the browser, so every paragraph carries",
+          "xPt": 54.1,
+          "baselinePt": 288.65,
+          "spans": [
+            {
+              "text": "against the available line width. Page breaks belong to the engine, not the browser, so every paragraph carries",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "its spacing, indentation and alignment as explicit numbers. The quick brown fox jumps over the lazy dog while",
+          "xPt": 54.1,
+          "baselinePt": 303.15,
+          "spans": [
+            {
+              "text": "its spacing, indentation and alignment as explicit numbers. The quick brown fox jumps over the lazy dog while",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the layout engine measures every word against the available line width. Page breaks belong to the engine, not",
+          "xPt": 54.1,
+          "baselinePt": 317.65,
+          "spans": [
+            {
+              "text": "the layout engine measures every word against the available line width. Page breaks belong to the engine, not",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the browser, so every paragraph carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 332.15,
+          "spans": [
+            {
+              "text": "the browser, so every paragraph carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Spacing before and after with tight exact leading. The quick brown fox jumps over the lazy dog while the layout",
+          "xPt": 54.1,
+          "baselinePt": 365.35,
+          "spans": [
+            {
+              "text": "Spacing before and after with tight exact leading. The quick brown fox jumps over the lazy dog while the layout",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "engine measures every word against the available line width. Page breaks belong to the engine, not the browser,",
+          "xPt": 54.1,
+          "baselinePt": 378.35,
+          "spans": [
+            {
+              "text": "engine measures every word against the available line width. Page breaks belong to the engine, not the browser,",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "so every paragraph carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 391.35,
+          "spans": [
+            {
+              "text": "so every paragraph carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "First page ends here.",
+          "xPt": 54.1,
+          "baselinePt": 413.65,
+          "spans": [
+            {
+              "text": "First page ends here.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Second page heading",
+          "xPt": 54.1,
+          "baselinePt": 66.6,
+          "spans": [
+            {
+              "text": "Second page heading",
+              "xPt": 54.1,
+              "font": "Calibri-Bold",
+              "sizePt": 13.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 1. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 91.8,
+          "spans": [
+            {
+              "text": "Second page paragraph 1. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 106.3,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 120.8,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 2. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 143.3,
+          "spans": [
+            {
+              "text": "Second page paragraph 2. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 157.8,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 172.3,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 3. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 194.8,
+          "spans": [
+            {
+              "text": "Second page paragraph 3. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 209.3,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 223.8,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 4. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 246.3,
+          "spans": [
+            {
+              "text": "Second page paragraph 4. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 260.8,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 275.3,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 5. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 297.8,
+          "spans": [
+            {
+              "text": "Second page paragraph 5. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 312.3,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 326.8,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 6. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 349.3,
+          "spans": [
+            {
+              "text": "Second page paragraph 6. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 363.8,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 378.3,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 7. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 400.8,
+          "spans": [
+            {
+              "text": "Second page paragraph 7. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 415.3,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 429.8,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 8. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 452.3,
+          "spans": [
+            {
+              "text": "Second page paragraph 8. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 466.8,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 481.3,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 9. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 503.8,
+          "spans": [
+            {
+              "text": "Second page paragraph 9. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 518.3,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 532.8,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 10. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 555.3,
+          "spans": [
+            {
+              "text": "Second page paragraph 10. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 569.8,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 584.3,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 11. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 606.8,
+          "spans": [
+            {
+              "text": "Second page paragraph 11. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 621.3,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 635.8,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page paragraph 12. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+          "xPt": 54.1,
+          "baselinePt": 658.3,
+          "spans": [
+            {
+              "text": "Second page paragraph 12. The quick brown fox jumps over the lazy dog while the layout engine measures every",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+          "xPt": 54.1,
+          "baselinePt": 672.8,
+          "spans": [
+            {
+              "text": "word against the available line width. Page breaks belong to the engine, not the browser, so every paragraph",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "carries its spacing, indentation and alignment as explicit numbers.",
+          "xPt": 54.1,
+          "baselinePt": 687.3,
+          "spans": [
+            {
+              "text": "carries its spacing, indentation and alignment as explicit numbers.",
+              "xPt": 54.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

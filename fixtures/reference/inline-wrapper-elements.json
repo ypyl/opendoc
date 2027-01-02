@@ -1,0 +1,101 @@
+{
+  "fixture": "inline-wrapper-elements.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Head: head smart",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Head: head smart",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before inline wrappers.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before inline wrappers.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Inline: smart text and custom text after.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Inline: smart text and custom text after.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After inline wrappers.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "After inline wrappers.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell: cell smart cell custom",
+          "xPt": 77.5,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "Cell: cell smart cell custom",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Foot: foot custom",
+          "xPt": 72.1,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Foot: foot custom",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

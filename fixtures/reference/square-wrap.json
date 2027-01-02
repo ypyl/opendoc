@@ -1,0 +1,439 @@
+{
+  "fixture": "square-wrap.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Right1 Right2 Right3 Right4 Right5 Right6 Right7 Right8 Right9 Right10 Right11 Right12 Right13",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Right1 Right2 Right3 Right4 Right5 Right6 Right7 Right8 Right9 Right10 Right11 Right12 Right13",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Right14 Right15 Right16 Right17 Right18 Right19 Right20 Right21 Right22 Right23 Right24 Right25",
+          "xPt": 72.1,
+          "baselinePt": 97.2,
+          "spans": [
+            {
+              "text": "Right14 Right15 Right16 Right17 Right18 Right19 Right20 Right21 Right22 Right23 Right24 Right25",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Right26 Right27 Right28 Right29 Right30 Right31 Right32 Right33 Right34 Right35 Right36 Right37",
+          "xPt": 72.1,
+          "baselinePt": 111.7,
+          "spans": [
+            {
+              "text": "Right26 Right27 Right28 Right29 Right30 Right31 Right32 Right33 Right34 Right35 Right36 Right37",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Right38 Right39 Right40 Right41 Right42 Right43 Right44 Right45 Right46 Right47 Right48 Right49",
+          "xPt": 72.1,
+          "baselinePt": 126.2,
+          "spans": [
+            {
+              "text": "Right38 Right39 Right40 Right41 Right42 Right43 Right44 Right45 Right46 Right47 Right48 Right49",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Right50 Right51 Right52 Right53 Right54 Right55 Right56 Right57 Right58 Right59 Right60 Right61",
+          "xPt": 72.1,
+          "baselinePt": 140.7,
+          "spans": [
+            {
+              "text": "Right50 Right51 Right52 Right53 Right54 Right55 Right56 Right57 Right58 Right59 Right60 Right61",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Right62 Right63 Right64 Right65 Right66 Right67 Right68",
+          "xPt": 72.1,
+          "baselinePt": 155.2,
+          "spans": [
+            {
+              "text": "Right62 Right63 Right64 Right65 Right66 Right67 Right68",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Follow1 Follow2 Follow3 Follow4 Follow5 Follow6",
+          "xPt": 72.1,
+          "baselinePt": 177.7,
+          "spans": [
+            {
+              "text": "Follow1 Follow2 Follow3 Follow4 Follow5 Follow6",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Follow7 Follow8 Follow9 Follow10 Follow11 Follow12",
+          "xPt": 72.1,
+          "baselinePt": 192.2,
+          "spans": [
+            {
+              "text": "Follow7 Follow8 Follow9 Follow10 Follow11 Follow12",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Follow13 Follow14 Follow15 Follow16 Follow17 Follow18",
+          "xPt": 72.1,
+          "baselinePt": 206.7,
+          "spans": [
+            {
+              "text": "Follow13 Follow14 Follow15 Follow16 Follow17 Follow18",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Follow19 Follow20 Follow21 Follow22 Follow23 Follow24 Follow25 Follow26 Follow27 Follow28",
+          "xPt": 72.1,
+          "baselinePt": 221.2,
+          "spans": [
+            {
+              "text": "Follow19 Follow20 Follow21 Follow22 Follow23 Follow24 Follow25 Follow26 Follow27 Follow28",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Follow29 Follow30",
+          "xPt": 72.1,
+          "baselinePt": 235.7,
+          "spans": [
+            {
+              "text": "Follow29 Follow30",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 343.3,
+          "yPt": 149.95,
+          "widthPt": 180.0,
+          "heightPt": 54.0
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Left1 Left2 Left3 Left4 Left5 Left6 Left7 Left8 Left9 Left10 Left11 Left12 Left13 Left14 Left15 Left16",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Left1 Left2 Left3 Left4 Left5 Left6 Left7 Left8 Left9 Left10 Left11 Left12 Left13 Left14 Left15 Left16",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left17 Left18 Left19 Left20 Left21 Left22 Left23 Left24 Left25 Left26 Left27 Left28 Left29 Left30",
+          "xPt": 72.1,
+          "baselinePt": 97.2,
+          "spans": [
+            {
+              "text": "Left17 Left18 Left19 Left20 Left21 Left22 Left23 Left24 Left25 Left26 Left27 Left28 Left29 Left30",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left31 Left32 Left33 Left34 Left35 Left36 Left37 Left38 Left39 Left40 Left41 Left42 Left43 Left44",
+          "xPt": 72.1,
+          "baselinePt": 111.7,
+          "spans": [
+            {
+              "text": "Left31 Left32 Left33 Left34 Left35 Left36 Left37 Left38 Left39 Left40 Left41 Left42 Left43 Left44",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left45 Left46 Left47 Left48 Left49 Left50 Left51 Left52 Left53 Left54 Left55 Left56 Left57 Left58",
+          "xPt": 72.1,
+          "baselinePt": 126.2,
+          "spans": [
+            {
+              "text": "Left45 Left46 Left47 Left48 Left49 Left50 Left51 Left52 Left53 Left54 Left55 Left56 Left57 Left58",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left59 Left60 Left61 Left62 Left63 Left64 Left65 Left66 Left67 Left68 Left69 Left70 Left71 Left72",
+          "xPt": 72.1,
+          "baselinePt": 140.7,
+          "spans": [
+            {
+              "text": "Left59 Left60 Left61 Left62 Left63 Left64 Left65 Left66 Left67 Left68 Left69 Left70 Left71 Left72",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left73 Left74 Left75 Left76 Left77 Left78 Left79 Left80",
+          "xPt": 264.55,
+          "baselinePt": 155.2,
+          "spans": [
+            {
+              "text": "Left73 Left74 Left75 Left76 Left77 Left78 Left79 Left80",
+              "xPt": 264.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left81 Left82 Left83 Left84 Left85 Left86 Left87 Left88",
+          "xPt": 264.55,
+          "baselinePt": 169.7,
+          "spans": [
+            {
+              "text": "Left81 Left82 Left83 Left84 Left85 Left86 Left87 Left88",
+              "xPt": 264.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left89 Left90 Left91 Left92 Left93 Left94 Left95 Left96",
+          "xPt": 264.55,
+          "baselinePt": 184.2,
+          "spans": [
+            {
+              "text": "Left89 Left90 Left91 Left92 Left93 Left94 Left95 Left96",
+              "xPt": 264.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left97 Left98 Left99 Left100 Left101 Left102 Left103",
+          "xPt": 264.55,
+          "baselinePt": 198.7,
+          "spans": [
+            {
+              "text": "Left97 Left98 Left99 Left100 Left101 Left102 Left103",
+              "xPt": 264.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left104 Left105 Left106 Left107 Left108 Left109 Left110",
+          "xPt": 264.55,
+          "baselinePt": 213.2,
+          "spans": [
+            {
+              "text": "Left104 Left105 Left106 Left107 Left108 Left109 Left110",
+              "xPt": 264.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left111 Left112 Left113 Left114 Left115",
+          "xPt": 72.1,
+          "baselinePt": 227.7,
+          "spans": [
+            {
+              "text": "Left111 Left112 Left113 Left114 Left115",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 72.0,
+          "yPt": 149.95,
+          "widthPt": 180.0,
+          "heightPt": 54.0
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Page three filler one.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Page three filler one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Page three filler two.",
+          "xPt": 72.1,
+          "baselinePt": 97.2,
+          "spans": [
+            {
+              "text": "Page three filler two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Page three filler three.",
+          "xPt": 72.1,
+          "baselinePt": 111.7,
+          "spans": [
+            {
+              "text": "Page three filler three.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Page three filler four.",
+          "xPt": 72.1,
+          "baselinePt": 126.2,
+          "spans": [
+            {
+              "text": "Page three filler four.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Page three filler five.",
+          "xPt": 72.1,
+          "baselinePt": 140.7,
+          "spans": [
+            {
+              "text": "Page three filler five.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Third page keeps normal width beside the earlier picture.",
+          "xPt": 72.1,
+          "baselinePt": 155.2,
+          "spans": [
+            {
+              "text": "Third page keeps normal width beside the earlier picture.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

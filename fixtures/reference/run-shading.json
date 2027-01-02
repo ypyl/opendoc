@@ -1,0 +1,101 @@
+{
+  "fixture": "run-shading.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header: Peach head.",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header: Peach head.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before shading.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before shading.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body: Cream body plain Blue body.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Body: Cream body plain Blue body.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell: Green cell.",
+          "xPt": 77.25,
+          "baselinePt": 128.2,
+          "spans": [
+            {
+              "text": "Cell: Green cell.",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After shading.",
+          "xPt": 72.1,
+          "baselinePt": 151.15,
+          "spans": [
+            {
+              "text": "After shading.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer: Lavender foot.",
+          "xPt": 72.1,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer: Lavender foot.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

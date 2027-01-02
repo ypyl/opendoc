@@ -1,0 +1,157 @@
+{
+  "fixture": "legacy-header-variants.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "First legacy header",
+          "xPt": 456.05,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "First legacy header",
+              "xPt": 456.05,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            }
+          ]
+        },
+        {
+          "text": "First page with the first-page legacy header and footer.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "First page with the first-page legacy header and footer.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "First footer - Page 1 of 3",
+          "xPt": 432.7,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "First footer - Page 1 of 3",
+              "xPt": 432.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Even legacy header",
+          "xPt": 90.1,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Even legacy header",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Even page with the even-page legacy header and footer.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Even page with the even-page legacy header and footer.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Even footer - Page 2 of 3",
+          "xPt": 90.1,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Even footer - Page 2 of 3",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Default legacy header",
+          "xPt": 266.35,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Default legacy header",
+              "xPt": 266.35,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Third page with the default legacy header and footer.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Third page with the default legacy header and footer.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Default footer - Page 3 of 3",
+          "xPt": 254.65,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Default footer - Page 3 of 3",
+              "xPt": 254.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

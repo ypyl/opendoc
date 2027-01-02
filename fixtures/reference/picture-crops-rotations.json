@@ -1,0 +1,492 @@
+{
+  "fixture": "picture-crops-rotations.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header rotated end",
+          "xPt": 246.6,
+          "baselinePt": 92.2,
+          "spans": [
+            {
+              "text": "Header rotated",
+              "xPt": 246.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "end",
+              "xPt": 346.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before inline cropped rotated pictures.",
+          "xPt": 72.1,
+          "baselinePt": 114.65,
+          "spans": [
+            {
+              "text": "Before inline cropped rotated pictures.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Horizontal crop: after horizontal crop.",
+          "xPt": 72.1,
+          "baselinePt": 180.45,
+          "spans": [
+            {
+              "text": "Horizontal crop:",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after horizontal crop.",
+              "xPt": 254.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Vertical crop: after vertical crop.",
+          "xPt": 72.1,
+          "baselinePt": 246.25,
+          "spans": [
+            {
+              "text": "Vertical crop:",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after vertical crop.",
+              "xPt": 242.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Rotated: after rotated.",
+          "xPt": 72.1,
+          "baselinePt": 366.15,
+          "spans": [
+            {
+              "text": "Rotated:",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after rotated.",
+              "xPt": 167.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cropped rotated: after cropped rotated.",
+          "xPt": 72.1,
+          "baselinePt": 486.05,
+          "spans": [
+            {
+              "text": "Cropped rotated:",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after cropped rotated.",
+              "xPt": 205.9,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After inline pictures.",
+          "xPt": 72.1,
+          "baselinePt": 508.55,
+          "spans": [
+            {
+              "text": "After inline pictures.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer page 1 of 2",
+          "xPt": 265.35,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer page 1 of 2",
+              "xPt": 265.35,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 303.35,
+          "yPt": 35.4,
+          "widthPt": 56.85,
+          "heightPt": 56.7
+        },
+        {
+          "xPt": 92.25,
+          "yPt": 126.4,
+          "widthPt": 216.3,
+          "heightPt": 54.0
+        },
+        {
+          "xPt": 134.1,
+          "yPt": 165.1,
+          "widthPt": 108.0,
+          "heightPt": 108.2
+        },
+        {
+          "xPt": 113.1,
+          "yPt": 258.0,
+          "widthPt": 54.0,
+          "heightPt": 108.0
+        },
+        {
+          "xPt": 151.8,
+          "yPt": 377.9,
+          "widthPt": 72.05,
+          "heightPt": 108.0
+        },
+        {
+          "xPt": 425.15,
+          "yPt": 685.75,
+          "widthPt": 56.75,
+          "heightPt": 56.7
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header rotated end",
+          "xPt": 246.6,
+          "baselinePt": 92.2,
+          "spans": [
+            {
+              "text": "Header rotated",
+              "xPt": 246.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "end",
+              "xPt": 346.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Anchored crop behind body text.",
+          "xPt": 72.1,
+          "baselinePt": 114.65,
+          "spans": [
+            {
+              "text": "Anchored crop behind body text.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "A front cropped anchor overlaps this paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 137.15,
+          "spans": [
+            {
+              "text": "A front cropped anchor overlaps this paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "An anchored rotation overlaps this paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 159.65,
+          "spans": [
+            {
+              "text": "An anchored rotation overlaps this paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Word1 sample text fills the line beside the wrapped cropped rotated image. Word2 sample text fills the",
+          "xPt": 72.1,
+          "baselinePt": 182.15,
+          "spans": [
+            {
+              "text": "Word1 sample text fills the line beside the wrapped cropped rotated image. Word2 sample text fills the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "line beside the wrapped cropped rotated image. Word3 sample text fills the line",
+          "xPt": 153.25,
+          "baselinePt": 196.65,
+          "spans": [
+            {
+              "text": "line beside the wrapped cropped rotated image. Word3 sample text fills the line",
+              "xPt": 153.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "beside the wrapped cropped rotated image. Word4 sample text fills the line beside",
+          "xPt": 153.25,
+          "baselinePt": 211.15,
+          "spans": [
+            {
+              "text": "beside the wrapped cropped rotated image. Word4 sample text fills the line beside",
+              "xPt": 153.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the wrapped cropped rotated image. Word5 sample text fills the line beside the",
+          "xPt": 153.25,
+          "baselinePt": 225.65,
+          "spans": [
+            {
+              "text": "the wrapped cropped rotated image. Word5 sample text fills the line beside the",
+              "xPt": 153.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "wrapped cropped rotated image. Word6 sample text fills the line beside the wrapped",
+          "xPt": 153.25,
+          "baselinePt": 240.15,
+          "spans": [
+            {
+              "text": "wrapped cropped rotated image. Word6 sample text fills the line beside the wrapped",
+              "xPt": 153.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "cropped rotated image. Word7 sample text fills the line beside the wrapped cropped",
+          "xPt": 153.25,
+          "baselinePt": 254.65,
+          "spans": [
+            {
+              "text": "cropped rotated image. Word7 sample text fills the line beside the wrapped cropped",
+              "xPt": 153.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated image. Word8 sample text fills the line beside the wrapped cropped rotated",
+          "xPt": 153.25,
+          "baselinePt": 269.15,
+          "spans": [
+            {
+              "text": "rotated image. Word8 sample text fills the line beside the wrapped cropped rotated",
+              "xPt": 153.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "image. Word9 sample text fills the line beside the wrapped cropped rotated image.",
+          "xPt": 153.25,
+          "baselinePt": 283.65,
+          "spans": [
+            {
+              "text": "image. Word9 sample text fills the line beside the wrapped cropped rotated image.",
+              "xPt": 153.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Word10 sample text fills the line beside the wrapped cropped rotated image. Word11",
+          "xPt": 153.25,
+          "baselinePt": 298.15,
+          "spans": [
+            {
+              "text": "Word10 sample text fills the line beside the wrapped cropped rotated image. Word11",
+              "xPt": 153.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "sample text fills the line beside the wrapped cropped rotated image. Word12 sample text fills the line",
+          "xPt": 72.1,
+          "baselinePt": 312.65,
+          "spans": [
+            {
+              "text": "sample text fills the line beside the wrapped cropped rotated image. Word12 sample text fills the line",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "beside the wrapped cropped rotated image.",
+          "xPt": 72.1,
+          "baselinePt": 327.15,
+          "spans": [
+            {
+              "text": "beside the wrapped cropped rotated image.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Following paragraph after wrapped cropped rotation.",
+          "xPt": 72.1,
+          "baselinePt": 349.65,
+          "spans": [
+            {
+              "text": "Following paragraph after wrapped cropped rotation.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer page 2 of 2",
+          "xPt": 265.35,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer page 2 of 2",
+              "xPt": 265.35,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 303.35,
+          "yPt": 35.4,
+          "widthPt": 56.85,
+          "heightPt": 56.7
+        },
+        {
+          "xPt": 263.2,
+          "yPt": 44.95,
+          "widthPt": 54.0,
+          "heightPt": 108.0
+        },
+        {
+          "xPt": 17.85,
+          "yPt": 71.95,
+          "widthPt": 216.3,
+          "heightPt": 54.0
+        },
+        {
+          "xPt": 432.0,
+          "yPt": 114.55,
+          "widthPt": 108.0,
+          "heightPt": 108.3
+        },
+        {
+          "xPt": 72.0,
+          "yPt": 193.45,
+          "widthPt": 72.05,
+          "heightPt": 108.0
+        },
+        {
+          "xPt": 425.15,
+          "yPt": 685.75,
+          "widthPt": 56.75,
+          "heightPt": 56.7
+        }
+      ]
+    }
+  ]
+}

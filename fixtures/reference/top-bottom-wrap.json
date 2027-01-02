@@ -1,0 +1,214 @@
+{
+  "fixture": "top-bottom-wrap.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Word1 sample text fills the line above and below the wrapped image. Word2 sample text fills the",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Word1 sample text fills the line above and below the wrapped image. Word2 sample text fills the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "line above and below the wrapped image. Word3 sample text fills the line above and below the",
+          "xPt": 72.1,
+          "baselinePt": 97.2,
+          "spans": [
+            {
+              "text": "line above and below the wrapped image. Word3 sample text fills the line above and below the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "wrapped image. Word4 sample text fills the line above and below the wrapped image. Word5",
+          "xPt": 72.1,
+          "baselinePt": 111.7,
+          "spans": [
+            {
+              "text": "wrapped image. Word4 sample text fills the line above and below the wrapped image. Word5",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "sample text fills the line above and below the wrapped image. Word6 sample text fills the line above",
+          "xPt": 72.1,
+          "baselinePt": 126.2,
+          "spans": [
+            {
+              "text": "sample text fills the line above and below the wrapped image. Word6 sample text fills the line above",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "and below the wrapped image. Word7 sample text fills the line above and below the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 140.7,
+          "spans": [
+            {
+              "text": "and below the wrapped image. Word7 sample text fills the line above and below the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "image. Word8 sample text fills the line above and below the wrapped image. Word9 sample text fills",
+          "xPt": 72.1,
+          "baselinePt": 220.7,
+          "spans": [
+            {
+              "text": "image. Word8 sample text fills the line above and below the wrapped image. Word9 sample text fills",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the line above and below the wrapped image. Word10 sample text fills the line above and below the",
+          "xPt": 72.1,
+          "baselinePt": 235.2,
+          "spans": [
+            {
+              "text": "the line above and below the wrapped image. Word10 sample text fills the line above and below the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "wrapped image. Word11 sample text fills the line above and below the wrapped image. Word12",
+          "xPt": 72.1,
+          "baselinePt": 249.7,
+          "spans": [
+            {
+              "text": "wrapped image. Word11 sample text fills the line above and below the wrapped image. Word12",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "sample text fills the line above and below the wrapped image. Word13 sample text fills the line",
+          "xPt": 72.1,
+          "baselinePt": 264.2,
+          "spans": [
+            {
+              "text": "sample text fills the line above and below the wrapped image. Word13 sample text fills the line",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "above and below the wrapped image. Word14 sample text fills the line above and below the",
+          "xPt": 72.1,
+          "baselinePt": 278.7,
+          "spans": [
+            {
+              "text": "above and below the wrapped image. Word14 sample text fills the line above and below the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "wrapped image. Word15 sample text fills the line above and below the wrapped image.",
+          "xPt": 72.1,
+          "baselinePt": 293.2,
+          "spans": [
+            {
+              "text": "wrapped image. Word15 sample text fills the line above and below the wrapped image.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Following paragraph below the wrapped image.",
+          "xPt": 72.1,
+          "baselinePt": 315.7,
+          "spans": [
+            {
+              "text": "Following paragraph below the wrapped image.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 207.65,
+          "yPt": 149.95,
+          "widthPt": 180.0,
+          "heightPt": 54.0
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Second page starts normally.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Second page starts normally.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

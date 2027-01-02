@@ -1,0 +1,115 @@
+{
+  "fixture": "table-indent.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before indented tables.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before indented tables.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left indent.",
+          "xPt": 108.1,
+          "baselinePt": 105.7,
+          "spans": [
+            {
+              "text": "Left indent.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between left and center.",
+          "xPt": 72.1,
+          "baselinePt": 128.65,
+          "spans": [
+            {
+              "text": "Between left and center.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Center indent.",
+          "xPt": 236.5,
+          "baselinePt": 151.65,
+          "spans": [
+            {
+              "text": "Center indent.",
+              "xPt": 236.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between center and right.",
+          "xPt": 72.1,
+          "baselinePt": 174.6,
+          "spans": [
+            {
+              "text": "Between center and right.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Right indent.",
+          "xPt": 395.5,
+          "baselinePt": 197.6,
+          "spans": [
+            {
+              "text": "Right indent.",
+              "xPt": 395.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After indented tables.",
+          "xPt": 72.1,
+          "baselinePt": 220.55,
+          "spans": [
+            {
+              "text": "After indented tables.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

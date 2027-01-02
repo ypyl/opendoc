@@ -1,0 +1,115 @@
+{
+  "fixture": "underline-styles.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header: Wavy head.",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header: Wavy head.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before styled underlines.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before styled underlines.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body: Dotted plain Dashed Wavy Heavy dotted Bold red.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Body: Dotted plain Dashed Wavy Heavy dotted",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Bold red",
+              "xPt": 283.15,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": ".",
+              "xPt": 321.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell: Wavy cell.",
+          "xPt": 77.25,
+          "baselinePt": 128.2,
+          "spans": [
+            {
+              "text": "Cell: Wavy cell.",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After styled underlines.",
+          "xPt": 72.1,
+          "baselinePt": 151.15,
+          "spans": [
+            {
+              "text": "After styled underlines.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer: Dashed foot.",
+          "xPt": 72.1,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer: Dashed foot.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

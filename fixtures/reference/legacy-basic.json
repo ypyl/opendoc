@@ -1,0 +1,1018 @@
+{
+  "fixture": "legacy-basic.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Legacy paragraph one carries ordinary text in the stored default font and wraps across more than",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Legacy paragraph one carries ordinary text in the stored default font and wraps across more than",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "one line of the stored page width.",
+          "xPt": 90.1,
+          "baselinePt": 97.05,
+          "spans": [
+            {
+              "text": "one line of the stored page width.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Centred bold fourteen point italic underlined struck",
+          "xPt": 181.1,
+          "baselinePt": 128.3,
+          "spans": [
+            {
+              "text": "Centred bold fourteen point",
+              "xPt": 181.1,
+              "font": "Calibri-Bold",
+              "sizePt": 14.0,
+              "flags": 16
+            },
+            {
+              "text": "italic underlined",
+              "xPt": 347.85,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            },
+            {
+              "text": "struck",
+              "xPt": 419.4,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Right aligned hanging paragraph with stored spacing and indents that wraps across more",
+          "xPt": 125.3,
+          "baselinePt": 165.65,
+          "spans": [
+            {
+              "text": "Right aligned hanging paragraph with stored spacing and indents that wraps across more",
+              "xPt": 125.3,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "than one line.",
+          "xPt": 460.55,
+          "baselinePt": 180.0,
+          "spans": [
+            {
+              "text": "than one line.",
+              "xPt": 460.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Justified legacy paragraph with a first line indent and one and a half line spacing keeps the",
+          "xPt": 126.1,
+          "baselinePt": 200.35,
+          "spans": [
+            {
+              "text": "Justified legacy paragraph with a first line indent and one and a half line spacing keeps the",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "reference line breaks while the stored engine fields text across the full measure of the page for",
+          "xPt": 90.1,
+          "baselinePt": 220.5,
+          "spans": [
+            {
+              "text": "reference line breaks while the stored engine fields text across the full measure of the page for",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "every wrapped line in this block.",
+          "xPt": 90.1,
+          "baselinePt": 240.65,
+          "spans": [
+            {
+              "text": "every wrapped line in this block.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Exact eighteen point line spacing in a legacy paragraph.",
+          "xPt": 90.1,
+          "baselinePt": 270.5,
+          "spans": [
+            {
+              "text": "Exact eighteen point line spacing in a legacy paragraph.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "This paragraph ends with an explicit stored page break.",
+          "xPt": 90.1,
+          "baselinePt": 292.8,
+          "spans": [
+            {
+              "text": "This paragraph ends with an explicit stored page break.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Explicit page break placed this paragraph on page two.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Explicit page break placed this paragraph on page two.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy1 Legacy2 Legacy3 Legacy4 Legacy5 Legacy6 Legacy7 Legacy8 Legacy9 Legacy10 Legacy11",
+          "xPt": 90.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "Legacy1 Legacy2 Legacy3 Legacy4 Legacy5 Legacy6 Legacy7 Legacy8 Legacy9 Legacy10 Legacy11",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy12 Legacy13 Legacy14 Legacy15 Legacy16 Legacy17 Legacy18 Legacy19 Legacy20 Legacy21",
+          "xPt": 90.1,
+          "baselinePt": 119.4,
+          "spans": [
+            {
+              "text": "Legacy12 Legacy13 Legacy14 Legacy15 Legacy16 Legacy17 Legacy18 Legacy19 Legacy20 Legacy21",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy22 Legacy23 Legacy24 Legacy25 Legacy26 Legacy27 Legacy28 Legacy29 Legacy30 Legacy31",
+          "xPt": 90.1,
+          "baselinePt": 133.75,
+          "spans": [
+            {
+              "text": "Legacy22 Legacy23 Legacy24 Legacy25 Legacy26 Legacy27 Legacy28 Legacy29 Legacy30 Legacy31",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy32 Legacy33 Legacy34 Legacy35 Legacy36 Legacy37 Legacy38 Legacy39 Legacy40 Legacy41",
+          "xPt": 90.1,
+          "baselinePt": 148.1,
+          "spans": [
+            {
+              "text": "Legacy32 Legacy33 Legacy34 Legacy35 Legacy36 Legacy37 Legacy38 Legacy39 Legacy40 Legacy41",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy42 Legacy43 Legacy44 Legacy45 Legacy46 Legacy47 Legacy48 Legacy49 Legacy50 Legacy51",
+          "xPt": 90.1,
+          "baselinePt": 162.45,
+          "spans": [
+            {
+              "text": "Legacy42 Legacy43 Legacy44 Legacy45 Legacy46 Legacy47 Legacy48 Legacy49 Legacy50 Legacy51",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy52 Legacy53 Legacy54 Legacy55 Legacy56 Legacy57 Legacy58 Legacy59 Legacy60 Legacy61",
+          "xPt": 90.1,
+          "baselinePt": 176.8,
+          "spans": [
+            {
+              "text": "Legacy52 Legacy53 Legacy54 Legacy55 Legacy56 Legacy57 Legacy58 Legacy59 Legacy60 Legacy61",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy62 Legacy63 Legacy64 Legacy65 Legacy66 Legacy67 Legacy68 Legacy69 Legacy70 Legacy71",
+          "xPt": 90.1,
+          "baselinePt": 191.15,
+          "spans": [
+            {
+              "text": "Legacy62 Legacy63 Legacy64 Legacy65 Legacy66 Legacy67 Legacy68 Legacy69 Legacy70 Legacy71",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy72 Legacy73 Legacy74 Legacy75 Legacy76 Legacy77 Legacy78 Legacy79 Legacy80 Legacy81",
+          "xPt": 90.1,
+          "baselinePt": 205.5,
+          "spans": [
+            {
+              "text": "Legacy72 Legacy73 Legacy74 Legacy75 Legacy76 Legacy77 Legacy78 Legacy79 Legacy80 Legacy81",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy82 Legacy83 Legacy84 Legacy85 Legacy86 Legacy87 Legacy88 Legacy89 Legacy90 Legacy91",
+          "xPt": 90.1,
+          "baselinePt": 219.85,
+          "spans": [
+            {
+              "text": "Legacy82 Legacy83 Legacy84 Legacy85 Legacy86 Legacy87 Legacy88 Legacy89 Legacy90 Legacy91",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy92 Legacy93 Legacy94 Legacy95 Legacy96 Legacy97 Legacy98 Legacy99 Legacy100 Legacy101",
+          "xPt": 90.1,
+          "baselinePt": 234.2,
+          "spans": [
+            {
+              "text": "Legacy92 Legacy93 Legacy94 Legacy95 Legacy96 Legacy97 Legacy98 Legacy99 Legacy100 Legacy101",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy102 Legacy103 Legacy104 Legacy105 Legacy106 Legacy107 Legacy108 Legacy109 Legacy110",
+          "xPt": 90.1,
+          "baselinePt": 248.55,
+          "spans": [
+            {
+              "text": "Legacy102 Legacy103 Legacy104 Legacy105 Legacy106 Legacy107 Legacy108 Legacy109 Legacy110",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy111 Legacy112 Legacy113 Legacy114 Legacy115 Legacy116 Legacy117 Legacy118 Legacy119",
+          "xPt": 90.1,
+          "baselinePt": 262.9,
+          "spans": [
+            {
+              "text": "Legacy111 Legacy112 Legacy113 Legacy114 Legacy115 Legacy116 Legacy117 Legacy118 Legacy119",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy120 Legacy121 Legacy122 Legacy123 Legacy124 Legacy125 Legacy126 Legacy127 Legacy128",
+          "xPt": 90.1,
+          "baselinePt": 277.25,
+          "spans": [
+            {
+              "text": "Legacy120 Legacy121 Legacy122 Legacy123 Legacy124 Legacy125 Legacy126 Legacy127 Legacy128",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy129 Legacy130 Legacy131 Legacy132 Legacy133 Legacy134 Legacy135 Legacy136 Legacy137",
+          "xPt": 90.1,
+          "baselinePt": 291.6,
+          "spans": [
+            {
+              "text": "Legacy129 Legacy130 Legacy131 Legacy132 Legacy133 Legacy134 Legacy135 Legacy136 Legacy137",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy138 Legacy139 Legacy140 Legacy141 Legacy142 Legacy143 Legacy144 Legacy145 Legacy146",
+          "xPt": 90.1,
+          "baselinePt": 305.95,
+          "spans": [
+            {
+              "text": "Legacy138 Legacy139 Legacy140 Legacy141 Legacy142 Legacy143 Legacy144 Legacy145 Legacy146",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy147 Legacy148 Legacy149 Legacy150 Legacy151 Legacy152 Legacy153 Legacy154 Legacy155",
+          "xPt": 90.1,
+          "baselinePt": 320.3,
+          "spans": [
+            {
+              "text": "Legacy147 Legacy148 Legacy149 Legacy150 Legacy151 Legacy152 Legacy153 Legacy154 Legacy155",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy156 Legacy157 Legacy158 Legacy159 Legacy160 Legacy161 Legacy162 Legacy163 Legacy164",
+          "xPt": 90.1,
+          "baselinePt": 334.65,
+          "spans": [
+            {
+              "text": "Legacy156 Legacy157 Legacy158 Legacy159 Legacy160 Legacy161 Legacy162 Legacy163 Legacy164",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy165 Legacy166 Legacy167 Legacy168 Legacy169 Legacy170 Legacy171 Legacy172 Legacy173",
+          "xPt": 90.1,
+          "baselinePt": 349.0,
+          "spans": [
+            {
+              "text": "Legacy165 Legacy166 Legacy167 Legacy168 Legacy169 Legacy170 Legacy171 Legacy172 Legacy173",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy174 Legacy175 Legacy176 Legacy177 Legacy178 Legacy179 Legacy180 Legacy181 Legacy182",
+          "xPt": 90.1,
+          "baselinePt": 363.35,
+          "spans": [
+            {
+              "text": "Legacy174 Legacy175 Legacy176 Legacy177 Legacy178 Legacy179 Legacy180 Legacy181 Legacy182",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy183 Legacy184 Legacy185 Legacy186 Legacy187 Legacy188 Legacy189 Legacy190 Legacy191",
+          "xPt": 90.1,
+          "baselinePt": 377.7,
+          "spans": [
+            {
+              "text": "Legacy183 Legacy184 Legacy185 Legacy186 Legacy187 Legacy188 Legacy189 Legacy190 Legacy191",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy192 Legacy193 Legacy194 Legacy195 Legacy196 Legacy197 Legacy198 Legacy199 Legacy200",
+          "xPt": 90.1,
+          "baselinePt": 392.05,
+          "spans": [
+            {
+              "text": "Legacy192 Legacy193 Legacy194 Legacy195 Legacy196 Legacy197 Legacy198 Legacy199 Legacy200",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy201 Legacy202 Legacy203 Legacy204 Legacy205 Legacy206 Legacy207 Legacy208 Legacy209",
+          "xPt": 90.1,
+          "baselinePt": 406.4,
+          "spans": [
+            {
+              "text": "Legacy201 Legacy202 Legacy203 Legacy204 Legacy205 Legacy206 Legacy207 Legacy208 Legacy209",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy210 Legacy211 Legacy212 Legacy213 Legacy214 Legacy215 Legacy216 Legacy217 Legacy218",
+          "xPt": 90.1,
+          "baselinePt": 420.75,
+          "spans": [
+            {
+              "text": "Legacy210 Legacy211 Legacy212 Legacy213 Legacy214 Legacy215 Legacy216 Legacy217 Legacy218",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy219 Legacy220 Legacy221 Legacy222 Legacy223 Legacy224 Legacy225 Legacy226 Legacy227",
+          "xPt": 90.1,
+          "baselinePt": 435.1,
+          "spans": [
+            {
+              "text": "Legacy219 Legacy220 Legacy221 Legacy222 Legacy223 Legacy224 Legacy225 Legacy226 Legacy227",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy228 Legacy229 Legacy230 Legacy231 Legacy232 Legacy233 Legacy234 Legacy235 Legacy236",
+          "xPt": 90.1,
+          "baselinePt": 449.45,
+          "spans": [
+            {
+              "text": "Legacy228 Legacy229 Legacy230 Legacy231 Legacy232 Legacy233 Legacy234 Legacy235 Legacy236",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy237 Legacy238 Legacy239 Legacy240 Legacy241 Legacy242 Legacy243 Legacy244 Legacy245",
+          "xPt": 90.1,
+          "baselinePt": 463.8,
+          "spans": [
+            {
+              "text": "Legacy237 Legacy238 Legacy239 Legacy240 Legacy241 Legacy242 Legacy243 Legacy244 Legacy245",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy246 Legacy247 Legacy248 Legacy249 Legacy250 Legacy251 Legacy252 Legacy253 Legacy254",
+          "xPt": 90.1,
+          "baselinePt": 478.15,
+          "spans": [
+            {
+              "text": "Legacy246 Legacy247 Legacy248 Legacy249 Legacy250 Legacy251 Legacy252 Legacy253 Legacy254",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy255 Legacy256 Legacy257 Legacy258 Legacy259 Legacy260 Legacy261 Legacy262 Legacy263",
+          "xPt": 90.1,
+          "baselinePt": 492.5,
+          "spans": [
+            {
+              "text": "Legacy255 Legacy256 Legacy257 Legacy258 Legacy259 Legacy260 Legacy261 Legacy262 Legacy263",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy264 Legacy265 Legacy266 Legacy267 Legacy268 Legacy269 Legacy270 Legacy271 Legacy272",
+          "xPt": 90.1,
+          "baselinePt": 506.85,
+          "spans": [
+            {
+              "text": "Legacy264 Legacy265 Legacy266 Legacy267 Legacy268 Legacy269 Legacy270 Legacy271 Legacy272",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy273 Legacy274 Legacy275 Legacy276 Legacy277 Legacy278 Legacy279 Legacy280 Legacy281",
+          "xPt": 90.1,
+          "baselinePt": 521.2,
+          "spans": [
+            {
+              "text": "Legacy273 Legacy274 Legacy275 Legacy276 Legacy277 Legacy278 Legacy279 Legacy280 Legacy281",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy282 Legacy283 Legacy284 Legacy285 Legacy286 Legacy287 Legacy288 Legacy289 Legacy290",
+          "xPt": 90.1,
+          "baselinePt": 535.55,
+          "spans": [
+            {
+              "text": "Legacy282 Legacy283 Legacy284 Legacy285 Legacy286 Legacy287 Legacy288 Legacy289 Legacy290",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy291 Legacy292 Legacy293 Legacy294 Legacy295 Legacy296 Legacy297 Legacy298 Legacy299",
+          "xPt": 90.1,
+          "baselinePt": 549.9,
+          "spans": [
+            {
+              "text": "Legacy291 Legacy292 Legacy293 Legacy294 Legacy295 Legacy296 Legacy297 Legacy298 Legacy299",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy300 Legacy301 Legacy302 Legacy303 Legacy304 Legacy305 Legacy306 Legacy307 Legacy308",
+          "xPt": 90.1,
+          "baselinePt": 564.25,
+          "spans": [
+            {
+              "text": "Legacy300 Legacy301 Legacy302 Legacy303 Legacy304 Legacy305 Legacy306 Legacy307 Legacy308",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy309 Legacy310 Legacy311 Legacy312 Legacy313 Legacy314 Legacy315 Legacy316 Legacy317",
+          "xPt": 90.1,
+          "baselinePt": 578.6,
+          "spans": [
+            {
+              "text": "Legacy309 Legacy310 Legacy311 Legacy312 Legacy313 Legacy314 Legacy315 Legacy316 Legacy317",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy318 Legacy319 Legacy320 Legacy321 Legacy322 Legacy323 Legacy324 Legacy325 Legacy326",
+          "xPt": 90.1,
+          "baselinePt": 592.95,
+          "spans": [
+            {
+              "text": "Legacy318 Legacy319 Legacy320 Legacy321 Legacy322 Legacy323 Legacy324 Legacy325 Legacy326",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy327 Legacy328 Legacy329 Legacy330 Legacy331 Legacy332 Legacy333 Legacy334 Legacy335",
+          "xPt": 90.1,
+          "baselinePt": 607.3,
+          "spans": [
+            {
+              "text": "Legacy327 Legacy328 Legacy329 Legacy330 Legacy331 Legacy332 Legacy333 Legacy334 Legacy335",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy336 Legacy337 Legacy338 Legacy339 Legacy340 Legacy341 Legacy342 Legacy343 Legacy344",
+          "xPt": 90.1,
+          "baselinePt": 621.65,
+          "spans": [
+            {
+              "text": "Legacy336 Legacy337 Legacy338 Legacy339 Legacy340 Legacy341 Legacy342 Legacy343 Legacy344",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy345 Legacy346 Legacy347 Legacy348 Legacy349 Legacy350 Legacy351 Legacy352 Legacy353",
+          "xPt": 90.1,
+          "baselinePt": 636.0,
+          "spans": [
+            {
+              "text": "Legacy345 Legacy346 Legacy347 Legacy348 Legacy349 Legacy350 Legacy351 Legacy352 Legacy353",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy354 Legacy355 Legacy356 Legacy357 Legacy358 Legacy359 Legacy360 Legacy361 Legacy362",
+          "xPt": 90.1,
+          "baselinePt": 650.35,
+          "spans": [
+            {
+              "text": "Legacy354 Legacy355 Legacy356 Legacy357 Legacy358 Legacy359 Legacy360 Legacy361 Legacy362",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy363 Legacy364 Legacy365 Legacy366 Legacy367 Legacy368 Legacy369 Legacy370 Legacy371",
+          "xPt": 90.1,
+          "baselinePt": 664.7,
+          "spans": [
+            {
+              "text": "Legacy363 Legacy364 Legacy365 Legacy366 Legacy367 Legacy368 Legacy369 Legacy370 Legacy371",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy372 Legacy373 Legacy374 Legacy375 Legacy376 Legacy377 Legacy378 Legacy379 Legacy380",
+          "xPt": 90.1,
+          "baselinePt": 679.05,
+          "spans": [
+            {
+              "text": "Legacy372 Legacy373 Legacy374 Legacy375 Legacy376 Legacy377 Legacy378 Legacy379 Legacy380",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy381 Legacy382 Legacy383 Legacy384 Legacy385 Legacy386 Legacy387 Legacy388 Legacy389",
+          "xPt": 90.1,
+          "baselinePt": 693.4,
+          "spans": [
+            {
+              "text": "Legacy381 Legacy382 Legacy383 Legacy384 Legacy385 Legacy386 Legacy387 Legacy388 Legacy389",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy390 Legacy391 Legacy392 Legacy393 Legacy394 Legacy395 Legacy396 Legacy397 Legacy398",
+          "xPt": 90.1,
+          "baselinePt": 707.75,
+          "spans": [
+            {
+              "text": "Legacy390 Legacy391 Legacy392 Legacy393 Legacy394 Legacy395 Legacy396 Legacy397 Legacy398",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Legacy399 Legacy400 Legacy401 Legacy402 Legacy403 Legacy404 Legacy405 Legacy406 Legacy407",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Legacy399 Legacy400 Legacy401 Legacy402 Legacy403 Legacy404 Legacy405 Legacy406 Legacy407",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy408 Legacy409 Legacy410 Legacy411 Legacy412 Legacy413 Legacy414 Legacy415 Legacy416",
+          "xPt": 90.1,
+          "baselinePt": 97.05,
+          "spans": [
+            {
+              "text": "Legacy408 Legacy409 Legacy410 Legacy411 Legacy412 Legacy413 Legacy414 Legacy415 Legacy416",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy417 Legacy418 Legacy419 Legacy420 Legacy421 Legacy422 Legacy423 Legacy424 Legacy425",
+          "xPt": 90.1,
+          "baselinePt": 111.4,
+          "spans": [
+            {
+              "text": "Legacy417 Legacy418 Legacy419 Legacy420 Legacy421 Legacy422 Legacy423 Legacy424 Legacy425",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy426 Legacy427 Legacy428 Legacy429 Legacy430 Legacy431 Legacy432 Legacy433 Legacy434",
+          "xPt": 90.1,
+          "baselinePt": 125.75,
+          "spans": [
+            {
+              "text": "Legacy426 Legacy427 Legacy428 Legacy429 Legacy430 Legacy431 Legacy432 Legacy433 Legacy434",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy435 Legacy436 Legacy437 Legacy438 Legacy439 Legacy440 Legacy441 Legacy442 Legacy443",
+          "xPt": 90.1,
+          "baselinePt": 140.1,
+          "spans": [
+            {
+              "text": "Legacy435 Legacy436 Legacy437 Legacy438 Legacy439 Legacy440 Legacy441 Legacy442 Legacy443",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy444 Legacy445 Legacy446 Legacy447 Legacy448 Legacy449 Legacy450 Legacy451 Legacy452",
+          "xPt": 90.1,
+          "baselinePt": 154.45,
+          "spans": [
+            {
+              "text": "Legacy444 Legacy445 Legacy446 Legacy447 Legacy448 Legacy449 Legacy450 Legacy451 Legacy452",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy453 Legacy454 Legacy455 Legacy456 Legacy457 Legacy458 Legacy459 Legacy460 Legacy461",
+          "xPt": 90.1,
+          "baselinePt": 168.8,
+          "spans": [
+            {
+              "text": "Legacy453 Legacy454 Legacy455 Legacy456 Legacy457 Legacy458 Legacy459 Legacy460 Legacy461",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy462 Legacy463 Legacy464 Legacy465 Legacy466 Legacy467 Legacy468 Legacy469 Legacy470",
+          "xPt": 90.1,
+          "baselinePt": 183.15,
+          "spans": [
+            {
+              "text": "Legacy462 Legacy463 Legacy464 Legacy465 Legacy466 Legacy467 Legacy468 Legacy469 Legacy470",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy471 Legacy472 Legacy473 Legacy474 Legacy475 Legacy476 Legacy477 Legacy478 Legacy479",
+          "xPt": 90.1,
+          "baselinePt": 197.5,
+          "spans": [
+            {
+              "text": "Legacy471 Legacy472 Legacy473 Legacy474 Legacy475 Legacy476 Legacy477 Legacy478 Legacy479",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy480 Legacy481 Legacy482 Legacy483 Legacy484 Legacy485 Legacy486 Legacy487 Legacy488",
+          "xPt": 90.1,
+          "baselinePt": 211.85,
+          "spans": [
+            {
+              "text": "Legacy480 Legacy481 Legacy482 Legacy483 Legacy484 Legacy485 Legacy486 Legacy487 Legacy488",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy489 Legacy490 Legacy491 Legacy492 Legacy493 Legacy494 Legacy495 Legacy496 Legacy497",
+          "xPt": 90.1,
+          "baselinePt": 226.2,
+          "spans": [
+            {
+              "text": "Legacy489 Legacy490 Legacy491 Legacy492 Legacy493 Legacy494 Legacy495 Legacy496 Legacy497",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy498 Legacy499 Legacy500 Legacy501 Legacy502 Legacy503 Legacy504 Legacy505 Legacy506",
+          "xPt": 90.1,
+          "baselinePt": 240.55,
+          "spans": [
+            {
+              "text": "Legacy498 Legacy499 Legacy500 Legacy501 Legacy502 Legacy503 Legacy504 Legacy505 Legacy506",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy507 Legacy508 Legacy509 Legacy510 Legacy511 Legacy512 Legacy513 Legacy514 Legacy515",
+          "xPt": 90.1,
+          "baselinePt": 254.9,
+          "spans": [
+            {
+              "text": "Legacy507 Legacy508 Legacy509 Legacy510 Legacy511 Legacy512 Legacy513 Legacy514 Legacy515",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy516 Legacy517 Legacy518 Legacy519 Legacy520",
+          "xPt": 90.1,
+          "baselinePt": 269.25,
+          "spans": [
+            {
+              "text": "Legacy516 Legacy517 Legacy518 Legacy519 Legacy520",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Page break before starts this paragraph on a new page.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Page break before starts this paragraph on a new page.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "fixture": "paragraph-borders-stories.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header: bordered head.",
+          "xPt": 72.1,
+          "baselinePt": 51.1,
+          "spans": [
+            {
+              "text": "Header: bordered head.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before story borders.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before story borders.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell: bordered cell.",
+          "xPt": 77.5,
+          "baselinePt": 110.2,
+          "spans": [
+            {
+              "text": "Cell: bordered cell.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After story borders.",
+          "xPt": 72.1,
+          "baselinePt": 137.65,
+          "spans": [
+            {
+              "text": "After story borders.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer: bordered foot.",
+          "xPt": 72.1,
+          "baselinePt": 739.85,
+          "spans": [
+            {
+              "text": "Footer: bordered foot.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

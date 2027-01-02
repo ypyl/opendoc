@@ -1,0 +1,108 @@
+{
+  "fixture": "list-label-justification.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before justified list.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before justified list.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1. Left marker text.",
+          "xPt": 108.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "1.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Left marker text.",
+              "xPt": 144.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1. Center marker text.",
+          "xPt": 103.95,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "1.",
+              "xPt": 103.95,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Center marker text.",
+              "xPt": 144.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1. Right marker text.",
+          "xPt": 99.75,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "1.",
+              "xPt": 99.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Right marker text.",
+              "xPt": 144.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After justified list.",
+          "xPt": 72.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "After justified list.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

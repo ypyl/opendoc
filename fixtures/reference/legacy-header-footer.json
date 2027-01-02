@@ -1,0 +1,108 @@
+{
+  "fixture": "legacy-header-footer.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Legacy header",
+          "xPt": 282.45,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Legacy header",
+              "xPt": 282.45,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Before the legacy header and footer page break.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before the legacy header and footer page break.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Page 1 of 2",
+          "xPt": 490.9,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Page 1 of 2",
+              "xPt": 490.9,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Legacy header",
+          "xPt": 282.45,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Legacy header",
+              "xPt": 282.45,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "After the legacy header and footer page break.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "After the legacy header and footer page break.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Page 2 of 2",
+          "xPt": 490.9,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Page 2 of 2",
+              "xPt": 490.9,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

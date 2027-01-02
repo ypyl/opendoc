@@ -1,0 +1,94 @@
+{
+  "fixture": "legacy-nested-table.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before outer table.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before outer table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Outer before nested.",
+          "xPt": 77.0,
+          "baselinePt": 106.05,
+          "spans": [
+            {
+              "text": "Outer before nested.",
+              "xPt": 77.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Inner A Inner B",
+          "xPt": 82.65,
+          "baselinePt": 128.9,
+          "spans": [
+            {
+              "text": "Inner A",
+              "xPt": 82.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Inner B",
+              "xPt": 202.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Outer after nested.",
+          "xPt": 77.0,
+          "baselinePt": 151.7,
+          "spans": [
+            {
+              "text": "Outer after nested.",
+              "xPt": 77.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After outer table.",
+          "xPt": 72.1,
+          "baselinePt": 175.0,
+          "spans": [
+            {
+              "text": "After outer table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

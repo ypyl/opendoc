@@ -1,0 +1,143 @@
+{
+  "fixture": "cell-border-clearing.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before cell border clearing.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before cell border clearing.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cleared A. Cell B.",
+          "xPt": 77.5,
+          "baselinePt": 97.65,
+          "spans": [
+            {
+              "text": "Cleared A.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell B.",
+              "xPt": 227.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell C. Cleared D.",
+          "xPt": 77.5,
+          "baselinePt": 112.6,
+          "spans": [
+            {
+              "text": "Cell C.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cleared D.",
+              "xPt": 227.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between tables.",
+          "xPt": 72.1,
+          "baselinePt": 127.55,
+          "spans": [
+            {
+              "text": "Between tables.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Control A. Control B.",
+          "xPt": 76.75,
+          "baselinePt": 142.5,
+          "spans": [
+            {
+              "text": "Control A.",
+              "xPt": 76.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Control B.",
+              "xPt": 226.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Control C. Control D.",
+          "xPt": 76.75,
+          "baselinePt": 157.45,
+          "spans": [
+            {
+              "text": "Control C.",
+              "xPt": 76.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Control D.",
+              "xPt": 226.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After cell border clearing.",
+          "xPt": 72.1,
+          "baselinePt": 172.4,
+          "spans": [
+            {
+              "text": "After cell border clearing.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

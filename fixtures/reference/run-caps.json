@@ -1,0 +1,157 @@
+{
+  "fixture": "run-caps.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header: HEADER MIXED.",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header: HEADER MIXED.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before caps.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before caps.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body: MIXED CASE BODY plain ITALIC CAPPED TEXT.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Body:",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "MIXED CASE BODY",
+              "xPt": 100.05,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "plain",
+              "xPt": 185.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "ITALIC CAPPED TEXT",
+              "xPt": 212.05,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            },
+            {
+              "text": ".",
+              "xPt": 302.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "CAPPED TEXT WRAPS ACROSS SEVERAL LINES WITH UPPERCASE GLYPH ADVANCES SO THE LINE BREAKS",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "CAPPED TEXT WRAPS ACROSS SEVERAL LINES WITH UPPERCASE GLYPH ADVANCES SO THE LINE BREAKS",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "MATCH THE REFERENCE LAYOUT POSITIONS AND SPACING.",
+          "xPt": 72.1,
+          "baselinePt": 142.2,
+          "spans": [
+            {
+              "text": "MATCH THE REFERENCE LAYOUT POSITIONS AND SPACING.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell: CAPPED CELL.",
+          "xPt": 77.25,
+          "baselinePt": 165.2,
+          "spans": [
+            {
+              "text": "Cell: CAPPED CELL.",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After caps.",
+          "xPt": 72.1,
+          "baselinePt": 188.15,
+          "spans": [
+            {
+              "text": "After caps.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer: FOOTER MIXED.",
+          "xPt": 72.1,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer: FOOTER MIXED.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "fixture": "line-unit-spacing.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header first.",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header first.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Header before lines.",
+          "xPt": 72.1,
+          "baselinePt": 71.55,
+          "spans": [
+            {
+              "text": "Header before lines.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before line-unit spacing.",
+          "xPt": 72.1,
+          "baselinePt": 85.0,
+          "spans": [
+            {
+              "text": "Before line-unit spacing.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After lines 100.",
+          "xPt": 72.1,
+          "baselinePt": 98.45,
+          "spans": [
+            {
+              "text": "After lines 100.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Following after lines 100.",
+          "xPt": 72.1,
+          "baselinePt": 123.9,
+          "spans": [
+            {
+              "text": "Following after lines 100.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before lines 100.",
+          "xPt": 72.1,
+          "baselinePt": 149.35,
+          "spans": [
+            {
+              "text": "Before lines 100.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After lines 200.",
+          "xPt": 72.1,
+          "baselinePt": 162.8,
+          "spans": [
+            {
+              "text": "After lines 200.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Following after lines 200.",
+          "xPt": 72.1,
+          "baselinePt": 200.25,
+          "spans": [
+            {
+              "text": "Following after lines 200.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before lines 200.",
+          "xPt": 72.1,
+          "baselinePt": 237.7,
+          "spans": [
+            {
+              "text": "Before lines 200.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Explicit before 480.",
+          "xPt": 72.1,
+          "baselinePt": 275.15,
+          "spans": [
+            {
+              "text": "Explicit before 480.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Explicit before wins.",
+          "xPt": 72.1,
+          "baselinePt": 312.6,
+          "spans": [
+            {
+              "text": "Explicit before wins.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Explicit after 480.",
+          "xPt": 72.1,
+          "baselinePt": 326.05,
+          "spans": [
+            {
+              "text": "Explicit after 480.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Explicit after wins.",
+          "xPt": 72.1,
+          "baselinePt": 363.5,
+          "spans": [
+            {
+              "text": "Explicit after wins.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Following explicit after.",
+          "xPt": 72.1,
+          "baselinePt": 400.95,
+          "spans": [
+            {
+              "text": "Following explicit after.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell line one.",
+          "xPt": 77.5,
+          "baselinePt": 414.4,
+          "spans": [
+            {
+              "text": "Cell line one.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell line two.",
+          "xPt": 77.5,
+          "baselinePt": 439.85,
+          "spans": [
+            {
+              "text": "Cell line two.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After line-unit spacing.",
+          "xPt": 72.1,
+          "baselinePt": 453.3,
+          "spans": [
+            {
+              "text": "After line-unit spacing.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer first.",
+          "xPt": 72.1,
+          "baselinePt": 728.4,
+          "spans": [
+            {
+              "text": "Footer first.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer second.",
+          "xPt": 72.1,
+          "baselinePt": 753.85,
+          "spans": [
+            {
+              "text": "Footer second.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

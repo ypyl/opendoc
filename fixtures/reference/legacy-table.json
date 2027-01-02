@@ -1,0 +1,129 @@
+{
+  "fixture": "legacy-table.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before the legacy table.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before the legacy table.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell A1 wraps across several words in Cell B1 is centred in the wider column.",
+          "xPt": 95.5,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "Cell A1 wraps across several words in",
+              "xPt": 95.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell B1 is centred in the wider column.",
+              "xPt": 319.3,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "its narrower column.",
+          "xPt": 95.5,
+          "baselinePt": 119.4,
+          "spans": [
+            {
+              "text": "its narrower column.",
+              "xPt": 95.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell A2 bold italic Cell B2 wraps onto a second line because its column",
+          "xPt": 95.5,
+          "baselinePt": 141.7,
+          "spans": [
+            {
+              "text": "Cell A2",
+              "xPt": 95.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "bold",
+              "xPt": 128.8,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "italic",
+              "xPt": 151.65,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            },
+            {
+              "text": "Cell B2 wraps onto a second line because its column",
+              "xPt": 275.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "stores more text than fits on one line.",
+          "xPt": 275.5,
+          "baselinePt": 156.05,
+          "spans": [
+            {
+              "text": "stores more text than fits on one line.",
+              "xPt": 275.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After the legacy table.",
+          "xPt": 90.1,
+          "baselinePt": 178.35,
+          "spans": [
+            {
+              "text": "After the legacy table.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

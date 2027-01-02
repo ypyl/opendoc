@@ -1,0 +1,150 @@
+{
+  "fixture": "distribute-alignment.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Both: word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Both: word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word end.",
+          "xPt": 72.1,
+          "baselinePt": 97.2,
+          "spans": [
+            {
+              "text": "word word word word word word word word end.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Distribute: word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 119.7,
+          "spans": [
+            {
+              "text": "Distribute: word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word end.",
+          "xPt": 72.1,
+          "baselinePt": 134.2,
+          "spans": [
+            {
+              "text": "word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "word",
+              "xPt": 121.82,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "word",
+              "xPt": 171.54,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "word",
+              "xPt": 221.26,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "word",
+              "xPt": 271.01,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "word",
+              "xPt": 320.73,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "word",
+              "xPt": 370.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "word",
+              "xPt": 420.21,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "word",
+              "xPt": 469.93,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "end.",
+              "xPt": 519.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After distribute.",
+          "xPt": 72.1,
+          "baselinePt": 156.7,
+          "spans": [
+            {
+              "text": "After distribute.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

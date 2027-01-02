@@ -1,0 +1,87 @@
+{
+  "fixture": "paragraph-border-styles.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before styled borders.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before styled borders.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Dashed border.",
+          "xPt": 72.1,
+          "baselinePt": 111.2,
+          "spans": [
+            {
+              "text": "Dashed border.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Dotted border.",
+          "xPt": 72.1,
+          "baselinePt": 145.7,
+          "spans": [
+            {
+              "text": "Dotted border.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Double border.",
+          "xPt": 72.1,
+          "baselinePt": 184.2,
+          "spans": [
+            {
+              "text": "Double border.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After styled borders.",
+          "xPt": 72.1,
+          "baselinePt": 216.7,
+          "spans": [
+            {
+              "text": "After styled borders.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

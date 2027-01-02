@@ -1,0 +1,797 @@
+{
+  "fixture": "legacy-anchored-picture-wrapped-rotation.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Word1 sample text fills the line beside the wrapped rotated picture. Word2 sample",
+          "xPt": 135.15,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Word1 sample text fills the line beside the wrapped rotated picture. Word2 sample",
+              "xPt": 135.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "text fills the line beside the wrapped rotated picture. Word3 sample text fills the line",
+          "xPt": 135.15,
+          "baselinePt": 97.05,
+          "spans": [
+            {
+              "text": "text fills the line beside the wrapped rotated picture. Word3 sample text fills the line",
+              "xPt": 135.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "beside the wrapped rotated picture. Word4 sample text fills the line beside the",
+          "xPt": 135.15,
+          "baselinePt": 111.4,
+          "spans": [
+            {
+              "text": "beside the wrapped rotated picture. Word4 sample text fills the line beside the",
+              "xPt": 135.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "wrapped rotated picture. Word5 sample text fills the line beside the wrapped rotated",
+          "xPt": 135.15,
+          "baselinePt": 125.75,
+          "spans": [
+            {
+              "text": "wrapped rotated picture. Word5 sample text fills the line beside the wrapped rotated",
+              "xPt": 135.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "picture. Word6 sample text fills the line beside the wrapped rotated picture. Word7",
+          "xPt": 135.15,
+          "baselinePt": 140.1,
+          "spans": [
+            {
+              "text": "picture. Word6 sample text fills the line beside the wrapped rotated picture. Word7",
+              "xPt": 135.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "sample text fills the line beside the wrapped rotated picture. Word8 sample text fills",
+          "xPt": 135.15,
+          "baselinePt": 154.45,
+          "spans": [
+            {
+              "text": "sample text fills the line beside the wrapped rotated picture. Word8 sample text fills",
+              "xPt": 135.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the line beside the wrapped rotated picture. Word9 sample text fills the line beside",
+          "xPt": 135.15,
+          "baselinePt": 168.8,
+          "spans": [
+            {
+              "text": "the line beside the wrapped rotated picture. Word9 sample text fills the line beside",
+              "xPt": 135.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the wrapped rotated picture. Word10 sample text fills the line beside the wrapped",
+          "xPt": 135.15,
+          "baselinePt": 183.15,
+          "spans": [
+            {
+              "text": "the wrapped rotated picture. Word10 sample text fills the line beside the wrapped",
+              "xPt": 135.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word11 sample text fills the line beside the wrapped rotated picture.",
+          "xPt": 135.15,
+          "baselinePt": 197.5,
+          "spans": [
+            {
+              "text": "rotated picture. Word11 sample text fills the line beside the wrapped rotated picture.",
+              "xPt": 135.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Word12 sample text fills the line beside the wrapped rotated picture. Word13 sample text fills the",
+          "xPt": 72.1,
+          "baselinePt": 211.85,
+          "spans": [
+            {
+              "text": "Word12 sample text fills the line beside the wrapped rotated picture. Word13 sample text fills the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "line beside the wrapped rotated picture. Word14 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 226.2,
+          "spans": [
+            {
+              "text": "line beside the wrapped rotated picture. Word14 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word15 sample text fills the line beside the wrapped rotated picture. Word16",
+          "xPt": 72.1,
+          "baselinePt": 240.55,
+          "spans": [
+            {
+              "text": "rotated picture. Word15 sample text fills the line beside the wrapped rotated picture. Word16",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "sample text fills the line beside the wrapped rotated picture. Word17 sample text fills the line beside",
+          "xPt": 72.1,
+          "baselinePt": 254.9,
+          "spans": [
+            {
+              "text": "sample text fills the line beside the wrapped rotated picture. Word17 sample text fills the line beside",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the wrapped rotated picture. Word18 sample text fills the line beside the wrapped rotated picture.",
+          "xPt": 72.1,
+          "baselinePt": 269.25,
+          "spans": [
+            {
+              "text": "the wrapped rotated picture. Word18 sample text fills the line beside the wrapped rotated picture.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Word19 sample text fills the line beside the wrapped rotated picture. Word20 sample text fills the",
+          "xPt": 72.1,
+          "baselinePt": 283.6,
+          "spans": [
+            {
+              "text": "Word19 sample text fills the line beside the wrapped rotated picture. Word20 sample text fills the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "line beside the wrapped rotated picture. Word21 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 297.95,
+          "spans": [
+            {
+              "text": "line beside the wrapped rotated picture. Word21 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture.",
+          "xPt": 72.1,
+          "baselinePt": 312.3,
+          "spans": [
+            {
+              "text": "rotated picture.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After rounded 90 square wrap.",
+          "xPt": 72.1,
+          "baselinePt": 334.65,
+          "spans": [
+            {
+              "text": "After rounded 90 square wrap.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 72.05,
+          "yPt": 81.0,
+          "widthPt": 53.9,
+          "heightPt": 107.9
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Word1 sample text fills the line beside the wrapped rotated picture. Word2 sample text fills the line",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Word1 sample text fills the line beside the wrapped rotated picture. Word2 sample text fills the line",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "beside the wrapped rotated picture. Word3 sample text fills the line beside the wrapped rotated",
+          "xPt": 72.1,
+          "baselinePt": 97.05,
+          "spans": [
+            {
+              "text": "beside the wrapped rotated picture. Word3 sample text fills the line beside the wrapped rotated",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "picture. Word4 sample text fills the line beside the wrapped rotated picture. Word5 sample text fills",
+          "xPt": 72.1,
+          "baselinePt": 111.4,
+          "spans": [
+            {
+              "text": "picture. Word4 sample text fills the line beside the wrapped rotated picture. Word5 sample text fills",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the line beside the wrapped rotated picture. Word6 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 125.75,
+          "spans": [
+            {
+              "text": "the line beside the wrapped rotated picture. Word6 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word7 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 140.1,
+          "spans": [
+            {
+              "text": "rotated picture. Word7 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word8 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 154.45,
+          "spans": [
+            {
+              "text": "rotated picture. Word8 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word9 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 168.8,
+          "spans": [
+            {
+              "text": "rotated picture. Word9 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word10 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 183.15,
+          "spans": [
+            {
+              "text": "rotated picture. Word10 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word11 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 197.5,
+          "spans": [
+            {
+              "text": "rotated picture. Word11 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word12 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 211.85,
+          "spans": [
+            {
+              "text": "rotated picture. Word12 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word13 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 226.2,
+          "spans": [
+            {
+              "text": "rotated picture. Word13 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word14 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 240.55,
+          "spans": [
+            {
+              "text": "rotated picture. Word14 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word15 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 254.9,
+          "spans": [
+            {
+              "text": "rotated picture. Word15 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word16 sample text fills the line beside the wrapped rotated picture. Word17",
+          "xPt": 72.1,
+          "baselinePt": 269.25,
+          "spans": [
+            {
+              "text": "rotated picture. Word16 sample text fills the line beside the wrapped rotated picture. Word17",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "sample text fills the line beside the wrapped rotated picture. Word18 sample text fills the line beside",
+          "xPt": 72.1,
+          "baselinePt": 283.6,
+          "spans": [
+            {
+              "text": "sample text fills the line beside the wrapped rotated picture. Word18 sample text fills the line beside",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the wrapped rotated picture. Word19 sample text fills the line beside the wrapped rotated picture.",
+          "xPt": 72.1,
+          "baselinePt": 297.95,
+          "spans": [
+            {
+              "text": "the wrapped rotated picture. Word19 sample text fills the line beside the wrapped rotated picture.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Word20 sample text fills the line beside the wrapped rotated picture. Word21 sample text fills the",
+          "xPt": 72.1,
+          "baselinePt": 312.3,
+          "spans": [
+            {
+              "text": "Word20 sample text fills the line beside the wrapped rotated picture. Word21 sample text fills the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "line beside the wrapped rotated picture.",
+          "xPt": 72.1,
+          "baselinePt": 326.65,
+          "spans": [
+            {
+              "text": "line beside the wrapped rotated picture.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After angled square wrap.",
+          "xPt": 72.1,
+          "baselinePt": 349.0,
+          "spans": [
+            {
+              "text": "After angled square wrap.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 408.8,
+          "yPt": 131.7,
+          "widthPt": 114.45,
+          "heightPt": 114.45
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Word1 sample text fills the line beside the wrapped rotated picture. Word2 sample text fills the line",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Word1 sample text fills the line beside the wrapped rotated picture. Word2 sample text fills the line",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "beside the wrapped rotated picture. Word3 sample text fills the line beside the wrapped rotated",
+          "xPt": 72.1,
+          "baselinePt": 97.05,
+          "spans": [
+            {
+              "text": "beside the wrapped rotated picture. Word3 sample text fills the line beside the wrapped rotated",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "picture. Word4 sample text fills the line beside the wrapped rotated picture. Word5 sample text fills",
+          "xPt": 72.1,
+          "baselinePt": 111.4,
+          "spans": [
+            {
+              "text": "picture. Word4 sample text fills the line beside the wrapped rotated picture. Word5 sample text fills",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the line beside the wrapped rotated picture. Word6 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 125.75,
+          "spans": [
+            {
+              "text": "the line beside the wrapped rotated picture. Word6 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word7 sample text fills the line beside the wrapped rotated picture. Word8 sample",
+          "xPt": 72.1,
+          "baselinePt": 253.7,
+          "spans": [
+            {
+              "text": "rotated picture. Word7 sample text fills the line beside the wrapped rotated picture. Word8 sample",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "text fills the line beside the wrapped rotated picture. Word9 sample text fills the line beside the",
+          "xPt": 72.1,
+          "baselinePt": 268.05,
+          "spans": [
+            {
+              "text": "text fills the line beside the wrapped rotated picture. Word9 sample text fills the line beside the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "wrapped rotated picture. Word10 sample text fills the line beside the wrapped rotated picture.",
+          "xPt": 72.1,
+          "baselinePt": 282.4,
+          "spans": [
+            {
+              "text": "wrapped rotated picture. Word10 sample text fills the line beside the wrapped rotated picture.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Word11 sample text fills the line beside the wrapped rotated picture. Word12 sample text fills the",
+          "xPt": 72.1,
+          "baselinePt": 296.75,
+          "spans": [
+            {
+              "text": "Word11 sample text fills the line beside the wrapped rotated picture. Word12 sample text fills the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "line beside the wrapped rotated picture. Word13 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 311.1,
+          "spans": [
+            {
+              "text": "line beside the wrapped rotated picture. Word13 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word14 sample text fills the line beside the wrapped rotated picture. Word15",
+          "xPt": 72.1,
+          "baselinePt": 325.45,
+          "spans": [
+            {
+              "text": "rotated picture. Word14 sample text fills the line beside the wrapped rotated picture. Word15",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "sample text fills the line beside the wrapped rotated picture. Word16 sample text fills the line beside",
+          "xPt": 72.1,
+          "baselinePt": 339.8,
+          "spans": [
+            {
+              "text": "sample text fills the line beside the wrapped rotated picture. Word16 sample text fills the line beside",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the wrapped rotated picture. Word17 sample text fills the line beside the wrapped rotated picture.",
+          "xPt": 72.1,
+          "baselinePt": 354.15,
+          "spans": [
+            {
+              "text": "the wrapped rotated picture. Word17 sample text fills the line beside the wrapped rotated picture.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Word18 sample text fills the line beside the wrapped rotated picture. Word19 sample text fills the",
+          "xPt": 72.1,
+          "baselinePt": 368.5,
+          "spans": [
+            {
+              "text": "Word18 sample text fills the line beside the wrapped rotated picture. Word19 sample text fills the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "line beside the wrapped rotated picture. Word20 sample text fills the line beside the wrapped",
+          "xPt": 72.1,
+          "baselinePt": 382.85,
+          "spans": [
+            {
+              "text": "line beside the wrapped rotated picture. Word20 sample text fills the line beside the wrapped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "rotated picture. Word21 sample text fills the line beside the wrapped rotated picture.",
+          "xPt": 72.1,
+          "baselinePt": 397.2,
+          "spans": [
+            {
+              "text": "rotated picture. Word21 sample text fills the line beside the wrapped rotated picture.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After rotated top and bottom wrap.",
+          "xPt": 72.1,
+          "baselinePt": 419.55,
+          "spans": [
+            {
+              "text": "After rotated top and bottom wrap.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 72.05,
+          "yPt": 135.0,
+          "widthPt": 53.9,
+          "heightPt": 107.9
+        }
+      ]
+    }
+  ]
+}

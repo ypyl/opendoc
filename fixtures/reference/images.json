@@ -1,0 +1,80 @@
+{
+  "fixture": "images.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Figures follow.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Figures follow.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left right of the picture.",
+          "xPt": 72.1,
+          "baselinePt": 175.55,
+          "spans": [
+            {
+              "text": "Left",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "right of the picture.",
+              "xPt": 127.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After the pictures.",
+          "xPt": 72.1,
+          "baselinePt": 198.05,
+          "spans": [
+            {
+              "text": "After the pictures.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 72.0,
+          "yPt": 94.45,
+          "widthPt": 108.0,
+          "heightPt": 54.0
+        },
+        {
+          "xPt": 91.35,
+          "yPt": 157.5,
+          "widthPt": 36.0,
+          "heightPt": 18.0
+        }
+      ]
+    }
+  ]
+}

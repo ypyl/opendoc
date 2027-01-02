@@ -1,0 +1,73 @@
+{
+  "fixture": "theme-fonts.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Default theme major.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Default theme major.",
+              "xPt": 72.1,
+              "font": "Carlito",
+              "sizePt": 11.0,
+              "flags": 4
+            }
+          ]
+        },
+        {
+          "text": "Minor theme style.",
+          "xPt": 72.1,
+          "baselinePt": 96.15,
+          "spans": [
+            {
+              "text": "Minor theme style.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Direct minor theme.",
+          "xPt": 72.1,
+          "baselinePt": 109.6,
+          "spans": [
+            {
+              "text": "Direct minor theme.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Explicit major font.",
+          "xPt": 72.1,
+          "baselinePt": 123.05,
+          "spans": [
+            {
+              "text": "Explicit major font.",
+              "xPt": 72.1,
+              "font": "Carlito",
+              "sizePt": 11.0,
+              "flags": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

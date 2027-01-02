@@ -1,0 +1,164 @@
+{
+  "fixture": "legacy-unsupported.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before the legacy table.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before the legacy table.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell A1 Cell B1",
+          "xPt": 95.5,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "Cell A1",
+              "xPt": 95.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell B1",
+              "xPt": 320.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell A2 Cell B2",
+          "xPt": 95.5,
+          "baselinePt": 127.35,
+          "spans": [
+            {
+              "text": "Cell A2",
+              "xPt": 95.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell B2",
+              "xPt": 320.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between the legacy table and list.",
+          "xPt": 90.1,
+          "baselinePt": 149.65,
+          "spans": [
+            {
+              "text": "Between the legacy table and list.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": " First bullet",
+          "xPt": 108.1,
+          "baselinePt": 172.35,
+          "spans": [
+            {
+              "text": "",
+              "xPt": 108.1,
+              "font": "SymbolMT",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "First bullet",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": " Second bullet",
+          "xPt": 108.1,
+          "baselinePt": 195.1,
+          "spans": [
+            {
+              "text": "",
+              "xPt": 108.1,
+              "font": "SymbolMT",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Second bullet",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": " Third bullet",
+          "xPt": 108.1,
+          "baselinePt": 217.85,
+          "spans": [
+            {
+              "text": "",
+              "xPt": 108.1,
+              "font": "SymbolMT",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Third bullet",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After the legacy list.",
+          "xPt": 90.1,
+          "baselinePt": 240.25,
+          "spans": [
+            {
+              "text": "After the legacy list.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

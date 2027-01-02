@@ -1,0 +1,108 @@
+{
+  "fixture": "row-table-property-exceptions.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before row exceptions.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before row exceptions.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Base one. Base two.",
+          "xPt": 76.6,
+          "baselinePt": 97.15,
+          "spans": [
+            {
+              "text": "Base one.",
+              "xPt": 76.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Base two.",
+              "xPt": 226.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Except one. Except two.",
+          "xPt": 107.6,
+          "baselinePt": 111.6,
+          "spans": [
+            {
+              "text": "Except one.",
+              "xPt": 107.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Except two.",
+              "xPt": 257.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Last one. Last two.",
+          "xPt": 89.6,
+          "baselinePt": 126.05,
+          "spans": [
+            {
+              "text": "Last one.",
+              "xPt": 89.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Last two.",
+              "xPt": 239.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After row exceptions.",
+          "xPt": 72.1,
+          "baselinePt": 140.5,
+          "spans": [
+            {
+              "text": "After row exceptions.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

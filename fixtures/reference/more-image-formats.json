@@ -1,0 +1,129 @@
+{
+  "fixture": "more-image-formats.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header formats",
+          "xPt": 72.1,
+          "baselinePt": 49.55,
+          "spans": [
+            {
+              "text": "Header formats",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Inline formats.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Inline formats.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Anchored formats.",
+          "xPt": 72.1,
+          "baselinePt": 294.35,
+          "spans": [
+            {
+              "text": "Anchored formats.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After image formats.",
+          "xPt": 72.1,
+          "baselinePt": 339.35,
+          "spans": [
+            {
+              "text": "After image formats.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 144.65,
+          "yPt": 35.35,
+          "widthPt": 28.35,
+          "heightPt": 14.15
+        },
+        {
+          "xPt": 175.45,
+          "yPt": 35.35,
+          "widthPt": 28.35,
+          "heightPt": 14.15
+        },
+        {
+          "xPt": 206.25,
+          "yPt": 35.35,
+          "widthPt": 28.35,
+          "heightPt": 14.15
+        },
+        {
+          "xPt": 72.0,
+          "yPt": 94.45,
+          "widthPt": 108.0,
+          "heightPt": 54.0
+        },
+        {
+          "xPt": 72.0,
+          "yPt": 157.5,
+          "widthPt": 108.0,
+          "heightPt": 54.0
+        },
+        {
+          "xPt": 72.0,
+          "yPt": 220.55,
+          "widthPt": 108.0,
+          "heightPt": 54.0
+        },
+        {
+          "xPt": 72.0,
+          "yPt": 359.95,
+          "widthPt": 56.7,
+          "heightPt": 28.35
+        },
+        {
+          "xPt": 72.0,
+          "yPt": 409.95,
+          "widthPt": 56.7,
+          "heightPt": 28.35
+        },
+        {
+          "xPt": 72.0,
+          "yPt": 459.95,
+          "widthPt": 56.7,
+          "heightPt": 28.35
+        }
+      ]
+    }
+  ]
+}

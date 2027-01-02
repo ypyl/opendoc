@@ -1,0 +1,143 @@
+{
+  "fixture": "paragraph-shading.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header: shaded head.",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header: shaded head.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before paragraph shading.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before paragraph shading.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Callout: shaded paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Callout: shaded paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Indented shaded paragraph with enough words to wrap onto a second line so the",
+          "xPt": 108.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "Indented shaded paragraph with enough words to wrap onto a second line so the",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "shading covers both lines.",
+          "xPt": 108.1,
+          "baselinePt": 142.2,
+          "spans": [
+            {
+              "text": "shading covers both lines.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Spaced shading.",
+          "xPt": 72.1,
+          "baselinePt": 176.7,
+          "spans": [
+            {
+              "text": "Spaced shading.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell: shaded paragraph.",
+          "xPt": 77.25,
+          "baselinePt": 203.7,
+          "spans": [
+            {
+              "text": "Cell: shaded paragraph.",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After paragraph shading.",
+          "xPt": 72.1,
+          "baselinePt": 226.65,
+          "spans": [
+            {
+              "text": "After paragraph shading.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer: shaded foot.",
+          "xPt": 72.1,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer: shaded foot.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

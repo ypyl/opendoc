@@ -1,0 +1,316 @@
+{
+  "fixture": "legacy-picture-flips.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header end",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "end",
+              "xPt": 163.95,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before flipped pictures.",
+          "xPt": 72.1,
+          "baselinePt": 94.05,
+          "spans": [
+            {
+              "text": "Before flipped pictures.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Horizontal after.",
+          "xPt": 72.1,
+          "baselinePt": 159.7,
+          "spans": [
+            {
+              "text": "Horizontal",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after.",
+              "xPt": 229.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Vertical after.",
+          "xPt": 72.1,
+          "baselinePt": 182.05,
+          "spans": [
+            {
+              "text": "Vertical",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after.",
+              "xPt": 180.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Both after.",
+          "xPt": 72.1,
+          "baselinePt": 237.65,
+          "spans": [
+            {
+              "text": "Both",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after.",
+              "xPt": 167.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Plain after.",
+          "xPt": 72.1,
+          "baselinePt": 318.55,
+          "spans": [
+            {
+              "text": "Plain",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after.",
+              "xPt": 168.35,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Text over anchored flipped picture.",
+          "xPt": 72.1,
+          "baselinePt": 340.9,
+          "spans": [
+            {
+              "text": "Text over anchored flipped picture.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Table cell pictures.",
+          "xPt": 72.1,
+          "baselinePt": 363.25,
+          "spans": [
+            {
+              "text": "Table cell pictures.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell H Cell V Cell B Cell P",
+          "xPt": 77.5,
+          "baselinePt": 385.6,
+          "spans": [
+            {
+              "text": "Cell H",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell V",
+              "xPt": 152.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell B",
+              "xPt": 227.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell P",
+              "xPt": 302.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After table cell pictures.",
+          "xPt": 72.1,
+          "baselinePt": 437.2,
+          "spans": [
+            {
+              "text": "After table cell pictures.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After flipped pictures.",
+          "xPt": 72.1,
+          "baselinePt": 459.55,
+          "spans": [
+            {
+              "text": "After flipped pictures.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer end",
+          "xPt": 72.1,
+          "baselinePt": 745.0,
+          "spans": [
+            {
+              "text": "Footer",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "end",
+              "xPt": 160.85,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 107.2,
+          "yPt": 46.15,
+          "widthPt": 56.6,
+          "heightPt": 28.25
+        },
+        {
+          "xPt": 72.05,
+          "yPt": 72.0,
+          "widthPt": 143.85,
+          "heightPt": 71.85
+        },
+        {
+          "xPt": 120.95,
+          "yPt": 105.7,
+          "widthPt": 107.9,
+          "heightPt": 53.9
+        },
+        {
+          "xPt": 108.65,
+          "yPt": 182.05,
+          "widthPt": 71.9,
+          "heightPt": 35.9
+        },
+        {
+          "xPt": 95.75,
+          "yPt": 237.65,
+          "widthPt": 71.9,
+          "heightPt": 35.9
+        },
+        {
+          "xPt": 96.3,
+          "yPt": 282.55,
+          "widthPt": 71.9,
+          "heightPt": 35.9
+        },
+        {
+          "xPt": 77.45,
+          "yPt": 389.25,
+          "widthPt": 56.6,
+          "heightPt": 28.25
+        },
+        {
+          "xPt": 302.45,
+          "yPt": 389.25,
+          "widthPt": 56.6,
+          "heightPt": 28.25
+        },
+        {
+          "xPt": 152.45,
+          "yPt": 389.3,
+          "widthPt": 56.6,
+          "heightPt": 28.25
+        },
+        {
+          "xPt": 227.45,
+          "yPt": 389.3,
+          "widthPt": 56.6,
+          "heightPt": 28.25
+        },
+        {
+          "xPt": 104.15,
+          "yPt": 716.7,
+          "widthPt": 56.55,
+          "heightPt": 28.2
+        }
+      ]
+    }
+  ]
+}

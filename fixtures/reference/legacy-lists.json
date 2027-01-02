@@ -1,0 +1,185 @@
+{
+  "fixture": "legacy-lists.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before the legacy lists.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before the legacy lists.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "• First bullet",
+          "xPt": 108.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "•",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "First bullet",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "• Second bullet",
+          "xPt": 108.1,
+          "baselinePt": 127.4,
+          "spans": [
+            {
+              "text": "•",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Second bullet",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "• Third bullet",
+          "xPt": 108.1,
+          "baselinePt": 149.75,
+          "spans": [
+            {
+              "text": "•",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Third bullet",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between the legacy lists.",
+          "xPt": 90.1,
+          "baselinePt": 172.1,
+          "spans": [
+            {
+              "text": "Between the legacy lists.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "2. First number",
+          "xPt": 108.1,
+          "baselinePt": 194.45,
+          "spans": [
+            {
+              "text": "2.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "First number",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "3. Second number",
+          "xPt": 108.1,
+          "baselinePt": 216.8,
+          "spans": [
+            {
+              "text": "3.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Second number",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "4. Third number",
+          "xPt": 108.1,
+          "baselinePt": 239.15,
+          "spans": [
+            {
+              "text": "4.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Third number",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After the legacy lists.",
+          "xPt": 90.1,
+          "baselinePt": 261.5,
+          "spans": [
+            {
+              "text": "After the legacy lists.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

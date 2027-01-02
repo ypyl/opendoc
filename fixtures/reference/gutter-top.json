@@ -1,0 +1,87 @@
+{
+  "fixture": "gutter-top.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header text.",
+          "xPt": 72.1,
+          "baselinePt": 82.1,
+          "spans": [
+            {
+              "text": "Header text.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body before table.",
+          "xPt": 72.1,
+          "baselinePt": 118.7,
+          "spans": [
+            {
+              "text": "Body before table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell text.",
+          "xPt": 77.5,
+          "baselinePt": 141.2,
+          "spans": [
+            {
+              "text": "Cell text.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body after table.",
+          "xPt": 72.1,
+          "baselinePt": 163.65,
+          "spans": [
+            {
+              "text": "Body after table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer text.",
+          "xPt": 72.1,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer text.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "fixture": "decorative-borders.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before decorative borders.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before decorative borders.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Wavy paragraph border.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Wavy paragraph border.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Double wave paragraph border.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "Double wave paragraph border.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Triple paragraph border.",
+          "xPt": 72.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "Triple paragraph border.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Emboss paragraph border.",
+          "xPt": 72.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "Emboss paragraph border.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before decorative table.",
+          "xPt": 72.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "Before decorative table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Wavy cell left. Wavy cell right.",
+          "xPt": 77.0,
+          "baselinePt": 218.7,
+          "spans": [
+            {
+              "text": "Wavy cell left.",
+              "xPt": 77.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Wavy cell right.",
+              "xPt": 227.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After decorative borders.",
+          "xPt": 72.1,
+          "baselinePt": 242.15,
+          "spans": [
+            {
+              "text": "After decorative borders.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

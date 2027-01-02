@@ -1,0 +1,171 @@
+{
+  "fixture": "list-enclosed-circle-format.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before enclosed circle lists.",
+          "xPt": 72.1,
+          "baselinePt": 86.4,
+          "spans": [
+            {
+              "text": "Before enclosed circle lists.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "①. Circle item one.",
+          "xPt": 90.1,
+          "baselinePt": 112.4,
+          "spans": [
+            {
+              "text": "①. Circle item one.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "②. Circle item two.",
+          "xPt": 90.1,
+          "baselinePt": 138.4,
+          "spans": [
+            {
+              "text": "②. Circle item two.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "③. Circle item three.",
+          "xPt": 90.1,
+          "baselinePt": 164.4,
+          "spans": [
+            {
+              "text": "③. Circle item three.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before high circle list.",
+          "xPt": 72.1,
+          "baselinePt": 190.4,
+          "spans": [
+            {
+              "text": "Before high circle list.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "⑲. High item nineteen.",
+          "xPt": 90.1,
+          "baselinePt": 216.4,
+          "spans": [
+            {
+              "text": "⑲. High item nineteen.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "⑳. High item twenty.",
+          "xPt": 90.1,
+          "baselinePt": 242.4,
+          "spans": [
+            {
+              "text": "⑳. High item twenty.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "㉑. High item twenty-one.",
+          "xPt": 90.1,
+          "baselinePt": 268.4,
+          "spans": [
+            {
+              "text": "㉑",
+              "xPt": 90.1,
+              "font": "MicrosoftYaHei",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": ". High item twenty-one.",
+              "xPt": 101.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "㉒. High item twenty-two.",
+          "xPt": 90.1,
+          "baselinePt": 294.4,
+          "spans": [
+            {
+              "text": "㉒",
+              "xPt": 90.1,
+              "font": "MicrosoftYaHei",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": ". High item twenty-two.",
+              "xPt": 101.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After enclosed circle lists.",
+          "xPt": 72.1,
+          "baselinePt": 320.4,
+          "spans": [
+            {
+              "text": "After enclosed circle lists.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

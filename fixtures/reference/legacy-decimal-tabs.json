@@ -1,0 +1,136 @@
+{
+  "fixture": "legacy-decimal-tabs.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before decimal tabs.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before decimal tabs.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Decimal: 123.45 tail",
+          "xPt": 90.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "Decimal:",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "123.45 tail",
+              "xPt": 217.4,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Whole: 42",
+          "xPt": 90.1,
+          "baselinePt": 127.4,
+          "spans": [
+            {
+              "text": "Whole:",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "42",
+              "xPt": 222.95,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Long: 1234.5 tail",
+          "xPt": 90.1,
+          "baselinePt": 149.75,
+          "spans": [
+            {
+              "text": "Long:",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "1234.5 tail",
+              "xPt": 211.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Mixed: 12.5 right end",
+          "xPt": 90.1,
+          "baselinePt": 172.1,
+          "spans": [
+            {
+              "text": "Mixed:",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "12.5",
+              "xPt": 222.95,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "right end",
+              "xPt": 337.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After decimal tabs.",
+          "xPt": 90.1,
+          "baselinePt": 194.45,
+          "spans": [
+            {
+              "text": "After decimal tabs.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

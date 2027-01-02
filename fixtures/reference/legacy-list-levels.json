@@ -1,0 +1,248 @@
+{
+  "fixture": "legacy-list-levels.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before multilevel lists.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before multilevel lists.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1. Top one",
+          "xPt": 108.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "1.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Top one",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1.a. Sub one",
+          "xPt": 126.1,
+          "baselinePt": 127.4,
+          "spans": [
+            {
+              "text": "1.a.",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Sub one",
+              "xPt": 162.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1.a.i. Subsub one",
+          "xPt": 144.1,
+          "baselinePt": 149.75,
+          "spans": [
+            {
+              "text": "1.a.i.",
+              "xPt": 144.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Subsub one",
+              "xPt": 198.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1.b. Sub two",
+          "xPt": 126.1,
+          "baselinePt": 172.1,
+          "spans": [
+            {
+              "text": "1.b.",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Sub two",
+              "xPt": 162.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "2. Top two",
+          "xPt": 108.1,
+          "baselinePt": 194.45,
+          "spans": [
+            {
+              "text": "2.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Top two",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "2.a. Sub three",
+          "xPt": 126.1,
+          "baselinePt": 216.8,
+          "spans": [
+            {
+              "text": "2.a.",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Sub three",
+              "xPt": 162.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between the lists.",
+          "xPt": 90.1,
+          "baselinePt": 239.15,
+          "spans": [
+            {
+              "text": "Between the lists.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "IV. Roman four",
+          "xPt": 108.1,
+          "baselinePt": 261.5,
+          "spans": [
+            {
+              "text": "IV.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Roman four",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "V. Roman five",
+          "xPt": 108.1,
+          "baselinePt": 283.85,
+          "spans": [
+            {
+              "text": "V.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Roman five",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "A) Sub letter A",
+          "xPt": 108.1,
+          "baselinePt": 306.2,
+          "spans": [
+            {
+              "text": "A)",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Sub letter A",
+              "xPt": 144.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After the lists.",
+          "xPt": 90.1,
+          "baselinePt": 328.55,
+          "spans": [
+            {
+              "text": "After the lists.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "fixture": "anchored-images.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Text over the anchored logo.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Text over the anchored logo.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Front badge overlaps this paragraph text on the right side of the page.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Front badge overlaps this paragraph text on the right side of the page.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After the anchored pictures.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "After the anchored pictures.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 72.0,
+          "yPt": 71.95,
+          "widthPt": 180.0,
+          "heightPt": 90.0
+        },
+        {
+          "xPt": 379.3,
+          "yPt": 99.95,
+          "widthPt": 144.0,
+          "heightPt": 48.0
+        }
+      ]
+    }
+  ]
+}

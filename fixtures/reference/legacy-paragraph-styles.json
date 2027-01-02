@@ -1,0 +1,136 @@
+{
+  "fixture": "legacy-paragraph-styles.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before styled paragraphs.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before styled paragraphs.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Notice style paragraph with stored centre alignment and spacing.",
+          "xPt": 125.4,
+          "baselinePt": 119.95,
+          "spans": [
+            {
+              "text": "Notice style paragraph with stored centre alignment and spacing.",
+              "xPt": 125.4,
+              "font": "Calibri-Bold",
+              "sizePt": 14.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Quote style inherits bold colour and size while adding italic, indent",
+          "xPt": 136.8,
+          "baselinePt": 152.2,
+          "spans": [
+            {
+              "text": "Quote style inherits bold colour and size while adding italic, indent",
+              "xPt": 136.8,
+              "font": "Calibri-BoldItalic",
+              "sizePt": 14.0,
+              "flags": 18
+            }
+          ]
+        },
+        {
+          "text": "and right alignment across a wrapping sentence that stays right",
+          "xPt": 150.65,
+          "baselinePt": 170.45,
+          "spans": [
+            {
+              "text": "and right alignment across a wrapping sentence that stays right",
+              "xPt": 150.65,
+              "font": "Calibri-BoldItalic",
+              "sizePt": 14.0,
+              "flags": 18
+            }
+          ]
+        },
+        {
+          "text": "aligned on the next line.",
+          "xPt": 381.9,
+          "baselinePt": 188.7,
+          "spans": [
+            {
+              "text": "aligned on the next line.",
+              "xPt": 381.9,
+              "font": "Calibri-BoldItalic",
+              "sizePt": 14.0,
+              "flags": 18
+            }
+          ]
+        },
+        {
+          "text": "Direct overrides keep style size but use red regular text and inherited notice",
+          "xPt": 90.1,
+          "baselinePt": 226.95,
+          "spans": [
+            {
+              "text": "Direct overrides keep style size but use red regular text",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 14.0,
+              "flags": 0
+            },
+            {
+              "text": "and inherited notice",
+              "xPt": 403.2,
+              "font": "Calibri-Bold",
+              "sizePt": 14.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "style.",
+          "xPt": 90.1,
+          "baselinePt": 245.2,
+          "spans": [
+            {
+              "text": "style.",
+              "xPt": 90.1,
+              "font": "Calibri-Bold",
+              "sizePt": 14.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "After styled paragraphs.",
+          "xPt": 90.1,
+          "baselinePt": 262.55,
+          "spans": [
+            {
+              "text": "After styled paragraphs.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

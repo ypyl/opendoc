@@ -1,0 +1,160 @@
+{
+  "fixture": "legacy-header-footer-wrapped-pictures.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Wrapped header text - Page 1",
+          "xPt": 90.1,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Wrapped header text - Page 1",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "First page with wrapped header and footer pictures.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "First page with wrapped header and footer pictures.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Wrapped footer note - Page 1 of 2",
+          "xPt": 238.65,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Wrapped footer note - Page 1 of 2",
+              "xPt": 238.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 90.05,
+          "yPt": 28.35,
+          "widthPt": 71.85,
+          "heightPt": 35.85
+        },
+        {
+          "xPt": 468.1,
+          "yPt": 28.35,
+          "widthPt": 71.85,
+          "heightPt": 35.85
+        },
+        {
+          "xPt": 90.05,
+          "yPt": 708.65,
+          "widthPt": 71.85,
+          "heightPt": 35.85
+        },
+        {
+          "xPt": 486.1,
+          "yPt": 720.0,
+          "widthPt": 53.85,
+          "heightPt": 26.85
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Wrapped header text - Page 2",
+          "xPt": 90.1,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Wrapped header text - Page 2",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page repeats wrapped header and footer pictures.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Second page repeats wrapped header and footer pictures.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Wrapped footer note - Page 2 of 2",
+          "xPt": 238.65,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Wrapped footer note - Page 2 of 2",
+              "xPt": 238.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 90.05,
+          "yPt": 28.35,
+          "widthPt": 71.85,
+          "heightPt": 35.85
+        },
+        {
+          "xPt": 468.1,
+          "yPt": 28.35,
+          "widthPt": 71.85,
+          "heightPt": 35.85
+        },
+        {
+          "xPt": 90.05,
+          "yPt": 708.65,
+          "widthPt": 71.85,
+          "heightPt": 35.85
+        },
+        {
+          "xPt": 486.1,
+          "yPt": 720.0,
+          "widthPt": 53.85,
+          "heightPt": 26.85
+        }
+      ]
+    }
+  ]
+}

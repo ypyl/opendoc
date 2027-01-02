@@ -1,0 +1,107 @@
+{
+  "fixture": "legacy-pictures.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Legacy figures follow.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Legacy figures follow.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left right of the picture.",
+          "xPt": 90.1,
+          "baselinePt": 175.25,
+          "spans": [
+            {
+              "text": "Left",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "right of the picture.",
+              "xPt": 145.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Photo after the photo.",
+          "xPt": 90.1,
+          "baselinePt": 222.9,
+          "spans": [
+            {
+              "text": "Photo",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after the photo.",
+              "xPt": 191.3,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After the pictures.",
+          "xPt": 90.1,
+          "baselinePt": 245.25,
+          "spans": [
+            {
+              "text": "After the pictures.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 90.05,
+          "yPt": 94.35,
+          "widthPt": 107.9,
+          "heightPt": 53.9
+        },
+        {
+          "xPt": 109.4,
+          "yPt": 157.25,
+          "widthPt": 35.9,
+          "heightPt": 17.9
+        },
+        {
+          "xPt": 119.25,
+          "yPt": 186.9,
+          "widthPt": 71.9,
+          "heightPt": 35.9
+        }
+      ]
+    }
+  ]
+}

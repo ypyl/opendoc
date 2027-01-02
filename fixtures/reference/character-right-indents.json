@@ -1,0 +1,213 @@
+{
+  "fixture": "character-right-indents.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before right chars.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before right chars.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "RightChars: word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "RightChars: word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 119.7,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word end.",
+          "xPt": 72.1,
+          "baselinePt": 134.2,
+          "spans": [
+            {
+              "text": "word word word end.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "RightTwips: word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 156.7,
+          "spans": [
+            {
+              "text": "RightTwips: word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 171.2,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word end.",
+          "xPt": 72.1,
+          "baselinePt": 185.7,
+          "spans": [
+            {
+              "text": "word word word word word end.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "RightBoth: word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 208.2,
+          "spans": [
+            {
+              "text": "RightBoth: word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 222.7,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word end.",
+          "xPt": 72.1,
+          "baselinePt": 237.2,
+          "spans": [
+            {
+              "text": "word word word end.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "StyledRight: word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 259.7,
+          "spans": [
+            {
+              "text": "StyledRight: word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 274.2,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word end.",
+          "xPt": 72.1,
+          "baselinePt": 288.7,
+          "spans": [
+            {
+              "text": "word word word end.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After right chars.",
+          "xPt": 72.1,
+          "baselinePt": 311.2,
+          "spans": [
+            {
+              "text": "After right chars.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "fixture": "table-grid-offsets.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before table.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Row one A Row one B",
+          "xPt": 77.5,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Row one A",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Row one B",
+              "xPt": 177.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Row two C",
+          "xPt": 177.5,
+          "baselinePt": 127.65,
+          "spans": [
+            {
+              "text": "Row two C",
+              "xPt": 177.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Row three D",
+          "xPt": 77.5,
+          "baselinePt": 150.1,
+          "spans": [
+            {
+              "text": "Row three D",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After table.",
+          "xPt": 72.1,
+          "baselinePt": 172.55,
+          "spans": [
+            {
+              "text": "After table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

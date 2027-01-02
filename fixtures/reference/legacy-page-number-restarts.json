@@ -1,0 +1,206 @@
+{
+  "fixture": "legacy-page-number-restarts.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Odd restart header",
+          "xPt": 272.35,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Odd restart header",
+              "xPt": 272.35,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Restart section one page.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Restart section one page.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Restart footer - Page 1",
+          "xPt": 264.8,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Restart footer - Page 1",
+              "xPt": 264.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Odd restart header",
+          "xPt": 272.35,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Odd restart header",
+              "xPt": 272.35,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Restart section two page one.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Restart section two page one.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Restart footer - Page 5",
+          "xPt": 264.8,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Restart footer - Page 5",
+              "xPt": 264.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Even restart header",
+          "xPt": 451.9,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Even restart header",
+              "xPt": 451.9,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Restart section two page two.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Restart section two page two.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Even restart footer - Page 6",
+          "xPt": 253.85,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Even restart footer - Page 6",
+              "xPt": 253.85,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Odd restart header",
+          "xPt": 272.35,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Odd restart header",
+              "xPt": 272.35,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Restart section three page.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Restart section three page.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Restart footer - Page 7",
+          "xPt": 264.8,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Restart footer - Page 7",
+              "xPt": 264.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "fixture": "legacy-text-colours.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Legacy run colours follow.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Legacy run colours follow.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Default ink red alert and green note and blue link in one paragraph.",
+          "xPt": 90.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "Default ink",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "red alert",
+              "xPt": 141.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "and",
+              "xPt": 179.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "green note",
+              "xPt": 201.35,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "and",
+              "xPt": 250.3,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "blue link",
+              "xPt": 272.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "in one paragraph.",
+              "xPt": 309.95,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Bold orange and italic purple and underlined grey, larger teal, and struck brown words with",
+          "xPt": 90.1,
+          "baselinePt": 130.3,
+          "spans": [
+            {
+              "text": "Bold orange",
+              "xPt": 90.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "and",
+              "xPt": 145.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "italic purple",
+              "xPt": 166.95,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            },
+            {
+              "text": "and",
+              "xPt": 219.4,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "underlined grey",
+              "xPt": 241.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": ",",
+              "xPt": 311.85,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "larger teal",
+              "xPt": 317.05,
+              "font": "Calibri",
+              "sizePt": 14.0,
+              "flags": 0
+            },
+            {
+              "text": ", and",
+              "xPt": 375.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "struck brown",
+              "xPt": 399.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "words with",
+              "xPt": 458.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "wrapping text that crosses more than one line so the stored colour stays on the coloured words",
+          "xPt": 90.1,
+          "baselinePt": 145.4,
+          "spans": [
+            {
+              "text": "wrapping text that crosses more than one line so the stored colour stays on the coloured words",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "while the surrounding default text keeps its colour and the paragraph wraps at the same reference",
+          "xPt": 90.1,
+          "baselinePt": 159.75,
+          "spans": [
+            {
+              "text": "while the surrounding default text keeps its colour and the paragraph wraps at the same reference",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "positions across the stored page width for every line in this block.",
+          "xPt": 90.1,
+          "baselinePt": 174.1,
+          "spans": [
+            {
+              "text": "positions across the stored page width for every line in this block.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After the coloured text.",
+          "xPt": 90.1,
+          "baselinePt": 196.45,
+          "spans": [
+            {
+              "text": "After the coloured text.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

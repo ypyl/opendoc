@@ -1,0 +1,213 @@
+{
+  "fixture": "text-position.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header: Raised head.",
+          "xPt": 72.1,
+          "baselinePt": 49.7,
+          "spans": [
+            {
+              "text": "Header:",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Raised head",
+              "xPt": 110.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 1,
+              "baselineShiftPt": -3.65
+            },
+            {
+              "text": ".",
+              "xPt": 164.3,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before positioned text.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before positioned text.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Offsets: Raise3 plain Raise6 Lower3.",
+          "xPt": 72.1,
+          "baselinePt": 112.55,
+          "spans": [
+            {
+              "text": "Offsets:",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Raise3",
+              "xPt": 108.95,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 1,
+              "baselineShiftPt": -3.65
+            },
+            {
+              "text": "plain",
+              "xPt": 138.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Raise6",
+              "xPt": 164.9,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 1,
+              "baselineShiftPt": -7.45
+            },
+            {
+              "text": "Lower3.",
+              "xPt": 194.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Format: Bold raise and Italic low Highlight raise.",
+          "xPt": 72.1,
+          "baselinePt": 144.35,
+          "spans": [
+            {
+              "text": "Format:",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Bold raise",
+              "xPt": 109.95,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 17,
+              "baselineShiftPt": -4.85
+            },
+            {
+              "text": "and",
+              "xPt": 155.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Italic low",
+              "xPt": 176.85,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2,
+              "baselineShiftPt": 2.4
+            },
+            {
+              "text": "Highlight raise",
+              "xPt": 219.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 1,
+              "baselineShiftPt": -3.65
+            },
+            {
+              "text": ".",
+              "xPt": 283.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell: Cell raise.",
+          "xPt": 77.25,
+          "baselinePt": 173.95,
+          "spans": [
+            {
+              "text": "Cell:",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell raise",
+              "xPt": 99.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 1,
+              "baselineShiftPt": -3.65
+            },
+            {
+              "text": ".",
+              "xPt": 139.3,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After positioned text.",
+          "xPt": 72.1,
+          "baselinePt": 196.9,
+          "spans": [
+            {
+              "text": "After positioned text.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer: Lower foot.",
+          "xPt": 72.1,
+          "baselinePt": 741.25,
+          "spans": [
+            {
+              "text": "Footer: Lower foot.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

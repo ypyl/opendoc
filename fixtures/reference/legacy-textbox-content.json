@@ -1,0 +1,73 @@
+{
+  "fixture": "legacy-textbox-content.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before content textbox.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before content textbox.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Beside content textbox.",
+          "xPt": 72.1,
+          "baselinePt": 96.15,
+          "spans": [
+            {
+              "text": "Beside content textbox.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Inside textbox.",
+          "xPt": 79.4,
+          "baselinePt": 100.2,
+          "spans": [
+            {
+              "text": "Inside textbox.",
+              "xPt": 79.4,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After content textbox.",
+          "xPt": 72.1,
+          "baselinePt": 109.6,
+          "spans": [
+            {
+              "text": "After content textbox.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1081 @@
+{
+  "fixture": "table-simple.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "A simple table follows this paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "A simple table follows this paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Item Qty Unit price Total",
+          "xPt": 77.25,
+          "baselinePt": 108.95,
+          "spans": [
+            {
+              "text": "Item",
+              "xPt": 77.25,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Qty",
+              "xPt": 214.7,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Unit price",
+              "xPt": 276.6,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Total",
+              "xPt": 393.0,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "A4 paper, 80 gsm 10 4.50 45.00",
+          "xPt": 77.25,
+          "baselinePt": 138.15,
+          "spans": [
+            {
+              "text": "A4 paper, 80 gsm",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "10",
+              "xPt": 220.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "4.50",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "45.00",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Blue ink cartridge, 2 12.00 24.00",
+          "xPt": 77.25,
+          "baselinePt": 167.35,
+          "spans": [
+            {
+              "text": "Blue ink cartridge,",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "12.00",
+              "xPt": 296.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "24.00",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "pack of 10",
+          "xPt": 77.25,
+          "baselinePt": 181.85,
+          "spans": [
+            {
+              "text": "pack of 10",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Foldback clips, 25 mm 5 3.20 16.00",
+          "xPt": 77.25,
+          "baselinePt": 211.05,
+          "spans": [
+            {
+              "text": "Foldback clips, 25 mm",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "5",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "3.20",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "16.00",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Lever arch file, blue 12 2.75 33.00",
+          "xPt": 77.25,
+          "baselinePt": 240.25,
+          "spans": [
+            {
+              "text": "Lever arch file, blue",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "12",
+              "xPt": 220.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2.75",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "33.00",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Stock note: deliveries 100 0.15 15.00",
+          "xPt": 77.25,
+          "baselinePt": 269.45,
+          "spans": [
+            {
+              "text": "Stock note: deliveries",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "100",
+              "xPt": 214.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "0.15",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "15.00",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "arrive on Tuesday and",
+          "xPt": 77.25,
+          "baselinePt": 283.95,
+          "spans": [
+            {
+              "text": "arrive on Tuesday and",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Friday; check the",
+          "xPt": 77.25,
+          "baselinePt": 298.45,
+          "spans": [
+            {
+              "text": "Friday; check the",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "8 1.10 8.80",
+          "xPt": 225.7,
+          "baselinePt": 298.65,
+          "spans": [
+            {
+              "text": "8",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "1.10",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "8.80",
+              "xPt": 396.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "shelf.",
+          "xPt": 77.25,
+          "baselinePt": 312.95,
+          "spans": [
+            {
+              "text": "shelf.",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Board marker, black 24 0.95 22.80",
+          "xPt": 77.25,
+          "baselinePt": 342.15,
+          "spans": [
+            {
+              "text": "Board marker, black",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "24",
+              "xPt": 220.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "0.95",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "22.80",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Correction tape 6 1.40 8.40",
+          "xPt": 77.25,
+          "baselinePt": 371.35,
+          "spans": [
+            {
+              "text": "Correction tape",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "6",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "1.40",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "8.40",
+              "xPt": 396.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Desk organiser, wire 2 8.90 17.80",
+          "xPt": 77.25,
+          "baselinePt": 400.55,
+          "spans": [
+            {
+              "text": "Desk organiser, wire",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "8.90",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "17.80",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Index dividers, 10 4 2.10 8.40",
+          "xPt": 77.25,
+          "baselinePt": 429.75,
+          "spans": [
+            {
+              "text": "Index dividers, 10",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "4",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2.10",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "8.40",
+              "xPt": 396.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "pack",
+          "xPt": 77.25,
+          "baselinePt": 444.25,
+          "spans": [
+            {
+              "text": "pack",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Notebook, squared 15 1.80 27.00",
+          "xPt": 77.25,
+          "baselinePt": 473.45,
+          "spans": [
+            {
+              "text": "Notebook, squared",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "15",
+              "xPt": 220.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "1.80",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "27.00",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Toner cartridge, black 1 58.00 58.00",
+          "xPt": 77.25,
+          "baselinePt": 502.65,
+          "spans": [
+            {
+              "text": "Toner cartridge, black",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "1",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "58.00",
+              "xPt": 296.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "58.00",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Pencil, HB 30 0.35 10.50",
+          "xPt": 77.25,
+          "baselinePt": 531.85,
+          "spans": [
+            {
+              "text": "Pencil, HB",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "30",
+              "xPt": 220.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "0.35",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "10.50",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Rubber bands, 100 g 3 1.25 3.75",
+          "xPt": 77.25,
+          "baselinePt": 561.05,
+          "spans": [
+            {
+              "text": "Rubber bands, 100 g",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "3",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "1.25",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "3.75",
+              "xPt": 396.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Scissors, 21 cm 2 4.60 9.20",
+          "xPt": 77.25,
+          "baselinePt": 590.25,
+          "spans": [
+            {
+              "text": "Scissors, 21 cm",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "4.60",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "9.20",
+              "xPt": 396.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Stapler, full strip 2 6.50 13.00",
+          "xPt": 77.25,
+          "baselinePt": 619.45,
+          "spans": [
+            {
+              "text": "Stapler, full strip",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "6.50",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "13.00",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Staples, 24/6 10 0.70 7.00",
+          "xPt": 77.25,
+          "baselinePt": 648.65,
+          "spans": [
+            {
+              "text": "Staples, 24/6",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "10",
+              "xPt": 220.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "0.70",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "7.00",
+              "xPt": 396.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Tape dispenser 3 3.40 10.20",
+          "xPt": 77.25,
+          "baselinePt": 677.85,
+          "spans": [
+            {
+              "text": "Tape dispenser",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "3",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "3.40",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "10.20",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Whiteboard marker, 12 1.05 12.60",
+          "xPt": 77.25,
+          "baselinePt": 707.05,
+          "spans": [
+            {
+              "text": "Whiteboard marker,",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "12",
+              "xPt": 220.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "1.05",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "12.60",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "red",
+          "xPt": 77.25,
+          "baselinePt": 721.55,
+          "spans": [
+            {
+              "text": "red",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Item Qty Unit price Total",
+          "xPt": 77.25,
+          "baselinePt": 86.45,
+          "spans": [
+            {
+              "text": "Item",
+              "xPt": 77.25,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Qty",
+              "xPt": 214.7,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Unit price",
+              "xPt": 276.6,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Total",
+              "xPt": 393.0,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Wipes, screen 100 4 3.90 15.60",
+          "xPt": 77.25,
+          "baselinePt": 115.65,
+          "spans": [
+            {
+              "text": "Wipes, screen 100",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "4",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "3.90",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "15.60",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "pack",
+          "xPt": 77.25,
+          "baselinePt": 130.15,
+          "spans": [
+            {
+              "text": "pack",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Label printer roll 2 11.50 23.00",
+          "xPt": 77.25,
+          "baselinePt": 159.35,
+          "spans": [
+            {
+              "text": "Label printer roll",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "11.50",
+              "xPt": 296.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "23.00",
+              "xPt": 391.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Shredder bags, 50 1 9.95 9.95",
+          "xPt": 77.25,
+          "baselinePt": 188.55,
+          "spans": [
+            {
+              "text": "Shredder bags, 50",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "1",
+              "xPt": 225.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "9.95",
+              "xPt": 301.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "9.95",
+              "xPt": 396.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "pack",
+          "xPt": 77.25,
+          "baselinePt": 203.05,
+          "spans": [
+            {
+              "text": "pack",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Top aligned Default top",
+          "xPt": 77.25,
+          "baselinePt": 232.25,
+          "spans": [
+            {
+              "text": "Top aligned",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Default top",
+              "xPt": 332.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Centred",
+          "xPt": 187.25,
+          "baselinePt": 239.0,
+          "spans": [
+            {
+              "text": "Centred",
+              "xPt": 187.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Bottom aligned",
+          "xPt": 242.2,
+          "baselinePt": 245.8,
+          "spans": [
+            {
+              "text": "Bottom aligned",
+              "xPt": 242.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Subtotal for the spring order 389.05",
+          "xPt": 190.95,
+          "baselinePt": 275.0,
+          "spans": [
+            {
+              "text": "Subtotal for the spring order",
+              "xPt": 190.95,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "389.05",
+              "xPt": 385.5,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Text after the table.",
+          "xPt": 72.1,
+          "baselinePt": 301.2,
+          "spans": [
+            {
+              "text": "Text after the table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "The table above spans two pages and repeats its header row.",
+          "xPt": 72.1,
+          "baselinePt": 323.7,
+          "spans": [
+            {
+              "text": "The table above spans two pages and repeats its header row.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

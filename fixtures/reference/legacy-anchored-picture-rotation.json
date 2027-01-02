@@ -1,0 +1,93 @@
+{
+  "fixture": "legacy-anchored-picture-rotation.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Legacy anchored rotation behind this text.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Legacy anchored rotation behind this text.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "A legacy front anchored rotation overlaps this paragraph text on the right side of the page.",
+          "xPt": 72.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "A legacy front anchored rotation overlaps this paragraph text on the right side of the page.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "An angled rotated anchored picture follows.",
+          "xPt": 72.1,
+          "baselinePt": 127.4,
+          "spans": [
+            {
+              "text": "An angled rotated anchored picture follows.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After rotated anchored pictures.",
+          "xPt": 72.1,
+          "baselinePt": 149.75,
+          "spans": [
+            {
+              "text": "After rotated anchored pictures.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 99.05,
+          "yPt": 45.0,
+          "widthPt": 53.9,
+          "heightPt": 107.9
+        },
+        {
+          "xPt": 415.35,
+          "yPt": 100.0,
+          "widthPt": 107.9,
+          "heightPt": 53.9
+        },
+        {
+          "xPt": 196.75,
+          "yPt": 219.7,
+          "widthPt": 114.45,
+          "heightPt": 114.45
+        }
+      ]
+    }
+  ]
+}

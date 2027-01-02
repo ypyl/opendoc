@@ -1,0 +1,73 @@
+{
+  "fixture": "legacy-stored-result-fields.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Merge and user: Merge value / User value.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Merge and user: Merge value / User value.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Created and saved: 1/2/2026 3:04:05 AM / 1/2/2026 3:04:05 AM.",
+          "xPt": 90.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "Created and saved: 1/2/2026 3:04:05 AM / 1/2/2026 3:04:05 AM.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Variable and object: Variable value / Embed result / Control result.",
+          "xPt": 90.1,
+          "baselinePt": 127.4,
+          "spans": [
+            {
+              "text": "Variable and object: Variable value / Embed result / Control result.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer: Story variable / 1.",
+          "xPt": 90.1,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Footer: Story variable / 1.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

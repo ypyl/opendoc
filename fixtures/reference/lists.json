@@ -1,0 +1,1193 @@
+{
+  "fixture": "lists.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Lists in an ordinary document.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Lists in an ordinary document.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Bulleted list:",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Bulleted list:",
+              "xPt": 72.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "• Wireless keyboards",
+          "xPt": 90.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "•",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Wireless keyboards",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "– Compact layout",
+          "xPt": 126.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "–",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Compact layout",
+              "xPt": 144.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "– Full-size layout",
+          "xPt": 126.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "–",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Full-size layout",
+              "xPt": 144.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "• Laser mice",
+          "xPt": 90.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "•",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Laser mice",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "• Ergonomic vertical mice with a charging cradle that keeps the desk tidy and runs for several",
+          "xPt": 90.1,
+          "baselinePt": 217.7,
+          "spans": [
+            {
+              "text": "•",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Ergonomic vertical mice with a charging cradle that keeps the desk tidy and runs for several",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "weeks on one charge",
+          "xPt": 108.1,
+          "baselinePt": 232.2,
+          "spans": [
+            {
+              "text": "weeks on one charge",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Nested numbered steps:",
+          "xPt": 72.1,
+          "baselinePt": 254.7,
+          "spans": [
+            {
+              "text": "Nested numbered steps:",
+              "xPt": 72.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "1. Prepare the order",
+          "xPt": 90.1,
+          "baselinePt": 277.2,
+          "spans": [
+            {
+              "text": "1.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Prepare the order",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1.a. Confirm the delivery address",
+          "xPt": 108.1,
+          "baselinePt": 299.7,
+          "spans": [
+            {
+              "text": "1.a.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Confirm the delivery address",
+              "xPt": 144.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1.b. Choose a payment method",
+          "xPt": 108.1,
+          "baselinePt": 322.2,
+          "spans": [
+            {
+              "text": "1.b.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Choose a payment method",
+              "xPt": 144.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "2. Pack the parcel",
+          "xPt": 90.1,
+          "baselinePt": 344.7,
+          "spans": [
+            {
+              "text": "2.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Pack the parcel",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "2.a. Add a packing slip",
+          "xPt": 108.1,
+          "baselinePt": 367.2,
+          "spans": [
+            {
+              "text": "2.a.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Add a packing slip",
+              "xPt": 144.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "2.b. Seal the box",
+          "xPt": 108.1,
+          "baselinePt": 389.7,
+          "spans": [
+            {
+              "text": "2.b.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Seal the box",
+              "xPt": 144.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Separate lists:",
+          "xPt": 72.1,
+          "baselinePt": 412.2,
+          "spans": [
+            {
+              "text": "Separate lists:",
+              "xPt": 72.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "1. First list item one",
+          "xPt": 90.1,
+          "baselinePt": 434.7,
+          "spans": [
+            {
+              "text": "1.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "First list item one",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "2. First list item two",
+          "xPt": 90.1,
+          "baselinePt": 457.2,
+          "spans": [
+            {
+              "text": "2.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "First list item two",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1. Second list item one",
+          "xPt": 90.1,
+          "baselinePt": 479.7,
+          "spans": [
+            {
+              "text": "1.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Second list item one",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "2. Second list item two",
+          "xPt": 90.1,
+          "baselinePt": 502.2,
+          "spans": [
+            {
+              "text": "2.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Second list item two",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Formats and starts:",
+          "xPt": 72.1,
+          "baselinePt": 524.7,
+          "spans": [
+            {
+              "text": "Formats and starts:",
+              "xPt": 72.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "3. Starts at three",
+          "xPt": 90.1,
+          "baselinePt": 547.2,
+          "spans": [
+            {
+              "text": "3.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Starts at three",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "4. Next is four",
+          "xPt": 90.1,
+          "baselinePt": 569.7,
+          "spans": [
+            {
+              "text": "4.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Next is four",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "A. Upper letter first",
+          "xPt": 90.1,
+          "baselinePt": 592.2,
+          "spans": [
+            {
+              "text": "A.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Upper letter first",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "B. Upper letter second",
+          "xPt": 90.1,
+          "baselinePt": 614.7,
+          "spans": [
+            {
+              "text": "B.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Upper letter second",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "C. Upper letter third",
+          "xPt": 90.1,
+          "baselinePt": 637.2,
+          "spans": [
+            {
+              "text": "C.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Upper letter third",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "i. Lower Roman first",
+          "xPt": 90.1,
+          "baselinePt": 659.7,
+          "spans": [
+            {
+              "text": "i.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Lower Roman first",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "ii. Lower Roman second",
+          "xPt": 90.1,
+          "baselinePt": 682.2,
+          "spans": [
+            {
+              "text": "ii.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Lower Roman second",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "iii. Lower Roman third",
+          "xPt": 90.1,
+          "baselinePt": 704.7,
+          "spans": [
+            {
+              "text": "iii.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Lower Roman third",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "iv. Lower Roman fourth",
+          "xPt": 90.1,
+          "baselinePt": 727.2,
+          "spans": [
+            {
+              "text": "iv.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Lower Roman fourth",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "I. Upper Roman first",
+          "xPt": 90.1,
+          "baselinePt": 749.7,
+          "spans": [
+            {
+              "text": "I.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Upper Roman first",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "II. Upper Roman second",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "II.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Upper Roman second",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "5. Override starts at five",
+          "xPt": 90.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "5.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Override starts at five",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "6. Override continues at six",
+          "xPt": 90.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "6.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Override continues at six",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "A list that crosses a page break:",
+          "xPt": 72.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "A list that crosses a page break:",
+              "xPt": 72.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "1. Follow-up task number 1",
+          "xPt": 90.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "1.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 1",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "2. Follow-up task number 2",
+          "xPt": 90.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "2.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 2",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "3. Follow-up task number 3",
+          "xPt": 90.1,
+          "baselinePt": 217.7,
+          "spans": [
+            {
+              "text": "3.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 3",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "4. Follow-up task number 4",
+          "xPt": 90.1,
+          "baselinePt": 240.2,
+          "spans": [
+            {
+              "text": "4.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 4",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "5. Follow-up task number 5",
+          "xPt": 90.1,
+          "baselinePt": 262.7,
+          "spans": [
+            {
+              "text": "5.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 5",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "6. Follow-up task number 6",
+          "xPt": 90.1,
+          "baselinePt": 285.2,
+          "spans": [
+            {
+              "text": "6.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 6",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "7. Follow-up task number 7",
+          "xPt": 90.1,
+          "baselinePt": 307.7,
+          "spans": [
+            {
+              "text": "7.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 7",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "8. Follow-up task number 8",
+          "xPt": 90.1,
+          "baselinePt": 330.2,
+          "spans": [
+            {
+              "text": "8.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 8",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "9. Follow-up task number 9",
+          "xPt": 90.1,
+          "baselinePt": 352.7,
+          "spans": [
+            {
+              "text": "9.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 9",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "10. Follow-up task number 10",
+          "xPt": 90.1,
+          "baselinePt": 375.2,
+          "spans": [
+            {
+              "text": "10.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 10",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "11. Follow-up task number 11",
+          "xPt": 90.1,
+          "baselinePt": 397.7,
+          "spans": [
+            {
+              "text": "11.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 11",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "12. Follow-up task number 12",
+          "xPt": 90.1,
+          "baselinePt": 420.2,
+          "spans": [
+            {
+              "text": "12.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 12",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "13. Follow-up task number 13",
+          "xPt": 90.1,
+          "baselinePt": 442.7,
+          "spans": [
+            {
+              "text": "13.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 13",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "14. Follow-up task number 14",
+          "xPt": 90.1,
+          "baselinePt": 465.2,
+          "spans": [
+            {
+              "text": "14.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 14",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "15. Follow-up task number 15",
+          "xPt": 90.1,
+          "baselinePt": 487.7,
+          "spans": [
+            {
+              "text": "15.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 15",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "16. Follow-up task number 16",
+          "xPt": 90.1,
+          "baselinePt": 510.2,
+          "spans": [
+            {
+              "text": "16.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 16",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "17. Follow-up task number 17",
+          "xPt": 90.1,
+          "baselinePt": 532.7,
+          "spans": [
+            {
+              "text": "17.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 17",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "18. Follow-up task number 18",
+          "xPt": 90.1,
+          "baselinePt": 555.2,
+          "spans": [
+            {
+              "text": "18.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 18",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "19. Follow-up task number 19",
+          "xPt": 90.1,
+          "baselinePt": 577.7,
+          "spans": [
+            {
+              "text": "19.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 19",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "20. Follow-up task number 20",
+          "xPt": 90.1,
+          "baselinePt": 600.2,
+          "spans": [
+            {
+              "text": "20.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 20",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "21. Follow-up task number 21",
+          "xPt": 90.1,
+          "baselinePt": 622.7,
+          "spans": [
+            {
+              "text": "21.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 21",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "22. Follow-up task number 22",
+          "xPt": 90.1,
+          "baselinePt": 645.2,
+          "spans": [
+            {
+              "text": "22.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 22",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "23. Follow-up task number 23",
+          "xPt": 90.1,
+          "baselinePt": 667.7,
+          "spans": [
+            {
+              "text": "23.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Follow-up task number 23",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

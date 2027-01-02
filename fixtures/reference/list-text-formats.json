@@ -1,0 +1,444 @@
+{
+  "fixture": "list-text-formats.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before text-format lists.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before text-format lists.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1st First ordinal item",
+          "xPt": 90.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "1st",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "First ordinal item",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "2ndSecond ordinal item",
+          "xPt": 90.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "2ndSecond ordinal item",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "3rd Third ordinal item",
+          "xPt": 90.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "3rd Third ordinal item",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "11th Eleventh ordinal item",
+          "xPt": 90.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "11th",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Eleventh ordinal item",
+              "xPt": 143.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "12th Twelfth ordinal item",
+          "xPt": 90.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "12th",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Twelfth ordinal item",
+              "xPt": 143.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "13th Thirteenth ordinal item",
+          "xPt": 90.1,
+          "baselinePt": 217.7,
+          "spans": [
+            {
+              "text": "13th",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Thirteenth ordinal item",
+              "xPt": 143.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "21st Twenty-first ordinal item",
+          "xPt": 90.1,
+          "baselinePt": 240.2,
+          "spans": [
+            {
+              "text": "21st",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Twenty-first ordinal item",
+              "xPt": 143.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "22nd Twenty-second ordinal item",
+          "xPt": 90.1,
+          "baselinePt": 262.7,
+          "spans": [
+            {
+              "text": "22nd",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Twenty-second ordinal item",
+              "xPt": 143.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "101st One hundred first ordinal item with enough words to wrap onto a second line at the",
+          "xPt": 90.1,
+          "baselinePt": 285.2,
+          "spans": [
+            {
+              "text": "101st",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "One hundred first ordinal item with enough words to wrap onto a second line at the",
+              "xPt": 143.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "stored list text indent.",
+          "xPt": 108.1,
+          "baselinePt": 299.7,
+          "spans": [
+            {
+              "text": "stored list text indent.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "One One cardinal item",
+          "xPt": 90.1,
+          "baselinePt": 322.2,
+          "spans": [
+            {
+              "text": "One",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "One cardinal item",
+              "xPt": 143.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Two Two cardinal item",
+          "xPt": 90.1,
+          "baselinePt": 344.7,
+          "spans": [
+            {
+              "text": "Two",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Two cardinal item",
+              "xPt": 143.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Twenty-one Twenty-one cardinal item",
+          "xPt": 90.1,
+          "baselinePt": 367.2,
+          "spans": [
+            {
+              "text": "Twenty-one",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Twenty-one cardinal item",
+              "xPt": 178.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "One hundred one One hundred one cardinal item",
+          "xPt": 90.1,
+          "baselinePt": 389.7,
+          "spans": [
+            {
+              "text": "One hundred one",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "One hundred one cardinal item",
+              "xPt": 178.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "First First word item",
+          "xPt": 90.1,
+          "baselinePt": 412.2,
+          "spans": [
+            {
+              "text": "First",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "First word item",
+              "xPt": 143.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second Second word item",
+          "xPt": 90.1,
+          "baselinePt": 434.7,
+          "spans": [
+            {
+              "text": "Second",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Second word item",
+              "xPt": 143.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Eleventh Eleventh word item",
+          "xPt": 90.1,
+          "baselinePt": 457.2,
+          "spans": [
+            {
+              "text": "Eleventh",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Eleventh word item",
+              "xPt": 143.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Twenty-first Twenty-first word item",
+          "xPt": 90.1,
+          "baselinePt": 479.7,
+          "spans": [
+            {
+              "text": "Twenty-first",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Twenty-first word item",
+              "xPt": 178.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "One hundredth One hundredth word item",
+          "xPt": 90.1,
+          "baselinePt": 502.2,
+          "spans": [
+            {
+              "text": "One hundredth",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "One hundredth word item",
+              "xPt": 178.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "One hundred first One hundred first word item",
+          "xPt": 90.1,
+          "baselinePt": 524.7,
+          "spans": [
+            {
+              "text": "One hundred first",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "One hundred first word item",
+              "xPt": 178.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After text-format lists.",
+          "xPt": 72.1,
+          "baselinePt": 547.2,
+          "spans": [
+            {
+              "text": "After text-format lists.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

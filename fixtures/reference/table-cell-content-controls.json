@@ -1,0 +1,129 @@
+{
+  "fixture": "table-cell-content-controls.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before cell controls.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before cell controls.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Row one A. Row one B.",
+          "xPt": 77.5,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Row one A.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Row one B.",
+              "xPt": 227.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Controlled cell A. Cell B.",
+          "xPt": 77.5,
+          "baselinePt": 127.65,
+          "spans": [
+            {
+              "text": "Controlled cell A.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell B.",
+              "xPt": 227.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Row three A. Controlled cell B.",
+          "xPt": 77.5,
+          "baselinePt": 150.1,
+          "spans": [
+            {
+              "text": "Row three A.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Controlled cell B.",
+              "xPt": 227.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Nested controlled A. Cell D.",
+          "xPt": 77.5,
+          "baselinePt": 172.55,
+          "spans": [
+            {
+              "text": "Nested controlled A.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell D.",
+              "xPt": 227.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After cell controls.",
+          "xPt": 72.1,
+          "baselinePt": 195.0,
+          "spans": [
+            {
+              "text": "After cell controls.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

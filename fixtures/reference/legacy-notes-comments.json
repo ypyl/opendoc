@@ -1,0 +1,147 @@
+{
+  "fixture": "legacy-notes-comments.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Body before1 body after note.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Body before",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "1",
+              "xPt": 126.8,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 1,
+              "baselineShiftPt": -4.55
+            },
+            {
+              "text": "body after note.",
+              "xPt": 130.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Commented body text.",
+          "xPt": 72.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "Commented body text.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body before endnotei body after endnote.",
+          "xPt": 72.1,
+          "baselinePt": 127.4,
+          "spans": [
+            {
+              "text": "Body before endnote",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "i",
+              "xPt": 167.1,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 1,
+              "baselineShiftPt": -4.55
+            },
+            {
+              "text": "body after endnote.",
+              "xPt": 168.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Final body paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 149.75,
+          "spans": [
+            {
+              "text": "Final body paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "iEndnote text content.",
+          "xPt": 72.1,
+          "baselinePt": 176.65,
+          "spans": [
+            {
+              "text": "i",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 0,
+              "baselineShiftPt": -4.55
+            },
+            {
+              "text": "Endnote text content.",
+              "xPt": 73.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1Footnote text content.",
+          "xPt": 72.1,
+          "baselinePt": 717.25,
+          "spans": [
+            {
+              "text": "1",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 0,
+              "baselineShiftPt": -4.55
+            },
+            {
+              "text": "Footnote text content.",
+              "xPt": 75.3,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

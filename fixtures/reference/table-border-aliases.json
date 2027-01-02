@@ -1,0 +1,206 @@
+{
+  "fixture": "table-border-aliases.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before table border aliases.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before table border aliases.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Alias table A. Alias table B.",
+          "xPt": 76.75,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Alias table A.",
+              "xPt": 76.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Alias table B.",
+              "xPt": 226.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After alias table.",
+          "xPt": 72.1,
+          "baselinePt": 127.65,
+          "spans": [
+            {
+              "text": "After alias table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Control table A. Control table B.",
+          "xPt": 76.75,
+          "baselinePt": 150.15,
+          "spans": [
+            {
+              "text": "Control table A.",
+              "xPt": 76.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Control table B.",
+              "xPt": 226.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After control table.",
+          "xPt": 72.1,
+          "baselinePt": 172.6,
+          "spans": [
+            {
+              "text": "After control table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Combined table A. Combined table B.",
+          "xPt": 76.75,
+          "baselinePt": 195.1,
+          "spans": [
+            {
+              "text": "Combined table A.",
+              "xPt": 76.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Combined table B.",
+              "xPt": 226.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After combined table.",
+          "xPt": 72.1,
+          "baselinePt": 217.55,
+          "spans": [
+            {
+              "text": "After combined table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Alias cell A. Cell B.",
+          "xPt": 76.75,
+          "baselinePt": 240.05,
+          "spans": [
+            {
+              "text": "Alias cell A.",
+              "xPt": 76.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell B.",
+              "xPt": 226.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After alias cell.",
+          "xPt": 72.1,
+          "baselinePt": 262.5,
+          "spans": [
+            {
+              "text": "After alias cell.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Combined cell A. Cell D.",
+          "xPt": 76.75,
+          "baselinePt": 285.0,
+          "spans": [
+            {
+              "text": "Combined cell A.",
+              "xPt": 76.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell D.",
+              "xPt": 226.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After table border aliases.",
+          "xPt": 72.1,
+          "baselinePt": 307.45,
+          "spans": [
+            {
+              "text": "After table border aliases.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

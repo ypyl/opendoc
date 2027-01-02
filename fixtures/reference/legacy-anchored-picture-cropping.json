@@ -1,0 +1,242 @@
+{
+  "fixture": "legacy-anchored-picture-cropping.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Legacy anchored crop behind this text.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Legacy anchored crop behind this text.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "A legacy front anchored crop overlaps this paragraph text on the right side of the page.",
+          "xPt": 72.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "A legacy front anchored crop overlaps this paragraph text on the right side of the page.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 17.95,
+          "yPt": 72.0,
+          "widthPt": 216.05,
+          "heightPt": 53.85
+        },
+        {
+          "xPt": 415.4,
+          "yPt": 72.9,
+          "widthPt": 107.85,
+          "heightPt": 108.05
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Word1 sample text fills the line beside the wrapped cropped image. Word2 sample text fills the line",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Word1 sample text fills the line beside the wrapped cropped image. Word2 sample text fills the line",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "beside the wrapped cropped image. Word3 sample text fills the line beside the wrapped cropped",
+          "xPt": 72.1,
+          "baselinePt": 97.05,
+          "spans": [
+            {
+              "text": "beside the wrapped cropped image. Word3 sample text fills the line beside the wrapped cropped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "image. Word4 sample text fills the line beside the wrapped cropped image.",
+          "xPt": 180.05,
+          "baselinePt": 111.4,
+          "spans": [
+            {
+              "text": "image. Word4 sample text fills the line beside the wrapped cropped image.",
+              "xPt": 180.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Word5 sample text fills the line beside the wrapped cropped image. Word6",
+          "xPt": 180.05,
+          "baselinePt": 125.75,
+          "spans": [
+            {
+              "text": "Word5 sample text fills the line beside the wrapped cropped image. Word6",
+              "xPt": 180.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "sample text fills the line beside the wrapped cropped image. Word7 sample",
+          "xPt": 180.05,
+          "baselinePt": 140.1,
+          "spans": [
+            {
+              "text": "sample text fills the line beside the wrapped cropped image. Word7 sample",
+              "xPt": 180.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "text fills the line beside the wrapped cropped image. Word8 sample text fills",
+          "xPt": 180.05,
+          "baselinePt": 154.45,
+          "spans": [
+            {
+              "text": "text fills the line beside the wrapped cropped image. Word8 sample text fills",
+              "xPt": 180.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "the line beside the wrapped cropped image. Word9 sample text fills the line",
+          "xPt": 180.05,
+          "baselinePt": 168.8,
+          "spans": [
+            {
+              "text": "the line beside the wrapped cropped image. Word9 sample text fills the line",
+              "xPt": 180.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "beside the wrapped cropped image. Word10 sample text fills the line beside the wrapped cropped",
+          "xPt": 72.1,
+          "baselinePt": 183.15,
+          "spans": [
+            {
+              "text": "beside the wrapped cropped image. Word10 sample text fills the line beside the wrapped cropped",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "image. Word11 sample text fills the line beside the wrapped cropped image. Word12 sample text",
+          "xPt": 72.1,
+          "baselinePt": 197.5,
+          "spans": [
+            {
+              "text": "image. Word11 sample text fills the line beside the wrapped cropped image. Word12 sample text",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "fills the line beside the wrapped cropped image. Word13 sample text fills the line beside the",
+          "xPt": 72.1,
+          "baselinePt": 211.85,
+          "spans": [
+            {
+              "text": "fills the line beside the wrapped cropped image. Word13 sample text fills the line beside the",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "wrapped cropped image.",
+          "xPt": 72.1,
+          "baselinePt": 226.2,
+          "spans": [
+            {
+              "text": "wrapped cropped image.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Following paragraph after wrapped cropped anchor.",
+          "xPt": 72.1,
+          "baselinePt": 248.55,
+          "spans": [
+            {
+              "text": "Following paragraph after wrapped cropped anchor.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 17.95,
+          "yPt": 81.0,
+          "widthPt": 216.05,
+          "heightPt": 107.85
+        }
+      ]
+    }
+  ]
+}

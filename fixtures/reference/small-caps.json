@@ -1,0 +1,339 @@
+{
+  "fixture": "small-caps.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header: SMALL CAPS HEAD.",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header: S",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "MALL",
+              "xPt": 115.25,
+              "font": "Calibri",
+              "sizePt": 8.8,
+              "flags": 0
+            },
+            {
+              "text": "C",
+              "xPt": 135.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "APS",
+              "xPt": 143.6,
+              "font": "Calibri",
+              "sizePt": 8.8,
+              "flags": 0
+            },
+            {
+              "text": "H",
+              "xPt": 157.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "EAD",
+              "xPt": 166.55,
+              "font": "Calibri",
+              "sizePt": 8.8,
+              "flags": 0
+            },
+            {
+              "text": ".",
+              "xPt": 181.35,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before small caps.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before small caps.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body: MIXED CASE WORDS plain.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Body: M",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "IXED",
+              "xPt": 109.45,
+              "font": "Calibri",
+              "sizePt": 8.8,
+              "flags": 0
+            },
+            {
+              "text": "C",
+              "xPt": 125.9,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "ASE",
+              "xPt": 134.25,
+              "font": "Calibri",
+              "sizePt": 8.8,
+              "flags": 0
+            },
+            {
+              "text": "W",
+              "xPt": 147.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "ORDS",
+              "xPt": 159.9,
+              "font": "Calibri",
+              "sizePt": 8.8,
+              "flags": 0
+            },
+            {
+              "text": "plain.",
+              "xPt": 179.95,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Format: BOLD SMALL and ITALIC RED HIGHLIGHT.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "Format:",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "B",
+              "xPt": 109.95,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "OLD",
+              "xPt": 116.1,
+              "font": "Calibri-Bold",
+              "sizePt": 8.8,
+              "flags": 16
+            },
+            {
+              "text": "S",
+              "xPt": 131.3,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "MALL",
+              "xPt": 138.95,
+              "font": "Calibri-Bold",
+              "sizePt": 8.8,
+              "flags": 16
+            },
+            {
+              "text": "and",
+              "xPt": 159.4,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "I",
+              "xPt": 181.2,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            },
+            {
+              "text": "TALIC",
+              "xPt": 183.95,
+              "font": "Calibri-Italic",
+              "sizePt": 8.8,
+              "flags": 2
+            },
+            {
+              "text": "R",
+              "xPt": 203.8,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            },
+            {
+              "text": "ED",
+              "xPt": 212.25,
+              "font": "Calibri-Italic",
+              "sizePt": 8.8,
+              "flags": 2
+            },
+            {
+              "text": "H",
+              "xPt": 221.95,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "IGHLIGHT",
+              "xPt": 231.25,
+              "font": "Calibri",
+              "sizePt": 8.8,
+              "flags": 0
+            },
+            {
+              "text": ".",
+              "xPt": 265.7,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell: CELL CAPS.",
+          "xPt": 77.25,
+          "baselinePt": 150.7,
+          "spans": [
+            {
+              "text": "Cell: C",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "ELL",
+              "xPt": 104.9,
+              "font": "Calibri",
+              "sizePt": 8.8,
+              "flags": 0
+            },
+            {
+              "text": "C",
+              "xPt": 116.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "APS",
+              "xPt": 124.9,
+              "font": "Calibri",
+              "sizePt": 8.8,
+              "flags": 0
+            },
+            {
+              "text": ".",
+              "xPt": 138.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After small caps.",
+          "xPt": 72.1,
+          "baselinePt": 173.65,
+          "spans": [
+            {
+              "text": "After small caps.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer: FOOTER CAPS.",
+          "xPt": 72.1,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer: F",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "OOTER",
+              "xPt": 112.2,
+              "font": "Calibri",
+              "sizePt": 8.8,
+              "flags": 0
+            },
+            {
+              "text": "C",
+              "xPt": 137.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "APS",
+              "xPt": 145.55,
+              "font": "Calibri",
+              "sizePt": 8.8,
+              "flags": 0
+            },
+            {
+              "text": ".",
+              "xPt": 159.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

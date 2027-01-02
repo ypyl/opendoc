@@ -1,0 +1,255 @@
+{
+  "fixture": "page-number-text-formats.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header - Page 5th",
+          "xPt": 266.05,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header - Page 5th",
+              "xPt": 266.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Format section one page.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Format section one page.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer - Page 5th",
+          "xPt": 267.6,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer - Page 5th",
+              "xPt": 267.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header - Page Six",
+          "xPt": 267.4,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header - Page Six",
+              "xPt": 267.4,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Format section two page one.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Format section two page one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer - Page Six",
+          "xPt": 268.95,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer - Page Six",
+              "xPt": 268.95,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header - Page Seven",
+          "xPt": 260.2,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header - Page Seven",
+              "xPt": 260.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Format section two page two.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Format section two page two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer - Page Seven",
+          "xPt": 261.75,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer - Page Seven",
+              "xPt": 261.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header - Page Fifth",
+          "xPt": 263.5,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header - Page Fifth",
+              "xPt": 263.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Format section three page one.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Format section three page one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer - Page Fifth",
+          "xPt": 265.05,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer - Page Fifth",
+              "xPt": 265.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header - Page Sixth",
+          "xPt": 262.65,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header - Page Sixth",
+              "xPt": 262.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Format section three page two.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Format section three page two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer - Page Sixth",
+          "xPt": 264.2,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer - Page Sixth",
+              "xPt": 264.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

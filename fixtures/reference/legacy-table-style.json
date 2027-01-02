@@ -1,0 +1,87 @@
+{
+  "fixture": "legacy-table-style.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before styled table.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before styled table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Styled header A Styled header B",
+          "xPt": 72.1,
+          "baselinePt": 105.55,
+          "spans": [
+            {
+              "text": "Styled header A",
+              "xPt": 72.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Styled header B",
+              "xPt": 222.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Styled body A Styled body B",
+          "xPt": 72.1,
+          "baselinePt": 128.35,
+          "spans": [
+            {
+              "text": "Styled body A",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Styled body B",
+              "xPt": 222.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After styled table.",
+          "xPt": 72.1,
+          "baselinePt": 151.15,
+          "spans": [
+            {
+              "text": "After styled table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

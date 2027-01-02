@@ -1,0 +1,134 @@
+{
+  "fixture": "legacy-inline-picture-rotation.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before inline rotated pictures.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before inline rotated pictures.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before 90: after 90.",
+          "xPt": 90.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "Before 90:",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after 90.",
+              "xPt": 193.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before 180: after 180.",
+          "xPt": 90.1,
+          "baselinePt": 232.65,
+          "spans": [
+            {
+              "text": "Before 180:",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after 180.",
+              "xPt": 252.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before 45: after 45.",
+          "xPt": 90.1,
+          "baselinePt": 306.25,
+          "spans": [
+            {
+              "text": "Before 45:",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after 45.",
+              "xPt": 253.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After inline rotated pictures.",
+          "xPt": 90.1,
+          "baselinePt": 557.3,
+          "spans": [
+            {
+              "text": "After inline rotated pictures.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 139.0,
+          "yPt": 105.05,
+          "widthPt": 53.9,
+          "heightPt": 107.9
+        },
+        {
+          "xPt": 144.6,
+          "yPt": 232.65,
+          "widthPt": 107.9,
+          "heightPt": 53.9
+        },
+        {
+          "xPt": 139.0,
+          "yPt": 306.25,
+          "widthPt": 114.45,
+          "heightPt": 114.45
+        },
+        {
+          "xPt": 90.05,
+          "yPt": 429.7,
+          "widthPt": 53.9,
+          "heightPt": 107.9
+        }
+      ]
+    }
+  ]
+}

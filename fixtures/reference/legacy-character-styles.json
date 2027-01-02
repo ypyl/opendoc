@@ -1,0 +1,122 @@
+{
+  "fixture": "legacy-character-styles.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before styled character runs.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before styled character runs.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Strong style text and Emphasis inherits bold colour and adds italic plus direct blue regular override",
+          "xPt": 90.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "Strong style text",
+              "xPt": 90.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "and",
+              "xPt": 164.85,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Emphasis inherits bold colour and adds italic",
+              "xPt": 186.65,
+              "font": "Calibri-BoldItalic",
+              "sizePt": 11.0,
+              "flags": 18
+            },
+            {
+              "text": "plus",
+              "xPt": 389.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "direct blue regular override",
+              "xPt": 412.35,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "end.",
+          "xPt": 90.1,
+          "baselinePt": 119.4,
+          "spans": [
+            {
+              "text": "end.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After styled character runs.",
+          "xPt": 90.1,
+          "baselinePt": 141.75,
+          "spans": [
+            {
+              "text": "After styled character runs.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Strong table cell Emphasis table cell",
+          "xPt": 95.25,
+          "baselinePt": 164.6,
+          "spans": [
+            {
+              "text": "Strong table cell",
+              "xPt": 95.25,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            },
+            {
+              "text": "Emphasis table cell",
+              "xPt": 295.25,
+              "font": "Calibri-BoldItalic",
+              "sizePt": 11.0,
+              "flags": 18
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

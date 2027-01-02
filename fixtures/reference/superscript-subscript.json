@@ -1,0 +1,309 @@
+{
+  "fixture": "superscript-subscript.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header: e = mc2 and H2O.",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header: e = mc",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 139.55,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 1,
+              "baselineShiftPt": -4.55
+            },
+            {
+              "text": "and H",
+              "xPt": 142.75,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 171.4,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 0,
+              "baselineShiftPt": 1.2
+            },
+            {
+              "text": "O.",
+              "xPt": 174.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before superscript and subscript.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before superscript and subscript.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Sizes: x2 and H2O at 11.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Sizes: x",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 103.95,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 1,
+              "baselineShiftPt": -4.55
+            },
+            {
+              "text": "and H",
+              "xPt": 107.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 135.8,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 0,
+              "baselineShiftPt": 1.2
+            },
+            {
+              "text": "O at 11.",
+              "xPt": 139.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Larger: X2 plus xn end.",
+          "xPt": 72.1,
+          "baselinePt": 132.55,
+          "spans": [
+            {
+              "text": "Larger: X",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 111.45,
+              "font": "Calibri",
+              "sizePt": 9.3,
+              "flags": 1,
+              "baselineShiftPt": -6.5
+            },
+            {
+              "text": "plus x",
+              "xPt": 116.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "n",
+              "xPt": 144.2,
+              "font": "Calibri",
+              "sizePt": 9.3,
+              "flags": 0,
+              "baselineShiftPt": 1.7
+            },
+            {
+              "text": "end.",
+              "xPt": 149.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Format: Bold red and Italic hi.",
+          "xPt": 72.1,
+          "baselinePt": 156.8,
+          "spans": [
+            {
+              "text": "Format:",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Bold red",
+              "xPt": 109.95,
+              "font": "Calibri-Bold",
+              "sizePt": 6.4,
+              "flags": 17,
+              "baselineShiftPt": -4.55
+            },
+            {
+              "text": "and",
+              "xPt": 132.15,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Italic hi",
+              "xPt": 153.95,
+              "font": "Calibri-Italic",
+              "sizePt": 6.4,
+              "flags": 2,
+              "baselineShiftPt": 1.2
+            },
+            {
+              "text": ".",
+              "xPt": 172.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cell: m2 / an.",
+          "xPt": 77.25,
+          "baselinePt": 179.8,
+          "spans": [
+            {
+              "text": "Cell: m",
+              "xPt": 77.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "2",
+              "xPt": 107.85,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 1,
+              "baselineShiftPt": -4.55
+            },
+            {
+              "text": "/ a",
+              "xPt": 111.05,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "n",
+              "xPt": 125.5,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 0,
+              "baselineShiftPt": 1.2
+            },
+            {
+              "text": ".",
+              "xPt": 128.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After superscript and subscript.",
+          "xPt": 72.1,
+          "baselinePt": 202.75,
+          "spans": [
+            {
+              "text": "After superscript and subscript.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer: f(x) / xi.",
+          "xPt": 72.1,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer: f",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "(x)",
+              "xPt": 110.5,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 1,
+              "baselineShiftPt": -4.55
+            },
+            {
+              "text": "/ x",
+              "xPt": 117.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "i",
+              "xPt": 131.05,
+              "font": "Calibri",
+              "sizePt": 6.4,
+              "flags": 0,
+              "baselineShiftPt": 1.2
+            },
+            {
+              "text": ".",
+              "xPt": 132.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

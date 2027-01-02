@@ -1,0 +1,248 @@
+{
+  "fixture": "legacy-list-labels.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before label lists.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before label lists.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "a. Space suffix item",
+          "xPt": 108.1,
+          "baselinePt": 105.05,
+          "spans": [
+            {
+              "text": "a. Space suffix item",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "b. Space suffix wraps onto following lines with words that fill the measure so the second line",
+          "xPt": 108.1,
+          "baselinePt": 127.4,
+          "spans": [
+            {
+              "text": "b. Space suffix wraps onto following lines with words that fill the measure so the second line",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "starts at the stored list text indent.",
+          "xPt": 126.1,
+          "baselinePt": 141.75,
+          "spans": [
+            {
+              "text": "starts at the stored list text indent.",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "b.aNothing suffix item",
+          "xPt": 126.1,
+          "baselinePt": 164.1,
+          "spans": [
+            {
+              "text": "b.aNothing suffix item",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "b.bNothing suffix wraps onto following lines with words that fill the measure so the second",
+          "xPt": 126.1,
+          "baselinePt": 186.45,
+          "spans": [
+            {
+              "text": "b.bNothing suffix wraps onto following lines with words that fill the measure so the second",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "line starts at the stored list text indent.",
+          "xPt": 162.1,
+          "baselinePt": 200.8,
+          "spans": [
+            {
+              "text": "line starts at the stored list text indent.",
+              "xPt": 162.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between label lists.",
+          "xPt": 90.1,
+          "baselinePt": 223.15,
+          "spans": [
+            {
+              "text": "Between label lists.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "a. Letter outer root",
+          "xPt": 108.1,
+          "baselinePt": 245.5,
+          "spans": [
+            {
+              "text": "a.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Letter outer root",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1.1. Legal nested one",
+          "xPt": 126.1,
+          "baselinePt": 267.85,
+          "spans": [
+            {
+              "text": "1.1.",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Legal nested one",
+              "xPt": 162.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "1.2. Legal nested two",
+          "xPt": 126.1,
+          "baselinePt": 290.2,
+          "spans": [
+            {
+              "text": "1.2.",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Legal nested two",
+              "xPt": 162.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "b. Letter outer second",
+          "xPt": 108.1,
+          "baselinePt": 312.55,
+          "spans": [
+            {
+              "text": "b.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Letter outer second",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "2.1. Legal nested under second",
+          "xPt": 126.1,
+          "baselinePt": 334.9,
+          "spans": [
+            {
+              "text": "2.1.",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Legal nested under second",
+              "xPt": 162.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After label lists.",
+          "xPt": 90.1,
+          "baselinePt": 357.25,
+          "spans": [
+            {
+              "text": "After label lists.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "fixture": "legacy-header-footer-inline-picture-crop-rotation.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header before after header.",
+          "xPt": 90.1,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Header before",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after header.",
+              "xPt": 193.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "First page body text.",
+          "xPt": 90.1,
+          "baselinePt": 130.6,
+          "spans": [
+            {
+              "text": "First page body text.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer before after footer.",
+          "xPt": 90.1,
+          "baselinePt": 704.65,
+          "spans": [
+            {
+              "text": "Footer before",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after footer.",
+              "xPt": 226.4,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 139.4,
+          "yPt": 39.05,
+          "widthPt": 71.9,
+          "heightPt": 71.9
+        },
+        {
+          "xPt": 154.35,
+          "yPt": 686.6,
+          "widthPt": 71.9,
+          "heightPt": 72.0
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header before after header.",
+          "xPt": 90.1,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Header before",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after header.",
+              "xPt": 193.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page body text.",
+          "xPt": 90.1,
+          "baselinePt": 130.6,
+          "spans": [
+            {
+              "text": "Second page body text.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer before after footer.",
+          "xPt": 90.1,
+          "baselinePt": 704.65,
+          "spans": [
+            {
+              "text": "Footer before",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after footer.",
+              "xPt": 226.4,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 139.4,
+          "yPt": 39.05,
+          "widthPt": 71.9,
+          "heightPt": 71.9
+        },
+        {
+          "xPt": 154.35,
+          "yPt": 686.6,
+          "widthPt": 71.9,
+          "heightPt": 72.0
+        }
+      ]
+    }
+  ]
+}

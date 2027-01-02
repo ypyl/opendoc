@@ -1,0 +1,1298 @@
+{
+  "fixture": "keep-with-next-and-lines.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "F01 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "F01 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F02 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "F02 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F03 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "F03 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F04 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "F04 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F05 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "F05 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F06 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "F06 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F07 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 217.7,
+          "spans": [
+            {
+              "text": "F07 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F08 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 240.2,
+          "spans": [
+            {
+              "text": "F08 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F09 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 262.7,
+          "spans": [
+            {
+              "text": "F09 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F10 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 285.2,
+          "spans": [
+            {
+              "text": "F10 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F11 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 307.7,
+          "spans": [
+            {
+              "text": "F11 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F12 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 330.2,
+          "spans": [
+            {
+              "text": "F12 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F13 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 352.7,
+          "spans": [
+            {
+              "text": "F13 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F14 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 375.2,
+          "spans": [
+            {
+              "text": "F14 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F15 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 397.7,
+          "spans": [
+            {
+              "text": "F15 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F16 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 420.2,
+          "spans": [
+            {
+              "text": "F16 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F17 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 442.7,
+          "spans": [
+            {
+              "text": "F17 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F18 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 465.2,
+          "spans": [
+            {
+              "text": "F18 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F19 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 487.7,
+          "spans": [
+            {
+              "text": "F19 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F20 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 510.2,
+          "spans": [
+            {
+              "text": "F20 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F21 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 532.7,
+          "spans": [
+            {
+              "text": "F21 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F22 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 555.2,
+          "spans": [
+            {
+              "text": "F22 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F23 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 577.7,
+          "spans": [
+            {
+              "text": "F23 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F24 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 600.2,
+          "spans": [
+            {
+              "text": "F24 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F25 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 622.7,
+          "spans": [
+            {
+              "text": "F25 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F26 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 645.2,
+          "spans": [
+            {
+              "text": "F26 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F27 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 667.7,
+          "spans": [
+            {
+              "text": "F27 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "F28 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 690.2,
+          "spans": [
+            {
+              "text": "F28 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Keep next heading.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Keep next heading.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After keep next.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "After keep next.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G01 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "G01 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G02 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "G02 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G03 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "G03 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G04 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "G04 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G05 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 217.7,
+          "spans": [
+            {
+              "text": "G05 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G06 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 240.2,
+          "spans": [
+            {
+              "text": "G06 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G07 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 262.7,
+          "spans": [
+            {
+              "text": "G07 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G08 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 285.2,
+          "spans": [
+            {
+              "text": "G08 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G09 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 307.7,
+          "spans": [
+            {
+              "text": "G09 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G10 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 330.2,
+          "spans": [
+            {
+              "text": "G10 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G11 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 352.7,
+          "spans": [
+            {
+              "text": "G11 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G12 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 375.2,
+          "spans": [
+            {
+              "text": "G12 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G13 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 397.7,
+          "spans": [
+            {
+              "text": "G13 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G14 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 420.2,
+          "spans": [
+            {
+              "text": "G14 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G15 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 442.7,
+          "spans": [
+            {
+              "text": "G15 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G16 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 465.2,
+          "spans": [
+            {
+              "text": "G16 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G17 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 487.7,
+          "spans": [
+            {
+              "text": "G17 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G18 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 510.2,
+          "spans": [
+            {
+              "text": "G18 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G19 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 532.7,
+          "spans": [
+            {
+              "text": "G19 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G20 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 555.2,
+          "spans": [
+            {
+              "text": "G20 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G21 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 577.7,
+          "spans": [
+            {
+              "text": "G21 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G22 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 600.2,
+          "spans": [
+            {
+              "text": "G22 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G23 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 622.7,
+          "spans": [
+            {
+              "text": "G23 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G24 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 645.2,
+          "spans": [
+            {
+              "text": "G24 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "G25 second page filler.",
+          "xPt": 72.1,
+          "baselinePt": 667.7,
+          "spans": [
+            {
+              "text": "G25 second page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Chain one keeps next.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Chain one keeps next.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Chain two keeps next.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Chain two keeps next.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Chain three ends chain.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "Chain three ends chain.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H01 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "H01 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H02 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "H02 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H03 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "H03 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H04 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 217.7,
+          "spans": [
+            {
+              "text": "H04 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H05 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 240.2,
+          "spans": [
+            {
+              "text": "H05 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H06 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 262.7,
+          "spans": [
+            {
+              "text": "H06 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H07 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 285.2,
+          "spans": [
+            {
+              "text": "H07 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H08 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 307.7,
+          "spans": [
+            {
+              "text": "H08 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H09 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 330.2,
+          "spans": [
+            {
+              "text": "H09 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H10 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 352.7,
+          "spans": [
+            {
+              "text": "H10 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H11 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 375.2,
+          "spans": [
+            {
+              "text": "H11 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H12 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 397.7,
+          "spans": [
+            {
+              "text": "H12 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H13 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 420.2,
+          "spans": [
+            {
+              "text": "H13 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H14 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 442.7,
+          "spans": [
+            {
+              "text": "H14 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H15 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 465.2,
+          "spans": [
+            {
+              "text": "H15 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H16 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 487.7,
+          "spans": [
+            {
+              "text": "H16 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H17 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 510.2,
+          "spans": [
+            {
+              "text": "H17 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H18 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 532.7,
+          "spans": [
+            {
+              "text": "H18 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H19 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 555.2,
+          "spans": [
+            {
+              "text": "H19 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H20 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 577.7,
+          "spans": [
+            {
+              "text": "H20 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H21 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 600.2,
+          "spans": [
+            {
+              "text": "H21 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H22 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 622.7,
+          "spans": [
+            {
+              "text": "H22 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H23 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 645.2,
+          "spans": [
+            {
+              "text": "H23 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "H24 third page filler.",
+          "xPt": 72.1,
+          "baselinePt": 667.7,
+          "spans": [
+            {
+              "text": "H24 third page filler.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Keep lines paragraph word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Keep lines paragraph word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 97.2,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 111.7,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 126.2,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 140.7,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After keep lines.",
+          "xPt": 72.1,
+          "baselinePt": 163.2,
+          "spans": [
+            {
+              "text": "After keep lines.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Cleared keep lines.",
+          "xPt": 72.1,
+          "baselinePt": 185.7,
+          "spans": [
+            {
+              "text": "Cleared keep lines.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "End of fixture.",
+          "xPt": 72.1,
+          "baselinePt": 208.2,
+          "spans": [
+            {
+              "text": "End of fixture.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

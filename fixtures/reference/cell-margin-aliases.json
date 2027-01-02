@@ -1,0 +1,87 @@
+{
+  "fixture": "cell-margin-aliases.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before margins.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before margins.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Start end margins.",
+          "xPt": 97.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Start end margins.",
+              "xPt": 97.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Left right margins.",
+          "xPt": 97.1,
+          "baselinePt": 127.65,
+          "spans": [
+            {
+              "text": "Left right margins.",
+              "xPt": 97.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Table start end.",
+          "xPt": 102.1,
+          "baselinePt": 150.1,
+          "spans": [
+            {
+              "text": "Table start end.",
+              "xPt": 102.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After margins.",
+          "xPt": 72.1,
+          "baselinePt": 172.55,
+          "spans": [
+            {
+              "text": "After margins.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

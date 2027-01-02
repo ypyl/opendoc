@@ -1,0 +1,241 @@
+{
+  "fixture": "block-customxml-wrappers.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Head: wrapped header.",
+          "xPt": 72.1,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Head: wrapped header.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Head: ordinary header.",
+          "xPt": 72.1,
+          "baselinePt": 68.6,
+          "spans": [
+            {
+              "text": "Head: ordinary header.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before custom xml blocks.",
+          "xPt": 72.1,
+          "baselinePt": 91.05,
+          "spans": [
+            {
+              "text": "Before custom xml blocks.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body wrapped paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 113.55,
+          "spans": [
+            {
+              "text": "Body wrapped paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Nested wrapped paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 136.05,
+          "spans": [
+            {
+              "text": "Nested wrapped paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before wrapped table.",
+          "xPt": 72.1,
+          "baselinePt": 158.55,
+          "spans": [
+            {
+              "text": "Before wrapped table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Row one A. Row one B.",
+          "xPt": 77.5,
+          "baselinePt": 181.05,
+          "spans": [
+            {
+              "text": "Row one A.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Row one B.",
+              "xPt": 177.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Wrapped row A. Wrapped row B.",
+          "xPt": 77.5,
+          "baselinePt": 203.5,
+          "spans": [
+            {
+              "text": "Wrapped row A.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Wrapped row B.",
+              "xPt": 177.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Wrapped cell A. Cell B.",
+          "xPt": 77.5,
+          "baselinePt": 225.95,
+          "spans": [
+            {
+              "text": "Wrapped cell A.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell B.",
+              "xPt": 177.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Wrapped cell text. Cell D.",
+          "xPt": 77.5,
+          "baselinePt": 248.4,
+          "spans": [
+            {
+              "text": "Wrapped cell text.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Cell D.",
+              "xPt": 177.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Table wrapped in custom xml.",
+          "xPt": 77.5,
+          "baselinePt": 270.85,
+          "spans": [
+            {
+              "text": "Table wrapped in custom xml.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After custom xml wrappers.",
+          "xPt": 72.1,
+          "baselinePt": 293.3,
+          "spans": [
+            {
+              "text": "After custom xml wrappers.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Foot: ordinary footer.",
+          "xPt": 72.1,
+          "baselinePt": 722.35,
+          "spans": [
+            {
+              "text": "Foot: ordinary footer.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Foot: wrapped footer.",
+          "xPt": 72.1,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Foot: wrapped footer.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

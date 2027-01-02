@@ -1,0 +1,143 @@
+{
+  "fixture": "paragraph-border-between.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before paragraph between borders.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before paragraph between borders.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between one.",
+          "xPt": 72.1,
+          "baselinePt": 110.2,
+          "spans": [
+            {
+              "text": "Between one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between two.",
+          "xPt": 72.1,
+          "baselinePt": 141.7,
+          "spans": [
+            {
+              "text": "Between two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between three.",
+          "xPt": 72.1,
+          "baselinePt": 173.2,
+          "spans": [
+            {
+              "text": "Between three.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Plain one.",
+          "xPt": 72.1,
+          "baselinePt": 205.7,
+          "spans": [
+            {
+              "text": "Plain one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Plain two.",
+          "xPt": 72.1,
+          "baselinePt": 228.2,
+          "spans": [
+            {
+              "text": "Plain two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Double one.",
+          "xPt": 72.1,
+          "baselinePt": 260.7,
+          "spans": [
+            {
+              "text": "Double one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Double two.",
+          "xPt": 72.1,
+          "baselinePt": 294.2,
+          "spans": [
+            {
+              "text": "Double two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After paragraph between borders.",
+          "xPt": 72.1,
+          "baselinePt": 321.7,
+          "spans": [
+            {
+              "text": "After paragraph between borders.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

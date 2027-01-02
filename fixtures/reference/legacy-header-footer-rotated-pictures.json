@@ -1,0 +1,150 @@
+{
+  "fixture": "legacy-header-footer-rotated-pictures.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header before after header.",
+          "xPt": 90.1,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Header before",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after header.",
+              "xPt": 193.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "First page with rotated header and footer pictures.",
+          "xPt": 90.1,
+          "baselinePt": 130.6,
+          "spans": [
+            {
+              "text": "First page with rotated header and footer pictures.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer note - Page 1 of 2",
+          "xPt": 90.1,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Footer note - Page 1 of 2",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 157.4,
+          "yPt": 39.05,
+          "widthPt": 35.9,
+          "heightPt": 71.9
+        },
+        {
+          "xPt": 504.05,
+          "yPt": 706.5,
+          "widthPt": 35.9,
+          "heightPt": 53.9
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header before after header.",
+          "xPt": 90.1,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Header before",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "after header.",
+              "xPt": 193.45,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page repeats rotated header and footer pictures.",
+          "xPt": 90.1,
+          "baselinePt": 130.6,
+          "spans": [
+            {
+              "text": "Second page repeats rotated header and footer pictures.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer note - Page 2 of 2",
+          "xPt": 90.1,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Footer note - Page 2 of 2",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "xPt": 157.4,
+          "yPt": 39.05,
+          "widthPt": 35.9,
+          "heightPt": 71.9
+        },
+        {
+          "xPt": 504.05,
+          "yPt": 706.5,
+          "widthPt": 35.9,
+          "heightPt": 53.9
+        }
+      ]
+    }
+  ]
+}

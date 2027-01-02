@@ -1,0 +1,227 @@
+{
+  "fixture": "list-zero-formats.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before zero-format lists.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before zero-format lists.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "01. Zero item one.",
+          "xPt": 90.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "01. Zero item one.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "02. Zero item two.",
+          "xPt": 90.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "02. Zero item two.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "03. Zero item three.",
+          "xPt": 90.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "03. Zero item three.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between zero formats.",
+          "xPt": 72.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "Between zero formats.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": ". None dot one.",
+          "xPt": 90.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": ". None dot one.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": ". None dot two.",
+          "xPt": 90.1,
+          "baselinePt": 217.7,
+          "spans": [
+            {
+              "text": ". None dot two.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "None bare one.",
+          "xPt": 90.1,
+          "baselinePt": 240.2,
+          "spans": [
+            {
+              "text": "None bare one.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "None bare two.",
+          "xPt": 90.1,
+          "baselinePt": 262.7,
+          "spans": [
+            {
+              "text": "None bare two.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Note : None label one.",
+          "xPt": 90.1,
+          "baselinePt": 285.2,
+          "spans": [
+            {
+              "text": "Note : None label one.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Note : None label two.",
+          "xPt": 90.1,
+          "baselinePt": 307.7,
+          "spans": [
+            {
+              "text": "Note : None label two.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Before override zero list.",
+          "xPt": 72.1,
+          "baselinePt": 330.2,
+          "spans": [
+            {
+              "text": "Before override zero list.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "09. Override nine.",
+          "xPt": 90.1,
+          "baselinePt": 352.7,
+          "spans": [
+            {
+              "text": "09. Override nine.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "10. Override ten.",
+          "xPt": 90.1,
+          "baselinePt": 375.2,
+          "spans": [
+            {
+              "text": "10. Override ten.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After zero-format lists.",
+          "xPt": 72.1,
+          "baselinePt": 397.7,
+          "spans": [
+            {
+              "text": "After zero-format lists.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

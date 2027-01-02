@@ -1,0 +1,154 @@
+name: Publish
+
+on:
+  push:
+    tags:
+      - 'opendoc-v*'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      version: ${{ steps.release.outputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+          cache: npm
+      - name: Require npm 11.5.1 or newer
+        run: |
+          npm_version=$(npm --version)
+          echo "npm $npm_version"
+          node -e "const v=process.argv[1].split('.').map(Number); if (v[0] < 11 || (v[0] === 11 && (v[1] < 5 || (v[1] === 5 && v[2] < 1)))) { console.error('npm 11.5.1 or newer is required for OIDC trusted publishing'); process.exit(1) }" "$npm_version"
+      - name: Point npm at the public registry
+        run: echo "registry=https://registry.npmjs.org/" >> "${NPM_CONFIG_USERCONFIG:-$HOME/.npmrc}"
+      - run: npm ci
+      - name: Check the release tag and set the version
+        id: release
+        run: |
+          tag="$GITHUB_REF_NAME"
+          case "$tag" in
+            opendoc-v*) version="${tag#opendoc-v}" ;;
+            *)
+              echo "Release tag must look like opendoc-v1.2.3, got $tag" >&2
+              exit 1
+              ;;
+          esac
+          if ! printf '%s\n' "$version" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'; then
+            echo "Release tag must look like opendoc-v1.2.3, got $tag" >&2
+            exit 1
+          fi
+          if ! grep -Fxq "## opendoc-v$version" CHANGELOG.md; then
+            echo "CHANGELOG.md has no \"## opendoc-v$version\" heading" >&2
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          npm version "$version" --no-git-tag-version --allow-same-version
+      - name: Require the tag on trunk
+        run: |
+          git fetch --no-tags origin master
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+      - run: npm run lint
+      - run: npm run build
+      - run: npm test
+      - name: Upload the package build
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: opendoc-dist
+          path: dist
+          if-no-files-found: error
+
+  publish:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+      - name: Require npm 11.5.1 or newer
+        run: |
+          npm_version=$(npm --version)
+          echo "npm $npm_version"
+          node -e "const v=process.argv[1].split('.').map(Number); if (v[0] < 11 || (v[0] === 11 && (v[1] < 5 || (v[1] === 5 && v[2] < 1)))) { console.error('npm 11.5.1 or newer is required for OIDC trusted publishing'); process.exit(1) }" "$npm_version"
+      - name: Point npm at the public registry
+        run: echo "registry=https://registry.npmjs.org/" >> "${NPM_CONFIG_USERCONFIG:-$HOME/.npmrc}"
+      - name: Set the package version
+        run: npm version "${{ needs.verify.outputs.version }}" --no-git-tag-version --allow-same-version --ignore-scripts
+      - name: Download the package build
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: opendoc-dist
+          path: dist
+      - name: Check the package contents
+        run: npm pack --dry-run --ignore-scripts
+      - name: Publish to npm
+        run: |
+          version="${{ needs.verify.outputs.version }}"
+          if npm view "@ypyl/opendoc@$version" version >/dev/null 2>&1; then
+            echo "@ypyl/opendoc@$version already exists; skipping publish"
+          else
+            npm publish --provenance --access public --ignore-scripts
+          fi
+
+  smoke:
+    needs: [verify, publish]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+      - name: Point npm at the public registry
+        run: echo "registry=https://registry.npmjs.org/" >> "${NPM_CONFIG_USERCONFIG:-$HOME/.npmrc}"
+      - name: Smoke the published package
+        run: |
+          version="${{ needs.verify.outputs.version }}"
+          directory=$(mktemp -d)
+          cd "$directory"
+          npm init -y >/dev/null
+          for attempt in $(seq 1 60); do
+            if npm view "@ypyl/opendoc@$version" version >/dev/null 2>&1; then
+              rm -rf node_modules package-lock.json
+              if npm install --ignore-scripts "@ypyl/opendoc@$version" &&
+                test -f node_modules/@ypyl/opendoc/dist/index.js &&
+                test -f node_modules/@ypyl/opendoc/dist/index.d.ts &&
+                node --input-type=module -e "import { OpendocViewer } from '@ypyl/opendoc'; if (typeof OpendocViewer !== 'function') process.exit(1); console.log('@ypyl/opendoc', process.argv[1], 'ok')" "$version"; then
+                exit 0
+              fi
+            fi
+            sleep 10
+          done
+          exit 1
+
+  release:
+    needs: [verify, smoke]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Create the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 ||
+            gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" --generate-notes

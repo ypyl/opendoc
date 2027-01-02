@@ -1,0 +1,472 @@
+{
+  "fixture": "widow-control.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 200.01,
+      "lines": [
+        {
+          "text": "Default spacer 1.",
+          "xPt": 72.1,
+          "baselinePt": 52.0,
+          "spans": [
+            {
+              "text": "Default spacer 1.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Default spacer 2.",
+          "xPt": 72.1,
+          "baselinePt": 72.0,
+          "spans": [
+            {
+              "text": "Default spacer 2.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Default spacer 3.",
+          "xPt": 72.1,
+          "baselinePt": 92.0,
+          "spans": [
+            {
+              "text": "Default spacer 3.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Default spacer 4.",
+          "xPt": 72.1,
+          "baselinePt": 112.0,
+          "spans": [
+            {
+              "text": "Default spacer 4.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Default spacer 5.",
+          "xPt": 72.1,
+          "baselinePt": 132.0,
+          "spans": [
+            {
+              "text": "Default spacer 5.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 200.01,
+      "lines": [
+        {
+          "text": "Target word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 52.0,
+          "spans": [
+            {
+              "text": "Target word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 72.0,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 92.0,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word end.",
+          "xPt": 72.1,
+          "baselinePt": 112.0,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word end.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Default after target.",
+          "xPt": 72.1,
+          "baselinePt": 132.0,
+          "spans": [
+            {
+              "text": "Default after target.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 612.0,
+      "heightPt": 200.01,
+      "lines": [
+        {
+          "text": "Off spacer 1.",
+          "xPt": 72.1,
+          "baselinePt": 52.0,
+          "spans": [
+            {
+              "text": "Off spacer 1.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Off spacer 2.",
+          "xPt": 72.1,
+          "baselinePt": 72.0,
+          "spans": [
+            {
+              "text": "Off spacer 2.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Off spacer 3.",
+          "xPt": 72.1,
+          "baselinePt": 92.0,
+          "spans": [
+            {
+              "text": "Off spacer 3.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Off spacer 4.",
+          "xPt": 72.1,
+          "baselinePt": 112.0,
+          "spans": [
+            {
+              "text": "Off spacer 4.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Off spacer 5.",
+          "xPt": 72.1,
+          "baselinePt": 132.0,
+          "spans": [
+            {
+              "text": "Off spacer 5.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Target word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 152.0,
+          "spans": [
+            {
+              "text": "Target word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "widthPt": 612.0,
+      "heightPt": 200.01,
+      "lines": [
+        {
+          "text": "word word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 52.0,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 72.0,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word end.",
+          "xPt": 72.1,
+          "baselinePt": 92.0,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word end.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Off after target.",
+          "xPt": 72.1,
+          "baselinePt": 112.0,
+          "spans": [
+            {
+              "text": "Off after target.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "widthPt": 612.0,
+      "heightPt": 200.01,
+      "lines": [
+        {
+          "text": "On spacer 1.",
+          "xPt": 72.1,
+          "baselinePt": 52.0,
+          "spans": [
+            {
+              "text": "On spacer 1.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "On spacer 2.",
+          "xPt": 72.1,
+          "baselinePt": 72.0,
+          "spans": [
+            {
+              "text": "On spacer 2.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "On spacer 3.",
+          "xPt": 72.1,
+          "baselinePt": 92.0,
+          "spans": [
+            {
+              "text": "On spacer 3.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "On spacer 4.",
+          "xPt": 72.1,
+          "baselinePt": 112.0,
+          "spans": [
+            {
+              "text": "On spacer 4.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "On spacer 5.",
+          "xPt": 72.1,
+          "baselinePt": 132.0,
+          "spans": [
+            {
+              "text": "On spacer 5.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "widthPt": 612.0,
+      "heightPt": 200.01,
+      "lines": [
+        {
+          "text": "Target word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 52.0,
+          "spans": [
+            {
+              "text": "Target word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 72.0,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word word",
+          "xPt": 72.1,
+          "baselinePt": 92.0,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word word",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "word word word word word word word word word word word word word word word word word end.",
+          "xPt": 72.1,
+          "baselinePt": 112.0,
+          "spans": [
+            {
+              "text": "word word word word word word word word word word word word word word word word word end.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "On after target.",
+          "xPt": 72.1,
+          "baselinePt": 132.0,
+          "spans": [
+            {
+              "text": "On after target.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "fixture": "stored-result-fields.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header field: Fixture Report / Fixture Author",
+          "xPt": 207.0,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header field: Fixture Report / Fixture Author",
+              "xPt": 207.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body merge: Acme Corp / Fixture User",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Body merge: Acme Corp / Fixture User",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body variables: North / Embedded result / Control result",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Body variables: North / Embedded result / Control result",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body text fields: Quoted result / Yes",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "Body text fields: Quoted result / Yes",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body form field: Form value",
+          "xPt": 72.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "Body form field: Form value",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer field: North - Page 1 of 2",
+          "xPt": 235.65,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer field: North - Page 1 of 2",
+              "xPt": 235.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Header field: Fixture Report / Fixture Author",
+          "xPt": 207.0,
+          "baselinePt": 46.1,
+          "spans": [
+            {
+              "text": "Header field: Fixture Report / Fixture Author",
+              "xPt": 207.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page field: Fixture Report / stored-result-fields.docx",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Second page field: Fixture Report / stored-result-fields.docx",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page number: 2 of 2",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Second page number: 2 of 2",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer field: North - Page 2 of 2",
+          "xPt": 235.65,
+          "baselinePt": 744.85,
+          "spans": [
+            {
+              "text": "Footer field: North - Page 2 of 2",
+              "xPt": 235.65,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

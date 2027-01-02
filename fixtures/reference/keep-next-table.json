@@ -1,0 +1,458 @@
+{
+  "fixture": "keep-next-table.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "N01 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "N01 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N02 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "N02 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N03 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "N03 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N04 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "N04 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N05 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "N05 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N06 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "N06 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N07 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 217.7,
+          "spans": [
+            {
+              "text": "N07 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N08 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 240.2,
+          "spans": [
+            {
+              "text": "N08 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N09 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 262.7,
+          "spans": [
+            {
+              "text": "N09 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N10 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 285.2,
+          "spans": [
+            {
+              "text": "N10 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N11 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 307.7,
+          "spans": [
+            {
+              "text": "N11 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N12 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 330.2,
+          "spans": [
+            {
+              "text": "N12 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N13 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 352.7,
+          "spans": [
+            {
+              "text": "N13 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N14 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 375.2,
+          "spans": [
+            {
+              "text": "N14 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N15 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 397.7,
+          "spans": [
+            {
+              "text": "N15 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N16 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 420.2,
+          "spans": [
+            {
+              "text": "N16 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N17 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 442.7,
+          "spans": [
+            {
+              "text": "N17 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N18 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 465.2,
+          "spans": [
+            {
+              "text": "N18 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N19 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 487.7,
+          "spans": [
+            {
+              "text": "N19 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N20 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 510.2,
+          "spans": [
+            {
+              "text": "N20 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N21 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 532.7,
+          "spans": [
+            {
+              "text": "N21 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N22 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 555.2,
+          "spans": [
+            {
+              "text": "N22 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N23 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 577.7,
+          "spans": [
+            {
+              "text": "N23 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N24 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 600.2,
+          "spans": [
+            {
+              "text": "N24 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N25 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 622.7,
+          "spans": [
+            {
+              "text": "N25 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N26 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 645.2,
+          "spans": [
+            {
+              "text": "N26 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N27 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 667.7,
+          "spans": [
+            {
+              "text": "N27 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "N28 filler paragraph.",
+          "xPt": 72.1,
+          "baselinePt": 690.2,
+          "spans": [
+            {
+              "text": "N28 filler paragraph.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Heading final keeps next.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Heading final keeps next.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Table cell.",
+          "xPt": 77.5,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Table cell.",
+              "xPt": 77.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After table.",
+          "xPt": 72.1,
+          "baselinePt": 127.65,
+          "spans": [
+            {
+              "text": "After table.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

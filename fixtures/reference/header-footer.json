@@ -1,0 +1,1095 @@
+{
+  "fixture": "header-footer.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Quarterly report",
+          "xPt": 260.05,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Quarterly report",
+              "xPt": 260.05,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 1.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Body paragraph 1.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 2.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Body paragraph 2.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 3.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "Body paragraph 3.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 4.",
+          "xPt": 72.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "Body paragraph 4.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 5.",
+          "xPt": 72.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "Body paragraph 5.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 6.",
+          "xPt": 72.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "Body paragraph 6.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 7.",
+          "xPt": 72.1,
+          "baselinePt": 217.7,
+          "spans": [
+            {
+              "text": "Body paragraph 7.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 8.",
+          "xPt": 72.1,
+          "baselinePt": 240.2,
+          "spans": [
+            {
+              "text": "Body paragraph 8.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 9.",
+          "xPt": 72.1,
+          "baselinePt": 262.7,
+          "spans": [
+            {
+              "text": "Body paragraph 9.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 10.",
+          "xPt": 72.1,
+          "baselinePt": 285.2,
+          "spans": [
+            {
+              "text": "Body paragraph 10.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 11.",
+          "xPt": 72.1,
+          "baselinePt": 307.7,
+          "spans": [
+            {
+              "text": "Body paragraph 11.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 12.",
+          "xPt": 72.1,
+          "baselinePt": 330.2,
+          "spans": [
+            {
+              "text": "Body paragraph 12.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 13.",
+          "xPt": 72.1,
+          "baselinePt": 352.7,
+          "spans": [
+            {
+              "text": "Body paragraph 13.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 14.",
+          "xPt": 72.1,
+          "baselinePt": 375.2,
+          "spans": [
+            {
+              "text": "Body paragraph 14.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 15.",
+          "xPt": 72.1,
+          "baselinePt": 397.7,
+          "spans": [
+            {
+              "text": "Body paragraph 15.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 16.",
+          "xPt": 72.1,
+          "baselinePt": 420.2,
+          "spans": [
+            {
+              "text": "Body paragraph 16.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 17.",
+          "xPt": 72.1,
+          "baselinePt": 442.7,
+          "spans": [
+            {
+              "text": "Body paragraph 17.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 18.",
+          "xPt": 72.1,
+          "baselinePt": 465.2,
+          "spans": [
+            {
+              "text": "Body paragraph 18.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 19.",
+          "xPt": 72.1,
+          "baselinePt": 487.7,
+          "spans": [
+            {
+              "text": "Body paragraph 19.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 20.",
+          "xPt": 72.1,
+          "baselinePt": 510.2,
+          "spans": [
+            {
+              "text": "Body paragraph 20.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 21.",
+          "xPt": 72.1,
+          "baselinePt": 532.7,
+          "spans": [
+            {
+              "text": "Body paragraph 21.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 22.",
+          "xPt": 72.1,
+          "baselinePt": 555.2,
+          "spans": [
+            {
+              "text": "Body paragraph 22.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 23.",
+          "xPt": 72.1,
+          "baselinePt": 577.7,
+          "spans": [
+            {
+              "text": "Body paragraph 23.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 24.",
+          "xPt": 72.1,
+          "baselinePt": 600.2,
+          "spans": [
+            {
+              "text": "Body paragraph 24.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 25.",
+          "xPt": 72.1,
+          "baselinePt": 622.7,
+          "spans": [
+            {
+              "text": "Body paragraph 25.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 26.",
+          "xPt": 72.1,
+          "baselinePt": 645.2,
+          "spans": [
+            {
+              "text": "Body paragraph 26.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 27.",
+          "xPt": 72.1,
+          "baselinePt": 667.7,
+          "spans": [
+            {
+              "text": "Body paragraph 27.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 28.",
+          "xPt": 72.1,
+          "baselinePt": 690.2,
+          "spans": [
+            {
+              "text": "Body paragraph 28.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 29.",
+          "xPt": 72.1,
+          "baselinePt": 712.7,
+          "spans": [
+            {
+              "text": "Body paragraph 29.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 30.",
+          "xPt": 72.1,
+          "baselinePt": 735.2,
+          "spans": [
+            {
+              "text": "Body paragraph 30.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 31.",
+          "xPt": 72.1,
+          "baselinePt": 757.7,
+          "spans": [
+            {
+              "text": "Body paragraph 31.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Page 1 of 3",
+          "xPt": 474.2,
+          "baselinePt": 787.65,
+          "spans": [
+            {
+              "text": "Page 1 of 3",
+              "xPt": 474.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Quarterly report",
+          "xPt": 260.05,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Quarterly report",
+              "xPt": 260.05,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 32.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Body paragraph 32.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 33.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Body paragraph 33.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 34.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "Body paragraph 34.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 35.",
+          "xPt": 72.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "Body paragraph 35.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 36.",
+          "xPt": 72.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "Body paragraph 36.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 37.",
+          "xPt": 72.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "Body paragraph 37.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 38.",
+          "xPt": 72.1,
+          "baselinePt": 217.7,
+          "spans": [
+            {
+              "text": "Body paragraph 38.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 39.",
+          "xPt": 72.1,
+          "baselinePt": 240.2,
+          "spans": [
+            {
+              "text": "Body paragraph 39.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 40.",
+          "xPt": 72.1,
+          "baselinePt": 262.7,
+          "spans": [
+            {
+              "text": "Body paragraph 40.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 41.",
+          "xPt": 72.1,
+          "baselinePt": 285.2,
+          "spans": [
+            {
+              "text": "Body paragraph 41.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 42.",
+          "xPt": 72.1,
+          "baselinePt": 307.7,
+          "spans": [
+            {
+              "text": "Body paragraph 42.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 43.",
+          "xPt": 72.1,
+          "baselinePt": 330.2,
+          "spans": [
+            {
+              "text": "Body paragraph 43.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 44.",
+          "xPt": 72.1,
+          "baselinePt": 352.7,
+          "spans": [
+            {
+              "text": "Body paragraph 44.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 45.",
+          "xPt": 72.1,
+          "baselinePt": 375.2,
+          "spans": [
+            {
+              "text": "Body paragraph 45.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 46.",
+          "xPt": 72.1,
+          "baselinePt": 397.7,
+          "spans": [
+            {
+              "text": "Body paragraph 46.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 47.",
+          "xPt": 72.1,
+          "baselinePt": 420.2,
+          "spans": [
+            {
+              "text": "Body paragraph 47.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 48.",
+          "xPt": 72.1,
+          "baselinePt": 442.7,
+          "spans": [
+            {
+              "text": "Body paragraph 48.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 49.",
+          "xPt": 72.1,
+          "baselinePt": 465.2,
+          "spans": [
+            {
+              "text": "Body paragraph 49.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 50.",
+          "xPt": 72.1,
+          "baselinePt": 487.7,
+          "spans": [
+            {
+              "text": "Body paragraph 50.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 51.",
+          "xPt": 72.1,
+          "baselinePt": 510.2,
+          "spans": [
+            {
+              "text": "Body paragraph 51.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 52.",
+          "xPt": 72.1,
+          "baselinePt": 532.7,
+          "spans": [
+            {
+              "text": "Body paragraph 52.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 53.",
+          "xPt": 72.1,
+          "baselinePt": 555.2,
+          "spans": [
+            {
+              "text": "Body paragraph 53.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 54.",
+          "xPt": 72.1,
+          "baselinePt": 577.7,
+          "spans": [
+            {
+              "text": "Body paragraph 54.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 55.",
+          "xPt": 72.1,
+          "baselinePt": 600.2,
+          "spans": [
+            {
+              "text": "Body paragraph 55.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 56.",
+          "xPt": 72.1,
+          "baselinePt": 622.7,
+          "spans": [
+            {
+              "text": "Body paragraph 56.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 57.",
+          "xPt": 72.1,
+          "baselinePt": 645.2,
+          "spans": [
+            {
+              "text": "Body paragraph 57.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 58.",
+          "xPt": 72.1,
+          "baselinePt": 667.7,
+          "spans": [
+            {
+              "text": "Body paragraph 58.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 59.",
+          "xPt": 72.1,
+          "baselinePt": 690.2,
+          "spans": [
+            {
+              "text": "Body paragraph 59.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 60.",
+          "xPt": 72.1,
+          "baselinePt": 712.7,
+          "spans": [
+            {
+              "text": "Body paragraph 60.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 61.",
+          "xPt": 72.1,
+          "baselinePt": 735.2,
+          "spans": [
+            {
+              "text": "Body paragraph 61.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 62.",
+          "xPt": 72.1,
+          "baselinePt": 757.7,
+          "spans": [
+            {
+              "text": "Body paragraph 62.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Page 2 of 3",
+          "xPt": 474.2,
+          "baselinePt": 787.65,
+          "spans": [
+            {
+              "text": "Page 2 of 3",
+              "xPt": 474.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Quarterly report",
+          "xPt": 260.05,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Quarterly report",
+              "xPt": 260.05,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 63.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Body paragraph 63.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 64.",
+          "xPt": 72.1,
+          "baselinePt": 105.2,
+          "spans": [
+            {
+              "text": "Body paragraph 64.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 65.",
+          "xPt": 72.1,
+          "baselinePt": 127.7,
+          "spans": [
+            {
+              "text": "Body paragraph 65.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 66.",
+          "xPt": 72.1,
+          "baselinePt": 150.2,
+          "spans": [
+            {
+              "text": "Body paragraph 66.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 67.",
+          "xPt": 72.1,
+          "baselinePt": 172.7,
+          "spans": [
+            {
+              "text": "Body paragraph 67.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 68.",
+          "xPt": 72.1,
+          "baselinePt": 195.2,
+          "spans": [
+            {
+              "text": "Body paragraph 68.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 69.",
+          "xPt": 72.1,
+          "baselinePt": 217.7,
+          "spans": [
+            {
+              "text": "Body paragraph 69.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Body paragraph 70.",
+          "xPt": 72.1,
+          "baselinePt": 240.2,
+          "spans": [
+            {
+              "text": "Body paragraph 70.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Page 3 of 3",
+          "xPt": 474.2,
+          "baselinePt": 787.65,
+          "spans": [
+            {
+              "text": "Page 3 of 3",
+              "xPt": 474.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

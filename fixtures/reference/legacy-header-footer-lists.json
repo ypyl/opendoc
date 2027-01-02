@@ -1,0 +1,304 @@
+{
+  "fixture": "legacy-header-footer-lists.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "•Header bullet one",
+          "xPt": 108.1,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "•Header bullet one",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "•Header bullet two",
+          "xPt": 108.1,
+          "baselinePt": 61.4,
+          "spans": [
+            {
+              "text": "•Header bullet two",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "4. Header number four",
+          "xPt": 108.1,
+          "baselinePt": 83.75,
+          "spans": [
+            {
+              "text": "4.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Header number four",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "5. Header number five",
+          "xPt": 108.1,
+          "baselinePt": 106.1,
+          "spans": [
+            {
+              "text": "5.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Header number five",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Header list note - Page 1",
+          "xPt": 90.1,
+          "baselinePt": 128.45,
+          "spans": [
+            {
+              "text": "Header list note - Page 1",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "First page with header and footer lists.",
+          "xPt": 90.1,
+          "baselinePt": 150.75,
+          "spans": [
+            {
+              "text": "First page with header and footer lists.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "b. Footer letter b",
+          "xPt": 108.1,
+          "baselinePt": 693.2,
+          "spans": [
+            {
+              "text": "b. Footer letter b",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "c. Footer letter c",
+          "xPt": 108.1,
+          "baselinePt": 715.55,
+          "spans": [
+            {
+              "text": "c. Footer letter c",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer list note - Page 1 of 2",
+          "xPt": 252.1,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Footer list note - Page 1 of 2",
+              "xPt": 252.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "•Header bullet one",
+          "xPt": 108.1,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "•Header bullet one",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "•Header bullet two",
+          "xPt": 108.1,
+          "baselinePt": 61.4,
+          "spans": [
+            {
+              "text": "•Header bullet two",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "4. Header number four",
+          "xPt": 108.1,
+          "baselinePt": 83.75,
+          "spans": [
+            {
+              "text": "4.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Header number four",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "5. Header number five",
+          "xPt": 108.1,
+          "baselinePt": 106.1,
+          "spans": [
+            {
+              "text": "5.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            },
+            {
+              "text": "Header number five",
+              "xPt": 126.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Header list note - Page 2",
+          "xPt": 90.1,
+          "baselinePt": 128.45,
+          "spans": [
+            {
+              "text": "Header list note - Page 2",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Second page repeats header and footer lists.",
+          "xPt": 90.1,
+          "baselinePt": 150.75,
+          "spans": [
+            {
+              "text": "Second page repeats header and footer lists.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "b. Footer letter b",
+          "xPt": 108.1,
+          "baselinePt": 693.2,
+          "spans": [
+            {
+              "text": "b. Footer letter b",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "c. Footer letter c",
+          "xPt": 108.1,
+          "baselinePt": 715.55,
+          "spans": [
+            {
+              "text": "c. Footer letter c",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Footer list note - Page 2 of 2",
+          "xPt": 252.1,
+          "baselinePt": 737.9,
+          "spans": [
+            {
+              "text": "Footer list note - Page 2 of 2",
+              "xPt": 252.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

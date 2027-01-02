@@ -1,0 +1,115 @@
+{
+  "fixture": "table-border-styles.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before styled tables.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before styled tables.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Dashed table.",
+          "xPt": 76.5,
+          "baselinePt": 107.2,
+          "spans": [
+            {
+              "text": "Dashed table.",
+              "xPt": 76.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between dashed and dotted.",
+          "xPt": 72.1,
+          "baselinePt": 131.65,
+          "spans": [
+            {
+              "text": "Between dashed and dotted.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Dotted cell.",
+          "xPt": 76.5,
+          "baselinePt": 156.15,
+          "spans": [
+            {
+              "text": "Dotted cell.",
+              "xPt": 76.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Between dotted and double.",
+          "xPt": 72.1,
+          "baselinePt": 180.6,
+          "spans": [
+            {
+              "text": "Between dotted and double.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Double table.",
+          "xPt": 74.5,
+          "baselinePt": 209.1,
+          "spans": [
+            {
+              "text": "Double table.",
+              "xPt": 74.5,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After styled tables.",
+          "xPt": 72.1,
+          "baselinePt": 237.55,
+          "spans": [
+            {
+              "text": "After styled tables.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

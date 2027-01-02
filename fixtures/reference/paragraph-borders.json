@@ -1,0 +1,101 @@
+{
+  "fixture": "paragraph-borders.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 612.0,
+      "heightPt": 792.0,
+      "lines": [
+        {
+          "text": "Before paragraph borders.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Before paragraph borders.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Boxed: red border.",
+          "xPt": 72.1,
+          "baselinePt": 110.2,
+          "spans": [
+            {
+              "text": "Boxed: red border.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Indented: blue border.",
+          "xPt": 108.1,
+          "baselinePt": 142.7,
+          "spans": [
+            {
+              "text": "Indented: blue border.",
+              "xPt": 108.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Joined one.",
+          "xPt": 72.1,
+          "baselinePt": 175.2,
+          "spans": [
+            {
+              "text": "Joined one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Joined two.",
+          "xPt": 72.1,
+          "baselinePt": 197.7,
+          "spans": [
+            {
+              "text": "Joined two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "After paragraph borders.",
+          "xPt": 72.1,
+          "baselinePt": 225.2,
+          "spans": [
+            {
+              "text": "After paragraph borders.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

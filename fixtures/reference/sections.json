@@ -1,0 +1,255 @@
+{
+  "fixture": "sections.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Section one header",
+          "xPt": 253.7,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Section one header",
+              "xPt": 253.7,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Section one page one.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Section one page one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section one footer - Page 1 of 5",
+          "xPt": 227.55,
+          "baselinePt": 787.65,
+          "spans": [
+            {
+              "text": "Section one footer - Page 1 of 5",
+              "xPt": 227.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Section one even header",
+          "xPt": 72.1,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Section one even header",
+              "xPt": 72.1,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            }
+          ]
+        },
+        {
+          "text": "Section one page two.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Section one page two.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section one even footer - Page 2 of 5",
+          "xPt": 72.1,
+          "baselinePt": 787.65,
+          "spans": [
+            {
+              "text": "Section one even footer - Page 2 of 5",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 841.89,
+      "heightPt": 595.3,
+      "lines": [
+        {
+          "text": "Section two first header",
+          "xPt": 90.1,
+          "baselinePt": 46.7,
+          "spans": [
+            {
+              "text": "Section two first header",
+              "xPt": 90.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Section two page one.",
+          "xPt": 90.1,
+          "baselinePt": 69.15,
+          "spans": [
+            {
+              "text": "Section two page one.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section two first footer - Page 3 of 5",
+          "xPt": 90.1,
+          "baselinePt": 533.55,
+          "spans": [
+            {
+              "text": "Section two first footer - Page 3 of 5",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "widthPt": 841.89,
+      "heightPt": 595.3,
+      "lines": [
+        {
+          "text": "Section two even header",
+          "xPt": 660.9,
+          "baselinePt": 46.7,
+          "spans": [
+            {
+              "text": "Section two even header",
+              "xPt": 660.9,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            }
+          ]
+        },
+        {
+          "text": "Section two page two.",
+          "xPt": 90.1,
+          "baselinePt": 69.15,
+          "spans": [
+            {
+              "text": "Section two page two.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section two even footer - Page 4 of 5",
+          "xPt": 605.1,
+          "baselinePt": 533.55,
+          "spans": [
+            {
+              "text": "Section two even footer - Page 4 of 5",
+              "xPt": 605.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Section two default header",
+          "xPt": 72.1,
+          "baselinePt": 50.7,
+          "spans": [
+            {
+              "text": "Section two default header",
+              "xPt": 72.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Section three page one.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Section three page one.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section two default footer - Page 5 of 5",
+          "xPt": 210.2,
+          "baselinePt": 782.65,
+          "spans": [
+            {
+              "text": "Section two default footer - Page 5 of 5",
+              "xPt": 210.2,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

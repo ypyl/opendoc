@@ -1,0 +1,206 @@
+{
+  "fixture": "header-variants.docx",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "First page header",
+          "xPt": 72.1,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "First page header",
+              "xPt": 72.1,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Page 1 body.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Page 1 body.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "First footer - Page 1 of 4",
+          "xPt": 72.1,
+          "baselinePt": 787.65,
+          "spans": [
+            {
+              "text": "First footer - Page 1 of 4",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Even page header",
+          "xPt": 443.85,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Even page header",
+              "xPt": 443.85,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            }
+          ]
+        },
+        {
+          "text": "Page 2 body.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Page 2 body.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Even footer - Page 2 of 4",
+          "xPt": 413.8,
+          "baselinePt": 787.65,
+          "spans": [
+            {
+              "text": "Even footer - Page 2 of 4",
+              "xPt": 413.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Default header",
+          "xPt": 263.5,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Default header",
+              "xPt": 263.5,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Page 3 body.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Page 3 body.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Default footer - Page 3 of 4",
+          "xPt": 237.3,
+          "baselinePt": 787.65,
+          "spans": [
+            {
+              "text": "Default footer - Page 3 of 4",
+              "xPt": 237.3,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Even page header",
+          "xPt": 443.85,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Even page header",
+              "xPt": 443.85,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            }
+          ]
+        },
+        {
+          "text": "Page 4 body.",
+          "xPt": 72.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Page 4 body.",
+              "xPt": 72.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Even footer - Page 4 of 4",
+          "xPt": 413.8,
+          "baselinePt": 787.65,
+          "spans": [
+            {
+              "text": "Even footer - Page 4 of 4",
+              "xPt": 413.8,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

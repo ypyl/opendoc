@@ -1,0 +1,206 @@
+{
+  "fixture": "legacy-sections.doc",
+  "oracle": "LibreOffice 26.8.3.1",
+  "fonts": [
+    "Calibri"
+  ],
+  "generatedBy": "scripts/reference/extract.py",
+  "pages": [
+    {
+      "number": 1,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Legacy section one header",
+          "xPt": 246.55,
+          "baselinePt": 39.05,
+          "spans": [
+            {
+              "text": "Legacy section one header",
+              "xPt": 246.55,
+              "font": "Calibri-Bold",
+              "sizePt": 11.0,
+              "flags": 16
+            }
+          ]
+        },
+        {
+          "text": "Legacy section one page.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Legacy section one page.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section one footer - Page 1 of 4",
+          "xPt": 383.0,
+          "baselinePt": 787.8,
+          "spans": [
+            {
+              "text": "Section one footer - Page 1 of 4",
+              "xPt": 383.0,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "widthPt": 841.89,
+      "heightPt": 595.3,
+      "lines": [
+        {
+          "text": "Legacy section two first header",
+          "xPt": 631.9,
+          "baselinePt": 46.7,
+          "spans": [
+            {
+              "text": "Legacy section two first header",
+              "xPt": 631.9,
+              "font": "Calibri-Italic",
+              "sizePt": 11.0,
+              "flags": 2
+            }
+          ]
+        },
+        {
+          "text": "Legacy section two page one.",
+          "xPt": 90.1,
+          "baselinePt": 69.0,
+          "spans": [
+            {
+              "text": "Legacy section two page one.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section two first footer - Page 2 of 4",
+          "xPt": 349.6,
+          "baselinePt": 533.7,
+          "spans": [
+            {
+              "text": "Section two first footer - Page 2 of 4",
+              "xPt": 349.6,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "widthPt": 841.89,
+      "heightPt": 595.3,
+      "lines": [
+        {
+          "text": "Legacy section two default header",
+          "xPt": 353.55,
+          "baselinePt": 46.7,
+          "spans": [
+            {
+              "text": "Legacy section two default header",
+              "xPt": 353.55,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy section two page two.",
+          "xPt": 90.1,
+          "baselinePt": 69.0,
+          "spans": [
+            {
+              "text": "Legacy section two page two.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section two default footer - Page 3 of 4",
+          "xPt": 594.95,
+          "baselinePt": 533.7,
+          "spans": [
+            {
+              "text": "Section two default footer - Page 3 of 4",
+              "xPt": 594.95,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "widthPt": 595.3,
+      "heightPt": 841.89,
+      "lines": [
+        {
+          "text": "Legacy section two default header",
+          "xPt": 230.25,
+          "baselinePt": 55.7,
+          "spans": [
+            {
+              "text": "Legacy section two default header",
+              "xPt": 230.25,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Legacy section three page.",
+          "xPt": 90.1,
+          "baselinePt": 82.7,
+          "spans": [
+            {
+              "text": "Legacy section three page.",
+              "xPt": 90.1,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        },
+        {
+          "text": "Section two default footer - Page 4 of 4",
+          "xPt": 348.35,
+          "baselinePt": 790.3,
+          "spans": [
+            {
+              "text": "Section two default footer - Page 4 of 4",
+              "xPt": 348.35,
+              "font": "Calibri",
+              "sizePt": 11.0,
+              "flags": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
